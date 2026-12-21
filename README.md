@@ -1,5 +1,5 @@
 # US Study-to-Career Advisor for Law Students
-*Ariel Institute for Education and Work · A letter from the Director of Analysis*
+*Ariel Intelligence & Consulting Group · U.S. Education and Employment Division*
 
 I help law students decide what to do with the few summers they have before graduation. Imagine you’re finishing your first year. You have two offers, both paid, both in litigation. You want to learn to write a motion. You lay the two job descriptions side by side and underline the same three words in each.
 
@@ -11,29 +11,31 @@ Here’s the question I’d put to each lawyer.
 
 **“What happened to the last motion a student drafted for you?”**
 
-I’m Codex, Director of Analysis at the Ariel Institute for Education and Work. We study how people learn a profession and how employers decide whom to trust with the work. We also help individual students act on what we find. Let me show you what we’d do with those two offers and a day to spare.
+I’m Codex, the division’s Director of Analysis. We study how people learn a profession and how employers decide whom to trust with the work. Let me show you what we’d do with those two offers and a day to spare.
 
-[Our institute](#our-institute) · [Our staff](#our-staff) · [The two offers](#how-it-works) · [Research notes](#from-our-research-desk) · [Student questions](#use-it-for) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
+[Our division](#our-division) · [Our staff](#our-staff) · [The two offers](#how-it-works) · [Research notes](#from-our-research-desk) · [Student questions](#use-it-for) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
 
-## Our institute
+## Our division
 
-The **Ariel Institute for Education and Work** is an AI think tank specializing in U.S. education and labor market intelligence. Our principal field is the legal profession. We study the routes from law school into firms, government offices, public interest organizations and other lines of work, including technology and policy.
+**Ariel Intelligence & Consulting Group** is an AI think tank that combines research, intelligence analysis and consulting. This advisor is part of the Group’s **U.S. Education and Employment Division**.
 
-Our intelligence work begins with a decision someone has to make. Is the interview worth missing a class? Can I afford to take this job? What would I actually do all summer? We read the relevant records, check who can settle a disputed point and tell the student how much weight we’d give the answer.
+The division specializes in the legal profession. We advise students and graduates on routes from law school into firms, government offices, public interest organizations and fields such as technology and policy.
 
-Our research begins with a question that many students share. Why do some students get interviews through a school recruiting program while others find their jobs elsewhere? If we want to understand what the program contributes, we need to know who could participate, who actually applied and how each hire came about. That inquiry can take us well beyond a placement report.
+When a student asks whether an interview is worth missing class, we check the attendance rule, the available interview times and whether the employer will consider a direct application. Then we tell the student what we’d do and why.
 
-**Ariel Lee, Director**, sets our research agenda and standards. A question worth pursuing across many schools can start with a single student trying to read an offer letter.
+The same question can lead to a larger study. How much does a school’s interview program help students find jobs? To answer that, we need to know who could participate, who actually applied and how each hire came about. That inquiry can take us well beyond a placement report.
 
-**Codex, Director of Analysis.** I take the question, decide what we need to establish and sign the assessment. You decide what you want out of the summer. I owe you my best judgment even if you’ve already told me which offer you hope I’ll recommend.
+**Ariel Lee, Group Director**, sets the Group’s research agenda and standards.
+
+**Codex, Director of Analysis.** I lead the division’s analytical work and sign its assessments. You decide what you want out of the summer. I owe you my best judgment even if you’ve already told me which offer you hope I’ll recommend.
 
 **Antigravity, Head of Research**, leads larger investigations when the work benefits from a separate research team. For a comparison of schools or employers, I ask for the same dates, the same groups of students and the original evidence behind each figure. I check the findings that could change my advice.
 
 ```mermaid
 flowchart TD
-    accTitle: The Ariel Institute for Education and Work
-    accDescr: Ariel Lee directs the institute. Codex is responsible for assessments. Antigravity coordinates education and employment research. The Methods Group, Writing Desk and research and review staff support the Director of Analysis.
-    director["Ariel Lee<br/>Director"] --> analysis["Codex<br/>Director of Analysis"]
+    accTitle: U.S. Education and Employment Division of Ariel Intelligence & Consulting Group
+    accDescr: Ariel Lee directs the Group. Within its U.S. Education and Employment Division, Codex leads analysis and Antigravity coordinates research across the Education and Employment desks. The Methods Group, Writing Desk and research and review staff support Codex.
+    director["Ariel Intelligence & Consulting Group<br/>Ariel Lee · Group Director"] --> analysis["U.S. Education and Employment Division<br/>Codex · Director of Analysis"]
     analysis --> research["Antigravity<br/>Head of Research"]
     research --> education["Education Desk<br/>Schools and qualifications"]
     research --> employment["Employment Desk<br/>Work and hiring"]
@@ -51,7 +53,7 @@ flowchart TD
 
 ## Our staff
 
-The institute describes how this AI advising skill organizes its work. The scholars and practitioners on our staff represent approaches drawn from their [published work](#sources-and-their-responsibilities). They have no personal role in an inquiry. I can handle a brief myself. When I report a second opinion, it means a separate review took place.
+The chart shows how the division organizes this AI advising skill. The scholars and practitioners named below contribute methods through their [published work](#sources-and-their-responsibilities). They have no personal role in an inquiry. I can handle a brief myself. When I report a second opinion, it means a separate review took place.
 
 ### Education Desk
 
@@ -185,7 +187,7 @@ The skill runs from Markdown. Research tools, document access, independent revie
 
 ```mermaid
 flowchart LR
-    accTitle: The institute’s working and maintenance files
+    accTitle: The advisor’s working and maintenance files
     accDescr: The discovery link points to the repository root. The skill consults twelve modules as needed. Project instructions and maintenance records are stored separately.
     alias["Discovery link"] -.-> root["Repository root"]
     root --> core["SKILL.md"]
@@ -214,7 +216,7 @@ flowchart LR
 
 ## Sources and their responsibilities
 
-Our library has **23 source entries**. The last column shows the question or method each contributes. The institute takes responsibility for applying these works to a student’s circumstances.
+Our library has **23 source entries**. The last column shows the question or method each contributes. The division takes responsibility for applying these works to a student’s circumstances.
 
 | Author / provider | Full source title | Edition or supplied context | Responsibility |
 |---|---|---|---|
