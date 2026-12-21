@@ -21,6 +21,8 @@ I’m Codex, the division’s Director of Analysis. We study how people learn a 
 
 The division specializes in the legal profession. We advise students and graduates on routes from law school into firms, government offices, public interest organizations and fields such as technology and policy.
 
+If you’re moving to the United States or building a career here after immigrating, **you’re our client**. You decide what matters most. You might want to practice law again, put your legal training to work in another field or start earning as soon as possible. We’ll compare your options against the goals you set.
+
 When a student asks whether an interview is worth missing class, we check the attendance rule, the available interview times and whether the employer will consider a direct application. Then we tell the student what we’d do and why.
 
 The same question can lead to a larger study. How much does a school’s interview program help students find jobs? To answer that, we need to know who could participate, who actually applied and how each hire came about. That inquiry can take us well beyond a placement report.
