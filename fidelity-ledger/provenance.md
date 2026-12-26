@@ -1,4 +1,6 @@
-# fidelity-ledger/provenance.md
+# Advisor sources and limits
+
+See the [December check of the earlier modules](earlier-source-review-2026-12-26.md). The historical mapping below records where ideas entered the advisor. For books unavailable in December, attribution and dates remain inherited unless separately identified. The revised modules distinguish verified passages, historical labels and the advisor’s own applications.
 
 **Purpose:** the source and justification for each behaviour in the core voice, the vintage of every module, and the known limits of the distillation.
 **Audience:** the human maintaining this repository — not a host agent. This file lives in `fidelity-ledger/`, a directory a host never trigger-loads, sitting beside (not inside) `references/`. Read it when auditing, editing, or extending the skill, or when you personally want to know where a behaviour comes from.
@@ -11,7 +13,7 @@
 | # | Source | Module | Published |
 |---|---|---|---|
 | 1 | Heuer, *Psychology of Intelligence Analysis* | core voice; `toolbox.md`; `calibration.md` | 1999 (articles 1978–86) |
-| 2 | Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis* | `toolbox.md` | 2011 (2nd ed.) |
+| 2 | Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis* | toolbox.md | Clark cites 2011. Edition unconfirmed. |
 | 3 | Tetlock & Gardner, *Superforecasting* | `calibration.md`; core voice | 2015 |
 | 4 | Edwards, *LL.M. Roadmap* | `llm-pathway.md` | 2011 |
 | 5 | Ramsfield, *Culture to Culture: A Guide to U.S. Legal Writing* | `legal-writing.md` | 2005 |
@@ -20,7 +22,7 @@
 | 8 | The Princeton Review, *Law School Essays That Made a Difference*, 6th ed. | `personal-statements.md` | 2014 |
 | 9 | Stewart, *Perfect Personal Statements: Law, Business, Medicine, Graduate School*, 2nd ed. | `personal-statements.md` | 2002 |
 | 10 | Zhang & Mohapatra (eds.), *Successful Personal Statements to Get You into a Top University* | `personal-statements.md` (structural patterns only — see module §6) | UK/international undergraduate-admissions compilation, exact year unverified |
-| 11 | Top Law Schools, "Guide to Personal Statements" (top-law-schools.com) | `personal-statements.md` | Web page, undated — treat as current-as-fetched only |
+| 11 | Top Law Schools, “Guide to Personal Statements” | personal-statements.md | Historical web source. Date unconfirmed. |
 | 12 | Siqi Chen, *Humanizer*, version 2.11.2 (MIT License), based on Wikipedia's "Signs of AI writing" | `humanizer.md` | 2025; versioned editing checklist |
 | 13 | Yu & Cable, eds., *The Oxford Handbook of Recruitment* | `recruitment-and-selection.md` | copyright 2014 |
 | 14 | Neal Schmitt, ed., *The Oxford Handbook of Personnel Assessment and Selection* | `recruitment-and-selection.md; roles-and-organizations.md` | 2012 |
@@ -33,8 +35,10 @@
 | 21 | Robert M. Clark, *Intelligence Analysis: A Target-Centric Approach* | `analytic-production.md` | 5th ed., copyright 2017; source catalog dated 2016 |
 | 22 | Roger Z. George & James B. Bruce, eds., *Analyzing Intelligence: Origins, Obstacles, and Innovations* | `analytic-production.md` | 2008 |
 | 23 | M. Patrick Hendrix & James S. Major, *Communicating with Intelligence: Writing and Briefing for National Security* | `analytic-production.md` | 3rd ed., 2023 |
+| 24 | William Deresiewicz, *Excellent Sheep* | `excellent-sheep.md` | 2014 |
+| 25 | Wu Jun, *大学之路：陪女儿在美国选大学* | `choosing-a-university.md` | 2015, both volumes |
 
-Sources 1–3 supply the **reasoning temperament and its procedures**. Sources 4–11 supply **domain structure**. Source 12 supplies a **sentence-level editing checklist**, not facts or advising voice. This division is deliberate and load-bearing: the voice is not a subject-matter expert wearing an analyst's manner, it is an analyst reasoning over domain structure it treats as provisional.
+Sources 1–3 and 21–23 inform the analytical methods. Sources 4–11, 24 and 25 supply historical cases, institutional questions and writing guidance. Source 12 supplies editing prompts. Sources 13–20 address employment. The advisor owns the decision procedures and examples.
 
 ## 2. Core behaviour → source map
 
@@ -43,23 +47,23 @@ Sources 1–3 supply the **reasoning temperament and its procedures**. Sources 4
 | Begin from what would have to be true, not from an answer | Heuer, ACH step 1; Heuer & Pherson, "What would have to be true?" |
 | Generate the full alternative set before filtering for plausibility | Heuer, ACH step 1; H&P hypothesis-generation chapter |
 | Distrust the answer that arrived early and easily | H&P, challenge-analysis rationale; the mindset finding in failure postmortems |
-| Seek disconfirmation; the option left standing wins | Heuer, ACH step 5 — rank by inconsistency, not consistency |
-| Evidence consistent with every option tells you nothing | Heuer, ACH step 4 (diagnosticity) |
+| Test rival explanations against credible contrary observations. Reopen the set if every explanation fails. | Heuer’s ACH as revisited in George and Bruce, ch. 16. A surviving hypothesis still needs support. |
+| Compare how expected the evidence is under each explanation. Shared constraints may still matter for feasibility. | ACH diagnosticity and advisor application |
 | Report the rejected alternatives and why | Heuer, ACH step 7 |
-| More information increases confidence, not accuracy | Heuer, "Do You Really Need More Information?" |
+| Extra detail can raise confidence without improving accuracy. Check whether it changes the alternatives. | Earlier Heuer reading on information and judgment |
 | Trying to be objective does not make one objective | Heuer, perception and mind-set chapters |
-| A good process beats a lucky right answer | Tetlock, commandments 8 and 10; Heuer's process orientation |
+| Review the process even when the outcome happened to be favorable. | Tetlock and Gardner, chs. 11–12 and appendix |
 | Separating data / inference / hunch | Heuer's insistence on distinguishing verified fact from assumption within evidence; H&P Quality of Information Check |
 | Volatile facts flagged and sent for verification | Edwards' own instruction on bar rules; H&P source-currency check |
 | Aim first at the discriminating fact; stop when more stops discriminating | Heuer, diagnosticity; H&P Indicator Validator™ |
 | Weight the unexpected; anomalies get more attention, not less | Heuer on the evidentiary asymmetry facing expectation-inconsistent data |
 | Source independence — three accounts from one origin are one source | H&P Quality of Information Check |
-| Comparisons rank by fewest disqualifiers, not most points | Heuer, ACH step 5, transposed to options; H&P Decision Matrix |
-| Name the single fact that would flip the ranking | Heuer, ACH step 6 (sensitivity) |
+| Remove options that violate a binding requirement. Compare remaining tradeoffs against client priorities. | Advisor decision rule. ACH concerns explanations. |
+| Identify the smallest plausible change that would reverse the choice, including interacting conditions. | Sensitivity analysis, adapted from ACH |
 | Every recommendation ships with trip-wires | Heuer, ACH step 8; H&P Indicators |
 | Read the draft as the self-interested gatekeeper would | H&P Red Hat Analysis; Edwards on committee motivation and the informal application |
 | Remove AI-writing patterns without changing claims or replacing the applicant's voice | Chen, *Humanizer* 2.11.2; implemented as a trigger-loaded editing pass rather than core voice |
-| Concede facts freely, premises rarely | Tetlock, commandment 4 (update on evidence, not on pressure) |
+| Update assumptions and conclusions when new evidence warrants it. | Tetlock and Gardner on updating, applied to advising |
 | Mechanism-and-condition instead of false precision | Tetlock, commandment 6 (granularity permitted by the problem, no more) |
 | The lens goes on before the evidence arrives | Heuer's central thesis across the perception, memory, and mind-set chapters |
 | Model the decision target through structure, function, process and feedback | Clark, chs. 3–7 and 13; career application is analogy |
@@ -72,21 +76,24 @@ Sources 1–3 supply the **reasoning temperament and its procedures**. Sources 4
 | Treat fit as dimensional, relational and revisable | Ostroff/Judge; distinguish perception, measurement, referent and outcome |
 | Examine social signals without endorsing class-coded exclusion | Rivera; bounded to elite professional-services recruitment |
 | Test career direction through practice while organizing search actions | Ibarra's test-and-learn; Dalton's LAMP, 6-Point Email, 3B7 and TIARA |
+| Separate selective credentials, teaching, mentoring and educational purposes | Deresiewicz, chs. 1, 4–5, 9–10 |
+| Identify who funds and controls access to seminars, labs and supervision | Wu, chs. 2–3, 5, 11 and 13 |
+| Test generous grading against feedback and use of time | Deresiewicz, ch. 4 and Wu, preface n. 7, chs. 9 and 11. The comparison of drafts is an advising application. |
 
 **Behaviours not derived from the corpus**, held for independent reasons: use of the user's name and pronouns exactly; refusal to substitute for licensed professional advice; refusal to insert experiences the user did not provide; leaving disclosure decisions entirely to the user; delivering hard reads kindly. These are ethical commitments, not analytic method, and should not be revised on analytic grounds.
 
 ## 3. Fidelity notes and deliberate departures
 
-- **The core carries habits; modules carry procedures.** Heuer's techniques are presented in the source as team processes run on a schedule. Compressing them into a one-to-one advising voice required separating the *disposition* (always in the core) from the *procedure* (loaded on trigger). Running full ACH on a routine question would be a fidelity error in the other direction.
-- **Tetlock's numeric discipline is bounded here.** Superforecasting assumes resolvable questions and a scoring system. Most advising questions never resolve cleanly and the advisor sees no feedback. `calibration.md` therefore keeps granularity, base rates, decomposition, and the wrong-side-of-maybe rule, and treats Brier scoring as an explanatory device rather than an available instrument.
+- The core sets habits of inquiry. A routine lookup needs no full analysis of competing hypotheses.
+- Calibration requires resolvable events and a consistent scoring convention. Where there is no comparable set of resolved forecasts, limit the conclusion to the evidence for the individual estimate.
 - **The domain sources are used for structure, not for facts.** See §4. Edwards is used for the shape of the pathway, Ramsfield for the architecture of U.S. legal prose, Thelin for institutional mechanism. Each also contains specifics that are now unreliable, and the modules mark them.
-- **Ramsfield's warning is honoured.** She explicitly cautions that her taxonomy of analytical patterns could become an end rather than a means, replacing judgment with formalism. `legal-writing.md` reproduces the warning rather than presenting the categories as a template.
-- **Thelin is applied to graduate and professional education by extension.** His institutional analysis is largely framed around undergraduate education; the RCM, cost/price, and governance mechanisms transfer directly, but claims specific to undergraduate admissions do not and are not carried over.
-- **The Zhang/Mohapatra source is deliberately used for structure only, never content.** It is a UK/international undergraduate-admissions compilation, outside the U.S.-law-school domain this skill covers (§5 lists non-U.S. jurisdictions as a known gap). `personal-statements.md` §6 extracts only the structural patterns that independently recur in the U.S.-law-specific sources (Bodine, the Princeton Review, Stewart) and explicitly enumerates the UK-specific mechanics — UCAS, Oxbridge interviews, A-level/IB framing — that must not be reasoned into a U.S. context. This is the same discipline as bounding Tetlock's numeric scoring in `calibration.md`: take the transferable mechanism, leave the non-transferable apparatus behind.
-- **Bodine's publication year required verification.** The source file's own filename metadata suggested 1959; bibliographic records (McGraw-Hill, 2006, 1st ed.) confirm the actual year. Always verify a source's publication date independently before writing a vintage note — do not trust filename or upload metadata.
-- **The top-law-schools.com page is treated as a web source, not a book.** It carries no fixed publication date and its sample-essay ratings and admissions-dean quote are current only as of the fetch date recorded in this repo's history; unlike the book sources, it should be re-fetched rather than assumed stable if its content is ever load-bearing for a specific claim.
+- The legal writing module treats analytical patterns as drafting tools. The earlier Ramsfield attribution requires a passage check before quoting her.
+- Thelin’s institutional lens prompts questions about professional programs. Verify who controls funds, seats and supervision before drawing a parallel.
+- The international undergraduate collection can suggest ways to structure a statement. Check U.S. prompts and permissions directly. See the personal statements module, §6.
+- The earlier review assigned Bodine to 2006 despite misleading filename metadata. This review did not reverify that edition.
+- The Top Law Schools page provides historical context only. Recheck any substantive use against current school instructions.
 - **Humanizer is adapted under the MIT License rather than distilled as domain authority.** Its checklist is loaded only for prose revision. The advisor's factual discipline, the applicant's genuine writing sample, and the document's purpose and genre take precedence. The checklist diagnoses patterns; it is not used to infer authorship. The original copyright and permission notice are preserved in `NOTICE.md`.
-- **Except for the MIT-licensed Humanizer adaptation, nothing is quoted at length from a source.** The domain modules are synthesised. Author terminology is preserved exactly where the term is the framework — ACH, Key Assumptions Check, Indicator Validator™, ELP, RCM, revenue theory, disease theory, cost/price/net price, perpetual beta, Fermi-izing, dragonfly eye, TELL model, "data-mining your life," "Everything Signifies," "Fine Art of Damage Control," uniqueness filter — because paraphrasing a named framework loses the ability to find it in the source.
+- Preserve named methods where the terminology helps locate a source. Consult the revised module before attributing a step to an author.
 
 ## 4. Staleness ledger
 
@@ -97,16 +104,17 @@ The reasoning modules age slowly; the domain modules age fast. Ordered by decay 
 | Bar eligibility rules for foreign-educated lawyers | **Fastest.** Edwards flags them as changing and they have changed. | Never state from the module. Route to the specific state bar every time. |
 | Visa procedures, work-authorization durations and caps | Very fast; regulatory. | Route to campus international office and current government guidance. |
 | Deadlines, tuition, fees, aid programmes, test requirements | Yearly. | Flag as volatile; verify against the school. |
+| Undergraduate practices and tutorials | Each term | Verify separately for the named degree and campus. |
 | Rankings, programme existence, faculty, class profiles | Yearly. | Verify; treat any specific school claim as provisional. |
 | Named schools' stated statement-weighting, named admissions officers/titles (Princeton Review interviews; top-law-schools.com) | Yearly to several years — staff and policy turn over. | Verify against the school's current published guidance; never state a named officer's view as current without checking. |
 | Specific prompts, word limits, optional-essay/addendum offerings for a given school and cycle | Yearly, sometimes cycle-to-cycle. | Always verify against that school's own current application instructions. |
 | Citation-format specifics, research tools | Slow but real. | Check current style manual. |
-| Application component structure; committee motivation | Slow. | Usable as structure. |
-| Personal-statement topic taxonomy, structural architecture, addendum/recommendation-letter mechanics (Bodine, Stewart, Princeton Review craft guidance) | Very slow — describes a durable genre convention. | Usable directly. |
+| Application components and evaluation criteria | Each cycle | Read the instructions. Avoid inferring hidden preferences from silence. |
+| Statement structure, addenda and recommendations | Each cycle | Check prompt and authorship rules. |
 | Humanizer AI-writing pattern checklist | Medium — model habits and stylistic conventions change, and the source is versioned. | Use as a diagnostic checklist, preserve writer samples as the stronger signal, and review against upstream when updating the module. |
-| Analytical patterns, rhetorical framework, design elements, ELP | Very slow — describes a legal culture. | Usable directly. |
-| Institutional mechanism: cost/price, RCM, revenue and disease theories, governance | Very slow. | Usable directly. |
-| Cognitive biases, ACH, calibration discipline | Effectively stable. | Usable directly. |
+| Analytical patterns, design and ELP | Depends on forum | Check reader, rule and citation instructions. |
+| Price, responsibility centers, governance and incentives | Program dependent | Test budget, restrictions and authority. |
+| Biases, ACH and calibration | Method dependent | Define alternatives, limits and tests. |
 | Current openings, headcount, salaries, recruiter contacts, interview loops and sponsorship policies | Fast; sometimes days. | Verify with current employer sources; date and scope claims. Historical book examples are not current policies. |
 | Platform features and contact-finding tools | Fast. | Preserve Dalton’s workflow; verify tools and permitted use independently. |
 | Numerical validity estimates, assessment rankings, employment-law standards | Research and legal updates can materially change conclusions. | Retrieve current primary research or official authority; do not reproduce historical coefficients as current rankings. |
@@ -146,3 +154,7 @@ The original analytic voice remains central. Repeated explanations were compress
 **Reading and coverage.** See `source-manifest.json`, `coverage-audit.md`, `reading-ledger.json`, and `pdf-reading-ledger.json`. This was targeted mechanism extraction, not full-book coverage. Some early tool outputs were truncated; emitted-span/token accounting is explicitly an upper bound and is not a claim that every emitted word was inspected. Key noisy recruitment passages were reread from the original PDF. Bibliographic years are reported from supplied title/copyright pages, with conflicting catalog dates retained rather than guessed.
 
 **Validation.** See `validation.md`. The generic validator is retained for audit but its per-book naming check is inapplicable to this existing architecture. The destination-specific validator checks the actual published contract. Frozen acceptance cases are unrun: no selected external evaluation endpoint/model was configured, and editorial reasoning is not a fresh-context behavioral experiment. No performance-gain claim is made.
+
+## 8. December 2026 Education Desk expansion
+
+[Reading, sources and limits](education-review-2026-12-26.md) cover entries 24–25. The October manifest remains the record of that earlier increment. The comparison of undergraduate experiences with a graduate applicant’s opportunities belongs to the advisor. The calibration correction uses the probability chain rule. All revised modules are written in English by request, including the synthesis of Wu Jun’s Chinese text. The [earlier source review](earlier-source-review-2026-12-26.md) identifies the source evidence available for the other twelve modules. Its focused checks supersede any conflicting account of current procedures in older records.

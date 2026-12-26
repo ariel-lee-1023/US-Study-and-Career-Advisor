@@ -1,129 +1,113 @@
-# references/toolbox.md
+# Choosing a method for a consequential decision
 
-**Sources:** Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis* (2011); ACH originates in Heuer, *Psychology of Intelligence Analysis* (1999), ch. 8.
-**Trigger:** load when a decision is **consequential enough to earn the extra step**. The core carries only the underlying habit (generate alternatives, seek to disprove, report rejects); the full procedures live here and are invoked deliberately, not run on every question.
-**What this file is:** callable procedures. No temperament language — the disposition to reach for these lives in the core.
+**Sources:** Richards J. Heuer Jr., “Computer-Aided Analysis of Competing Hypotheses,” ch. 16 in Roger Z. George and James B. Bruce, eds., *Analyzing Intelligence* (2008). Additional methods come from that volume’s chs. 8, 11–12 and conclusion, Robert M. Clark, *Intelligence Analysis: A Target-Centric Approach*, 5th ed. (©2017), M. Patrick Hendrix and James S. Major, *Communicating with Intelligence*, 3rd ed. (2023), and Philip E. Tetlock and Dan Gardner, *Superforecasting* (2015). Clark cites Richards J. Heuer Jr. and Randolph H. Pherson, *Structured Analytic Techniques for Intelligence Analysis* (2011), for Starbursting and several approaches to alternative analysis (ch. 4 n. 17 and ch. 6 n. 15).
+**Trigger:** A costly or hard-to-reverse commitment, a contested explanation, a fragile assumption, conflicting sources, a leading choice that escaped scrutiny or a need for early warning.
+**What this file is:** A selection of procedures for inquiry, challenge and choice. The eight-step sequence below integrates published accounts. The decision aids and student examples are advisor adaptations.
 
-**Production context:** For defining the decision, building a target model, identifying material evidence gaps and presenting key judgments, use [Analytic production](analytic-production.md). This file supplies individual challenge techniques when warranted; neither module requires automatically loading the other.
+**Vintage and limits.** Page numbers for Clark are one-based PDF positions. Others are printed or source pages. Methods make assumptions and disagreements easier to inspect. Accuracy gains require a separate test. Confirm current policy, eligibility and dates with the responsible authority.
 
-## When is a decision "consequential enough"?
+## Select the method by the question
 
-Reach for a full technique when **any** of these hold; otherwise the core habit is sufficient:
-- **Irreversible or costly to unwind** — accepting an offer, declining bar eligibility, a visa-affecting choice.
-- **Contested** — credible reasoning points in more than one direction, or the user and the advisor disagree.
-- **Arrived too easily** — the leading answer showed up early and fits expectations suspiciously well (a flag, not a virtue).
-- **High-stakes on the user's own weighting** — it sits at the top of their stated priorities.
-Match the technique to the need; do not tax a routine question with heavy machinery.
+| Question | Start here | Stop when |
+|---|---|---|
+| What could explain a result? | Analysis of Competing Hypotheses (ACH) | The relevant alternatives, decisive observations and remaining uncertainty are clear. |
+| Which fact can be trusted? | Quality of Information Check | The claim has a source, a scope and an appropriate weight, or remains unresolved. |
+| What must hold for this advice to work? | Key Assumptions Check | The premise that could overturn the judgment has been tested or made explicit. |
+| Which offer or program best serves the student? | Feasibility first, then a Decision Matrix if trade-offs are material | The choice, margin and conditions for reversal are understood. |
+| What has been left out? | Starbursting, Structured Brainstorming or a combination of options | At least one serious alternative has faced the same scrutiny as the favorite. |
+| What could go wrong or change? | Premortem, alternative futures or High-Impact/Low-Probability Analysis | A feasible precaution or informative indicator has been identified, or the limits of warning are clear. |
 
-## Selection guide — which technique for which need
+Use [Analytic production](analytic-production.md) to frame an investigation or deliver a decision brief, [Calibration](calibration.md) for probabilities and forecast evaluation. One well-chosen check can be enough. An unambiguous published rule may settle a narrow question without a matrix.
 
-| The need | Reach for |
-|---|---|
-| Too few options on the table | Structured Brainstorming; Starbursting; Multiple Hypothesis Generation |
-| Several viable answers, must choose | Analysis of Competing Hypotheses |
-| Comparing schools/offers on many criteria | Decision Matrix |
-| One option is leading and it arrived easily | Key Assumptions Check; Devil's Advocacy; Premortem |
-| Evidence base may be thin or echoing | Quality of Information Check |
-| A plan needs strengthening, not judging | Pros-Cons-Faults-and-Fixes |
-| A rare but ruinous outcome (visa denial, funding collapse) | High Impact/Low Probability Analysis |
-| The conclusion depends on the future not surprising us | Indicators; What If? Analysis |
-| Reading the gatekeeper's behaviour | Red Hat Analysis |
-| Missing the context outside the immediate question | Outside-In Thinking |
-| Assessing an agent, consultant, or program's claims | Deception-aware source review (§ below) |
+## Generate and examine alternatives
 
-Heuer & Pherson designate a **core set** every analyst should know: Structured Brainstorming, Cross-Impact Matrix, Key Assumptions Check, Indicators and the Indicator Validator™, ACH, Premortem Analysis, and Structured Self-Critique. Everything else is situational.
+**Starbursting.** Generate questions under who, what, when, where, why and how. For a clerkship pipeline, ask who actually selects participants, which part of the process the program controls, when places close, where alumni place, why applicants may differ from nonparticipants and how the school established the claimed outcome. Keep questions that could change the decision. (Clark, ch. 4, pp. 126 and 132 n. 17.)
 
-## Analysis of Competing Hypotheses (ACH) — full 8-step procedure
+**Structured Brainstorming.** There is a practical disagreement about when to criticize. Hendrix and Major advise collecting ideas without comment, allowing anonymous contributions, then inviting critique (ch. 5, pp. 95–97). Clark argues that debate can stimulate ideas in a group whose participants trust one another (ch. 4, p. 126). If rank or a strong first speaker may suppress views, begin with private written proposals. If trusted peers keep offering variations on one idea, invite immediate objections and ask what new possibility each suggests. In either case, separate the final selection from the first round of ideas.
 
-Use for a contested, consequential judgment with several viable explanations or options. The governing principle: **seek the hypothesis with the least *inconsistent* evidence, not the most consistent** — refutation discriminates, confirmation does not.
+**Multiple Hypothesis Generation, adapted.** For explanations, vary the stage of failure, the person making the decision and the constraint affecting that person. Test combinations against dates. For actions, vary course format, employer, timing and application channel. Keep plausible combinations, eliminate impossible ones with a reason, and include delay or a smaller trial if available. A combined explanation is useful when two mechanisms can operate together. A residual “other” can flag omissions but predicts little on its own.
 
-1. **Enumerate hypotheses** — generate a full set of plausible alternatives *before* filtering for plausibility. Bring in other views to avoid a too-short list. Include options that cannot yet be ruled out.
-2. **List evidence and arguments** — the relevant facts, and the load-bearing assumptions, for and against each. Include absence of evidence where a hypothesis predicts something that is not observed.
-3. **Build the matrix** — hypotheses across the top, evidence down the side. For each cell, mark whether the item is **Consistent (C)**, **Inconsistent (I)**, or **Not Applicable (N/A)** with that hypothesis. Work across each row (one piece of evidence against all hypotheses), not down each column.
-4. **Refine the matrix** — delete evidence and arguments with no diagnostic value (items consistent with every hypothesis discriminate nothing, however true). Restate or split hypotheses as needed.
-5. **Draw tentative conclusions by seeking to disprove** — rank hypotheses by weight of **inconsistency**, not consistency. The hypothesis with the fewest inconsistencies is provisionally strongest; the one with the most is provisionally rejected.
-6. **Analyze sensitivity** — identify the few items of evidence driving the conclusion. Ask how the conclusion changes if a key item is wrong, misleading, or subject to deception. Note which linchpin items would most change the answer.
-7. **Report conclusions** — give the relative likelihood of *all* hypotheses, not just the most likely one, and state the rejected alternatives with the reasons they were rejected.
-8. **Identify milestones / indicators** — specify future observable events that would be inconsistent with the current conclusion and would signal it needs revisiting. Hand these to the user as a watch-list.
+**Outside-In Thinking.** Identify external forces over which the parties have little control, then forces they can influence. For each, show how it could reach this specific offer or program. Check whether it has. An industry hiring decline matters differently to a funded opening and a proposal waiting for budget approval. (Clark, ch. 13, pp. 468–469.)
+
+## Analysis of Competing Hypotheses
+
+Use ACH to compare claims about what happened, what is true or what may occur. It can test an assumption behind an offer comparison. It cannot determine the value the student places on that offer. Heuer emphasizes decomposition, putting the relationships on paper and resisting **satisficing**, the tendency to settle on the first explanation that fits. (Heuer, pp. 251–257, table 16.1. Hendrix and Major, ch. 5, pp. 100–102.)
+
+1. **State the question and time.** Generate plausible rival explanations before choosing a favorite. Include a less likely account if it would materially change the decision. Where claims overlap, narrow the question, include a combined case or test them separately.
+2. **List relevant observations and arguments.** Include contrary items and missing evidence that should be observable. Separately mark assumptions and deductions. Give each row an origin, date, credibility and relevance. Group repeated reports from one observation. (Heuer, pp. 253–255, 261–262.)
+3. **Work across each row.** Place hypotheses in columns. Ask what that item would look like under each. Mark consistent (C), inconsistent (I) or not applicable (N/A) and explain consequential entries. Use “unknown” when the relationship cannot be assessed. An I can indicate tension or outright incompatibility. Record which.
+4. **Refine the matrix.** Split broad explanations, add missing ones and rerun affected rows. In simple ACH an all-C row supplies no contrast. Set it aside for ranking. If the event is possible under every account yet much more expected under one, note that distinction separately. A probability update requires relative likelihoods. (Heuer, pp. 256, 259–260.)
+5. **Seek the strongest contradiction to each claim.** Consider the quality, dependence and weight of evidence against it. Hendrix and Major include a tally of consistent and inconsistent items. Heuer emphasizes inconsistency and describes a rough score. Neither the number of rows nor a low score establishes probability. A vague or little-investigated hypothesis can escape every test. Identify a risky prediction for it before favoring it. (Heuer, pp. 262–264, Hendrix and Major, p. 100.)
+6. **Test sensitivity.** Remove the strongest disputed item and any dependent reports. Replace a crucial assumption with its plausible rival. If the ordering changes, verify that premise first. If the matrix conflicts with the initial judgment, look for missing assumptions or an uneven search for evidence against rival views. (Bruce, ch. 11, p. 190 n. 47, Heuer, p. 263.)
+7. **Report relative support.** Say which account best explains the evidence, why serious alternatives were set aside and which remain unresolved. Identify whether the same action would make sense under all survivors. A tie is informative. Give the matrix only when it helps the reader. (Heuer, p. 264.)
+8. **Choose indicators.** Name the next observable development that would strengthen or weaken the conclusion, its source, the date it could be known and what action would change. Retain surviving minority views if different developments would vindicate them. (Hendrix and Major, ch. 5, pp. 99–100.)
+
+**Published illustration.** In Heuer’s hypothetical matrix, the reported purchase of dual-use tubes is consistent with all three proposed states of a program. High credibility and relevance still leave that row unable to distinguish the alternatives. Separately, the chapter’s warning example asks whether preparations once visible would remain observable after an earlier intervention. The reliability of a negative observation depends on the ability to detect the event. (Table 16.1, item 3, pp. 254–255, and p. 261.)
+
+### Applied example · The missing callback
+
+A candidate received a submission receipt but no callback. The decision is whether to spend the last available afternoon reworking this application or pursuing another opening. Consider the following **fictional** evidence about a single team, requisition and round. Assume a callback counts only if the recruiter sends an invitation.
+
+| Observation | Invitations have yet to start and this file awaits review | Invitations started and this file awaits review | This file was rejected |
+|---|---|---|---|
+| Automatic submission receipt | C | C | C |
+| Dated invitation to another applicant for this exact round | I | C | C |
+| Recruiter confirms this file remains in the unread queue | C | C | I |
+
+Other possibilities include a reviewed file awaiting a decision or a delivery error. The two informative observations answer different questions. The dated invitation shows that invitations began. The file-specific confirmation weighs against rejection and a completed review. Together they support pending review after the first invitations. A receipt alone could not do either job. If the invitation was for a different team, the timing of this team’s invitations reopens. If the recruiter merely described a general backlog, this file’s status reopens. Check whether replacement materials are accepted and would be read. If they cannot be used before the deadline, protect the other opening. Silence alone never identifies a reviewer’s motive.
 
 ## Key Assumptions Check
 
-Trigger: before committing to a consequential judgment, or when a conclusion feels solid without obvious reason.
-1. List the assumptions the current line of reasoning rests on (the things being taken for granted).
-2. For each, ask: why do we believe this? What would happen to the judgment if it were wrong?
-3. Classify each as solidly supported, correct-with-caveats, or unsupported/questionable.
-4. Flag any *linchpin* assumption — one that, if false, collapses the conclusion. Refine or re-source it before proceeding.
+Write the current conclusion. List what must be true for it to hold. For each premise ask where it came from, why it should still hold, which circumstances would defeat it and what the answer becomes if it fails. Separate a necessary premise from an attractive extra benefit. (Clark, ch. 4, p. 127, ch. 7, p. 214. Hendrix and Major, ch. 5, p. 98.)
+
+For each *linchpin* premise, record support, qualification or unresolved status. “This seminar will produce a usable writing sample” may require individual authorship, permission to share, a substantial assignment and completion before recruiting. Verify the disputed link. If the due date is too late, a good seminar may still be worthwhile for learning. Reprice it without the recruiting benefit.
 
 ## Quality of Information Check
 
-Trigger: before relying on a body of evidence for a consequential call.
-- Review the sources for accuracy, and for whether they are genuinely **independent** of one another (multiple accounts tracing to one origin are one source).
-- Distinguish what is verified fact from what is assumed or inferred within the evidence itself.
-- Note gaps, dated items, and anything a source had reason to shade. Mark single-sourced claims as provisional.
+Check accuracy periodically as the evidence changes. Clark describes the check and then gives his own complementary review of source, channel and evidential credentials (ch. 7, pp. 221–238, 252–254).
 
-**Deception-aware extension** — apply when a source has a financial interest in the answer (recruiters, paid admission consultants, educational agents, program marketing, ranking-driven self-reports):
-- Ask what the source is compensated for, and whether the compensation depends on the user's decision going one way.
-- Ask whether an unfavourable fact would ever reach the user through this channel. A source that structurally cannot report bad news is not corroboration.
-- Separate the source's **verifiable claims** (which can be checked against an official register) from its **unverifiable claims** (placement rates, "we have great relationships"). Route the second kind to provisional.
+- Could the originator observe this fact and interpret it competently? An employee can know personal experience while lacking access to aggregate decisions. A single authoritative, applicable decision can settle a status question.
+- Trace the report through intermediaries to the earliest record. Check wording, date, scope, omissions and changes in definitions. Independent observers of the same event may corroborate it. Three quotations of one survey still represent one survey.
+- Check what the evidence can distinguish. A true statement that the school offers interviews says little about access for a particular degree. A placement rate can be tested if the denominator, outcome definition, period and observation coverage are available.
+- Use missing evidence only after asking whether the event should have left a trace in this record by now. Check completeness, update lag, access and ordinary exclusions.
 
-## Indicators / Indicators Validator™
+**Deception-aware source review.** When a consultant, recruiter or program has a financial interest, ask who pays, whether payment depends on enrollment or hire, which outcomes the channel can observe and whether unfavorable cases would appear. Verify the specific claim. A curated page can establish what is advertised. Intentional concealment or manipulation requires additional evidence. Compare delays, privacy limits, errors and differing definitions first. (Bruce and Bennett, ch. 8, pp. 122–123, 133–134.)
 
-Trigger: whenever a strategy or forecast is issued (pairs with ACH step 8).
-- Define concrete, observable indicators that would show a scenario developing or a strategy's key assumption failing.
-- Keep only **diagnostic** indicators: one that is equally consistent with every outcome is useless. A good indicator is consistent with the outcome it tracks and *inconsistent* with the alternatives.
-- Tie each indicator to the revision it should trigger: *if [indicator], then [what changes]*.
+## Compare actions after testing the claims
 
-## Hypothesis and option generation
+### Decision Matrix · advisor adaptation
 
-Use when the list of options is suspiciously short — the most common upstream failure, since no downstream technique can rescue a set that omits the right answer.
+1. Set the time horizon and realistic alternatives. Record each hard requirement as met, failed or unresolved. Remove confirmed failures from the feasible set. Keep separate conditional comparisons for unresolved eligibility. Verify the precise rule, any applicable exception and who can grant it.
+2. Choose distinct criteria tied to the student’s goals. Define what a poor and excellent result mean on each one. Avoid counting one introduction under prestige, access and network. Keep actual cash costs visible.
+3. Ask how much the student values improving each criterion from its low to its high endpoint. Assign weights for those changes before reviewing option totals. Use the same direction for every scale. Identify assumptions behind any inferred weight.
+4. Score each option against the same anchors and record evidence or a plausible range. Leave unsupported values unknown. Use a weighted sum only if trade-offs are acceptable and the scores represent meaningful differences. Use a direct comparison if one consideration takes priority over all others or the benefits depend on each other.
+5. Compare the leading option with its nearest feasible rival. Show what drives the margin. Vary disputed scores and priorities, including combinations that move together. Identify the point of reversal. A change in values calls for a choice by the student. A change in a disputed fact calls for evidence.
 
-- **Structured Brainstorming** — a divergent pass with no evaluation permitted, then a convergent pass that groups and prunes. Silent written generation before discussion when one voice would otherwise dominate (Nominal Group Technique).
-- **Starbursting** — generate *questions* rather than answers, systematically across who / what / when / where / why / how. Useful at intake, when the real task is finding out what has not been asked.
-- **Multiple Hypothesis Generation** — build the option set combinatorially (e.g., program type × specialization × jurisdiction) rather than by recall, so that unglamorous but viable combinations survive to the matrix.
-- **Cross-Impact Matrix** — list the variables or actors, then examine each *pair* and state how one affects the other. Surfaces interactions that a linear list hides (e.g., how a funding decision constrains a visa category, which constrains a work option).
+**Worked choice.** Two equally affordable paid placements meet the student’s requirements. Suppose the student values moving from no supervised revision to repeated supervised revision 60% and moving from no hearings to regular observation 40%. On a hypothetical 0–10 scale, A scores 8 and 3, B scores 5 and 7. The weighted scores are 6.0 and 5.8. With revision weight w and hearing weight 1 − w, A’s advantage is 7w − 4. The choice reverses below 4/7, about 57%. If A offers one fewer revision than expected and its score falls to 7, the lead also vanishes. Ask who will read a second draft before accepting. If the two experiences only matter together, ask which placement permits following *the same motion* from draft to hearing and compare that directly.
 
-## Decision Matrix
+**Pros-Cons-Faults-and-Fixes · advisor adaptation.** For each advantage, identify the condition under which it fails. For each disadvantage, identify a remedy, cost, deadline and person able to deliver it. Recompare the modified options. A remedy contingent on approval remains conditional. The number of pros and cons cannot decide the choice.
 
-Trigger: choosing among several concrete options against multiple criteria — the standard shape of a school or offer comparison.
-1. List the options as columns and the criteria as rows.
-2. **Weight the criteria before scoring any option.** Weighting after the scores are visible is rationalization.
-3. Score each option against each criterion.
-4. Compute, then — critically — **inspect the result rather than obeying it.** The matrix's function is to expose which criterion is actually driving the choice and how thin the margin is, not to make the decision.
-5. Run sensitivity: which single weight or score, if changed, flips the ranking? That is the fact to verify and to watch.
+## Challenge a favored account or plan
 
-Pair with the core's ranking discipline: an option that is disqualified on a hard constraint does not get rescued by a high total.
+- **Devil’s Advocacy.** Build the strongest evidence-based case against a settled view. State what would lead to accepting it. If the objection is only a ritual assignment, solicit a genuinely different interpretation or evidence. Hendrix and Major recommend the practice (ch. 5, pp. 97–99). George and Bruce question the evidence that the technique reliably opens minds (conclusion, pp. 302–303). Judge the result by the assumption exposed or inquiry changed.
+- **Red Hat Analysis · advising application of perspective taking.** Ask what the gatekeeper could see, what they must accomplish, whose approval they need and what competing candidates they face. Compare this reconstruction with actual instructions or observed decisions. Preserve uncertainty about private preferences. Hendrix and Major’s **Red Teams** exercise addresses mirror imaging (ch. 5, pp. 102–103). A single reconstruction gives a hypothesis about the gatekeeper, never an independent team judgment.
+- **Premortem.** Imagine the accepted plan failed. Invite each participant to identify a cause before hearing the preferred view. Address the earliest preventable failure. The exercise gives people permission to raise doubts. It does not measure likelihood. (Tetlock and Gardner, ch. 9, pp. 202–203.)
+- **What If? Analysis.** Assume a surprising development occurred and reconstruct a plausible sequence. Ask which signs were observable before commitment. Unlike a premortem, the surprise can be favorable. Compare the result with the ordinary path. (Advising procedure drawing on Bruce, ch. 12, p. 205, and Clark, ch. 14, p. 506.)
+- **Structured Self-Critique · advisor adaptation.** Restate what would have to be true, remove evidence supplied by advocates, identify an observation the favorite explains poorly, then test whether an omitted account fits better. State what changed. Compare any independent assessments at the level of disputed evidence or assumptions before smoothing the wording. (Heuer, pp. 257–258, Bruce, ch. 11, pp. 185–186.)
 
-## Pros-Cons-Faults-and-Fixes
+## Plan for change
 
-Trigger: an option is leading and the task is to strengthen or break it, not to re-rank the field.
-1. List pros and cons.
-2. **Faults** — challenge each pro: under what conditions does it fail to hold?
-3. **Fixes** — for each con, ask whether a modification neutralizes it, or whether it is structural.
-An option whose cons are all fixable and whose pros are all fault-prone is weaker than its list length suggests.
+**Alternative Futures Analysis.** Choose two consequential uncertainties that can vary separately. Define meaningful endpoints and cross them. For instance, combine an early or late award notice with a refundable or binding deposit. For each feasible combination, trace what the candidate could still do by the payment deadline. Remove impossible combinations and identify the first observable change. The four cells carry no presumption of equal probability. (Hendrix and Major, ch. 5, pp. 103–104.)
 
-## High Impact/Low Probability Analysis
+**Cross-Impact Matrix.** If the factors affect one another, take each ordered pair. How would an earlier development change the likelihood, timing or form of the later one? Try the reverse order. A delayed award may prevent a deposit. A paid deposit might change access to further aid consideration. Verify those links separately. (Clark, ch. 14, pp. 518–519.)
 
-Trigger: an outcome that is unlikely but would be ruinous and is being ignored *because* it is unlikely — visa refusal, funding withdrawal, program closure, a credential not recognized.
-1. Name the outcome plainly and assume it happens.
-2. Identify the plausible pathways that would produce it.
-3. Specify the observable early indicators for each pathway.
-4. Identify what mitigation is available now and what its cost is.
-The output is not a probability. It is a contingency and a watch-list, which is what the user needs regardless of the probability.
+**High-Impact/Low-Probability Analysis.** Define the adverse outcome, why the loss matters and how it might arise. Locate triggers, changes in momentum, branch points and opportunities to prevent or soften the loss. Price a precaution against the loss it could actually prevent. A detailed path makes preparation possible without establishing a probability. (Clark, ch. 12, pp. 437–438, ch. 14, p. 506.)
 
-## What If? Analysis
+**Indicators and indicator validation · advisor adaptation.** List expected observations for each surviving account. Cross each observation against the others. Record who would know, whether the sign is visible, how early it would arrive, what could mimic it and what finding would reverse the action. Recheck missing signals against delay and coverage. Hendrix and Major describe counting changes (p. 99). Apply Heuer’s diagnosticity check before giving a count weight (pp. 256, 262–263). One authoritative decision can outweigh many derivative reports. A signal shared by all scenarios may still prompt a common precaution. Keep it separate from signals that distinguish scenarios. (Clark, ch. 14, pp. 521–522.)
 
-Trigger: a conclusion is stable and confidence is high. Assert that the surprising event **has already happened**, then reason backward to how — the reframing that a straight probability estimate suppresses.
+## Decision rules
 
-## Challenge techniques (Heuer & Pherson, ch. 9)
-
-Reserve for high-stakes or contested conclusions. Their common purpose is to break an established mental model, since postmortems of major analytic failures repeatedly identify an unquestioned mindset as the driver.
-- **Devil's Advocacy** — deliberately build the strongest case *against* the leading conclusion.
-- **"What would have to be true?"** — for the leading option, state the conditions that must hold for it to be correct, then test whether they do.
-- **Red Hat Analysis** — model the decision from the other party's point of view (here: the admissions committee, examiner, or employer) using *their* incentives and constraints, not your own.
-- **Premortem** — assume the chosen course has failed; work backward to the plausible causes; address the reachable ones now.
-- **Structured Self-Critique** — a team or checklist pass that interrogates the group's own conclusion for the assumptions and evidence gaps it is motivated to overlook.
-- **Outside-In Thinking** — before analyzing the specific question, list the external forces that could act on it (regulatory, economic, institutional, political) and ask which reach this case. Counters the tendency to reason entirely inside the frame the user brought.
-
-## Reporting the output
-
-Whatever the technique, the deliverable back to the user follows the core's rules: the ranked options with the rejected ones named and the reason for rejection, the linchpin assumption identified, the sensitivity fact stated, and the watch-list handed over. **A technique that produces a conclusion but not its trip-wires has not been finished.**
+- Test explanations against evidence. Compare actions against verified constraints and the student’s priorities.
+- Examine the strongest adverse evidence, including source dependencies. A missing trace carries weight only where detection was reasonably expected.
+- Distinguish a fragile factual premise from a close trade-off. Seek a decisive fact while it could still affect the choice.
+- For a consequential recommendation, state the strongest feasible alternative, the reason for the choice and the observation that would change it. For a narrower question, report only what the check established.

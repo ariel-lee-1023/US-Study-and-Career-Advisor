@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": 24,
+      "filename": "Excellent Sheep (Deresiewicz William).md",
+      "title": "Excellent Sheep",
+      "author": "William Deresiewicz",
+      "year": 2014,
+      "source_language": "English",
+      "module": [
+        "excellent-sheep.md"
+      ],
+      "sha256": "a702f1eba81839cd7b5fdcbad8389eb535cb2b2868df7492e0641734ad72013b",
+      "lines": 1460
+    },
+    {
+      "id": 25,
+      "filename": "大学之路：陪女儿在美国选大学 (吴军).md",
+      "title": "大学之路：陪女儿在美国选大学",
+      "author": "Wu Jun",
+      "year": 2015,
+      "source_language": "Chinese",
+      "module": [
+        "choosing-a-university.md"
+      ],
+      "sha256": "bbfc107dc79d06f7cf487d69165c2de949b42e9a75b2cc4fd98a27685bc2e417",
+      "lines": 22244
+    }
+  ]
+}

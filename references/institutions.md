@@ -1,101 +1,72 @@
-# references/institutions.md
+# How a university allocates money and authority
 
-**Source:** John R. Thelin, *American Higher Education: Issues and Institutions* (Core Concepts in Higher Education, Routledge).
-**Trigger:** load on **how U.S. universities and law schools are structured, stratified, funded, or governed — and what a given institution is optimizing for**.
-**What this file is:** the institutional logic behind the behaviour a student encounters. No temperament language.
+**Sources:** John R. Thelin, *American Higher Education: Issues and Institutions* (Core Concepts in Higher Education, Routledge), as represented in the existing advisor. For contrasting uses of university resources, see Wu Jun, ch. 5 §§1–5 and ch. 11. For incentives in rankings and teaching, see Deresiewicz, chs. 4 and 9–10.
 
-> **Vintage note.** Structure and mechanism below are durable; figures, programme names, and policy specifics are not. Aid-programme acronyms, tuition levels, and federal policy in particular change and must be verified.
+**Trigger:** A school’s structure, aid policy, reported resources, selectivity, international recruitment or authority over an opportunity could change the answer.
 
----
+**What this file is:** An institutional analysis of a program from a student’s point of view. The tests and calculations below are advisor applications. The earlier Thelin attribution is at book level. Verify the edition and passage before attributing a specific formulation or quotation.
 
-## 1. Why this module exists
+> **Vintage note.** Use the budget, award terms, course rules, reporting definitions and governance documents for the relevant campus, degree, year and student. An undergraduate example can expose a question about a professional program. Answer it with evidence for that program.
 
-A student experiences admissions decisions, tuition, aid offers, and programme design as things that happen to them. They are outputs of an institution with a budget, a governance structure, and a position in a status hierarchy. **Predicting institutional behaviour requires knowing what the institution is optimizing for** — and it is usually optimizing for two things at once: prestige and revenue, which are related but not identical.
+## 1. Start with a decision the institution has to make
 
-This is the module the core reaches for when running Red Hat Analysis on a school (`toolbox.md`), and it supplies the *why* behind the warnings in `llm-pathway.md` about revenue-driven programmes.
+Trace one scarce resource, such as a writing seminar seat, from authorization to use. A department may supply the instructor, a professional school may control enrollment, a separate unit may retain the tuition and a funder may restrict eligibility. Record who can promise access, who can withdraw it and who pays for a place. The same person need not hold all three powers.
 
-## 2. Cost, price, and net price — the distinction that governs every aid conversation
+Separate **access** to higher education from **choice** among particular institutions. An award can make attendance possible while leaving a preferred program out of reach. A university can pursue teaching, public service, research, prestige and financial stability at the same time. Ask which objective governs the disputed decision and what behavior would distinguish it from the alternatives.
 
-Thelin insists on separating three terms that journalists, legislators, counsellors, and families use interchangeably:
+## 2. Three accounts of the same year
 
-- **Cost** — what the institution spends to provide instruction, facilities, housing, dining, libraries, and administration. An institutional figure.
-- **Price** — what the institution publishes as the charges to students and families: tuition, fees, room and board, books, supplies. The advertised figure, often called the *sticker price*.
-- **Net price** — what a *particular* student actually pays after grants, loans, and discounts from all sources. The only figure that matters to that student.
+| Account | Include | Common mistake |
+| --- | --- | --- |
+| Institutional cost | Expenditure to provide an activity, with an explicit allocation of shared expenses | Treating average institutional spending as the cost of one more student |
+| Published charges and attendance budget | Separate tuition and mandatory fees from housing, insurance, books, travel and other living costs. Distinguish direct bills from estimates. | Adding the published attendance total to tuition already included in it |
+| Student net price | Use a common attendance budget less applicable grants, scholarships and waivers, counted once. Reconcile the result to the award letter. | Subtracting borrowed money or treating possible work as a guaranteed discount |
 
-**Consequences:**
-- The published price is a list price, and comparing schools on it compares almost nothing.
-- Cost and price move independently. A rising price is not evidence of rising cost, and a school can have high cost and low net price or the reverse.
-- The right question to a school is never "what does it cost" but "what will *I* pay" — and net price is only knowable after an aid decision.
+**Worked comparison.** Over one year A lists 50,000 in tuition and fees, 20,000 in other costs, a 12,000 grant and a 25,000 loan. B lists 44,000, 18,000 and a 6,000 grant. The net prices are 58,000 and 56,000 in the same currency. A’s loan could reduce the immediate unfunded amount to 33,000 if fully disbursed without deductions. It creates a repayment obligation. With a 2,000 difference, an additional 3,000 guaranteed waiver at A would reverse the price ordering. Confirm whether it displaces another grant.
 
-Two further distinctions Thelin draws:
-- **Access vs. choice.** Being able to attend college at all is a different policy question from being able to attend a *particular* one. Aid systems often serve one and not the other.
-- **Need-based vs. merit-based aid.** These have different institutional purposes: need-based aid serves access; merit aid is a recruiting instrument that buys desirable students, and it competes with need-based aid for the same pool.
+- For each award check eligible charges, full-time conditions, renewal, grade and credit requirements, caps, disbursement and withdrawal consequences. A tuition-only waiver cannot pay rent. Need and merit criteria can overlap. Check the actual funding pool before assuming competition between them.
+- Where an award is pending, bound the comparison under no award, documented minimum and a plausible conditional offer. State the grant needed to change the choice. Give the timing of deposits and reimbursements separately.
+- Maintain a cash calendar alongside the economic comparison. Include required up-front funds, loan fees and interest, exchange-rate exposure and earnings forgone relative to the best alternative. Keep expenses common to both choices visible for affordability but count only their difference for incremental value. Do not count principal again as a second educational expense. See [Study and qualification pathways](llm-pathway.md).
 
-Thelin also names the **"three Rs"** of the contemporary landscape — rankings, ratings, and rivalries — as the framework within which families now navigate.
+## 3. Distinguish explanations for rising expenditure
 
-## 3. Why costs rise: two competing theories
+**Howard R. Bowen’s revenue theory of cost.** Institutions competing for excellence and prestige can find uses for each increase in resources. Look for discretionary expansion after unrestricted income rises. Compare spending, aid, reserves and charges separately. The hypothesis allows new income to fund student aid. It cannot predict a particular applicant’s award.
 
-Both are named theories with named authors and they explain different things.
+**William J. Baumol and William G. Bowen’s cost disease.** When comparable wages rise elsewhere, a labor-intensive service with little scope to raise output per hour can become more expensive at constant quality. Check compensation per hour, hours per comparable service and who now does the work. A move from individual critiques to a large lecture can lower cost by changing the service.
 
-**Howard Bowen's revenue theory of cost.** Institutions pursuing excellence raise all the money they can and spend all the money they raise. Bowen's finding was dispassionate and data-based: there is always a "good use" for additional funds, because improving education is open-ended and never finished — so the thirst for resources is rarely exhausted. Institutions climbing in prestige and selectivity are especially predisposed to spend.
+**Academic arms race.** Relative standing can reward spending that mainly matches competitors. Examine rankings, ratings and rivalries separately. Look for changes following a formula change, competition over a target group or investment in a visible amenity. A price increase could also reflect appropriation cuts, changes in class size, mix of programs or a larger aid budget. Compare net receipts and spending per comparable student before choosing among explanations.
 
-**Baumol and Bowen's disease theory (cost disease).** Drawing on studies of performing-arts organisations and skilled professional practices: in labour-intensive, quality-dependent enterprises, costs spread and cannot easily be cut. A string quartet cannot cut costs by dropping to three players. Meanwhile the pursuit of excellence means paying more for top talent. A university is in some ways a federation of many high-performance units — an opera programme, a surgical unit, a top-ranked department, a varsity team — and the syndrome repeats in each.
+## 4. Follow the marginal dollar
 
-Together these produce what Thelin calls the **academic arms race**: a small circle of well-resourced institutions bid for the best applicants, faculty, and fellowships, their prestige rises, and they set a pattern and a pace that other institutions envy and imitate — including institutions that cannot afford it.
+A **responsibility center management** budget can credit revenue and allocate costs to the unit responsible for an activity. Obtain the local formula. The unit teaching a course, the unit enrolling the student and the central administration may divide the revenue. Central assessments, transfers, waivers, dedicated grants and extra staffing can change both the size and sign of the marginal return.
 
-**What this predicts:** a school will not become cheaper because it becomes richer; new revenue is absorbed. Aspiring institutions spend hardest, so mid-tier schools climbing in the rankings are often where discretionary merit money is most available.
+Compare the amount a unit retains from an additional student after aid and assessments with the incremental instruction, advising and placement costs it bears. A spare seat and a seat that requires another section differ. A department that supervises visitors but receives little of their tuition may ration places. A central transfer could alter that incentive. Wu’s account of cross-registration (ch. 5 §4) suggests checking both the transfer and the actual seat rule.
 
-## 4. Budgets and how money moves internally
+Distinguish a cross-subsidy from restricted funding or an accounting allocation. Compare planned, actual and committed spending over several periods. A budget records past obligations as well as current choices. Separate a program’s **merit** in performing its work from its **worth** to the institution given its mission and alternatives. Make the student’s assessment separately.
 
-- **RCM — Responsibility Centered Management.** A budgeting model adopted by many universities from the early 1990s onward in which individual units retain the revenue they generate and bear their own costs. **This is the single most useful fact in this module for reading a graduate programme.** Under RCM, a professional school has a direct financial interest in enrollment, and a programme that generates tuition with low marginal cost is attractive to the unit regardless of its academic merit. This is the mechanism behind the "cash cow" warning in `llm-pathway.md` — not a moral failing but a budget structure.
-- **Cross-subsidy.** Even without RCM, each institution has discretion to subsidise activities its trustees and president consider important. Some units are net contributors and some are net consumers, and which is which is rarely disclosed.
-- **Merit vs. worth.** Thelin's distinction for programme evaluation: a programme may be genuinely excellent (merit) and still not be worth its cost to *this* institution given its mission (worth), or vice versa. It is the question a dean asks about a programme, and a useful one for a student to ask too.
-- **Essential vs. peripheral activities**, and the **paradox of the budget** — that a document presenting itself as a neutral accounting is in fact the institution's statement of priorities. Reading a budget tells you what a school actually values, as distinct from its mission statement.
-- **Privatisation** of public institutions: as state appropriations decline as a share of revenue, public universities behave more like private ones — including in pricing to out-of-state and international students, who become a revenue strategy.
+## 5. Locate the decision maker
 
-**What this predicts:** where a student sits in the revenue structure shapes how they are treated. International students paying full price at a unit under RCM are a revenue source, and the recruitment intensity directed at them should be read accordingly.
+**Shared governance** divides decision rights among boards, officers, faculty and administrative units. Map who proposes, consents, implements, decides exceptions and hears appeals. Check written delegation and local practice. A registrar may record a credit that a degree committee must approve and an external evaluator must assess separately.
 
-## 5. Governance: why the institution behaves incoherently
+**Organized anarchy** and the **garbage can model** draw attention to unclear goals, uncertain procedures and changing participation. Problems, available solutions, participants and occasions for decision may come together because of timing. Test the explanation against committee minutes, agenda dates, earlier proposals and turnover. A stalled request can also reflect a binding rule, conflicting versions or a genuine capacity limit.
 
-Thelin's organisational picture, which is essential for calibrating expectations about institutional responsiveness:
+**Managerial change** can move day-to-day control to specialized offices without moving final authority. Check the processing queue and the appeal path. When answers differ, reconcile campus, date, degree and terms first. Put the same narrow question to the deciding office and preserve any written conditions. Leave the conflict open if the deciding office has yet to respond.
 
-- Organisational theorists describe colleges and universities as sites of **"organized anarchy"**, including the **garbage can model** of decision-making, in which administrators hold solutions and search institutional flotsam for problems those solutions fit.
-- The underlying condition is that a campus houses numerous groups with multiple and often disparate goals. Thelin's borrowed image: a round soccer field, tilted, on which every player brings their own goal, ball, rules, and scoreboard.
-- This does **not** mean nothing is accomplished. It means comparisons to a factory or a single-product company are simplistic, and that the campus is better read as a marketplace of activities.
-- **Shared governance** distributes authority among trustees, administration, and faculty; the faculty's authority over curriculum and academic standards is real and is not the administration's to override casually.
-- Bureaucracy is not the pathology it is taken for. Thelin argues an excellent bureaucracy — payroll, registrar, financial aid, grant administration — is *essential* to academic work, and its competence is noticed only in its absence. Mid-level administrators occupy something like a middle stratum: consequential, under-acknowledged at home.
-- The **managerial revolution** has expanded administrative staffing and professionalised it, changing where decisions are actually made.
+## 6. Compare institutions on the relevant scale
 
-**What this predicts, practically:**
-- There is often no single person who can answer a cross-cutting question, and no contradiction is implied when two offices give inconsistent answers. **Get the answer from the office that owns the decision** — the registrar for credits, the international office for visa status, the bar authority for eligibility, financial aid for aid.
-- A commitment from a faculty member is not a commitment from the institution, and vice versa.
-- Slowness is usually structural, not personal, and should be planned around rather than argued with.
+Research intensity, regional mission, liberal arts teaching, open access, minority-serving status and ownership describe different dimensions that may overlap. Check the version and purpose of a Carnegie classification. Association membership and reputation can inform a research comparison. Neither establishes contact with a teacher, clinical responsibility or access to employers.
 
-## 6. Stratification and institutional type
+Use the same reporting boundary. A medical center, affiliated laboratory or separate foundation can dominate institutional totals while providing little to a particular school. Wu’s table 5.1 counts the Applied Physics Laboratory for Johns Hopkins while excluding the Jet Propulsion Laboratory for Caltech. Check the reporting rule and compare the relevant departments. See [Wu Jun](choosing-a-university.md).
 
-American higher education is not a system but a landscape of institutional types with different missions, funding models, and constraints: research universities, comprehensive and regional institutions, liberal arts colleges, community colleges, minority-serving institutions, and for-profits — the last of which Thelin insists on including rather than treating as an aberration.
+## 7. Test the proposed benefit
 
-- **Carnegie classification** is the standard descriptive framework and is about institutional type and activity, not quality — though it is routinely misread as a ranking.
-- Membership signals such as the **Association of American Universities** mark research standing.
-- Prestige is unusually **sticky**: it accrues slowly, is defended vigorously, and correlates with resources more than with instructional quality.
-
-**Reading rule:** identify the institution's type and funding position before interpreting any of its behaviour. A regional public under budget pressure, an elite private with a large endowment, and a for-profit have genuinely different objective functions, and the same action means different things at each.
-
-## 7. Research, philanthropy, and internationalisation
-
-- **Research and development** operates on external funding with its own compliance apparatus, and indirect-cost recovery is a real institutional interest. Research capacity is not evenly distributed and is not the same thing as teaching quality.
-- **Fund-raising and philanthropy** are a distinct revenue stream with a distinct logic; donor priorities shape what gets built and funded, and named gifts are visible evidence of where institutional attention has gone.
-- **Internationalisation** is treated as one of the major contemporary developments — and it is driven by a mixture of genuine academic mission and revenue strategy. **Both motives are usually present simultaneously**, and a student is better served by assuming both than by assuming either alone.
-
----
+- **Research and giving.** Separate grant-funded projects and indirect-cost recovery from unrestricted operating income. For a named gift check restrictions, payout, timing and student eligibility. Ask who supervised the last student in this degree. Compare [Excellent Sheep](excellent-sheep.md) on the incentives for intensive teaching.
+- **Public funding.** Examine appropriations per student in comparable purchasing power as well as their share of revenue. A falling share can occur as other sources grow. Confirm residency rules, tuition authority and earmarks before attributing a charge to reduced state support.
+- **International recruitment.** Compare who receives recruiting effort with who receives advising, course seats, integration and career services. Inspect staff capacity and outcomes by degree. Strong recruiting alone establishes neither educational quality nor exploitation. Ask what additional resources followed added enrollment.
 
 ## Decision rules
 
-- **Never compare schools on sticker price.** Compare net price, and treat it as unknown until an aid offer exists.
-- **Ask what the unit's budget structure is.** Under RCM, enrollment is revenue for that unit, and recruitment intensity should be discounted accordingly.
-- **Institutions absorb new revenue** (Bowen). Expect price to track prestige ambition, not cost.
-- **Aspiring institutions spend hardest.** Discretionary merit money is most available where a school is climbing, not where it has arrived.
-- **Read the budget, not the mission statement**, for what a school values.
-- **Route questions to the office that owns the decision.** Inconsistent answers across offices are normal and not evidence of bad faith.
-- **Classify the institution before interpreting its behaviour** — type, funding position, and prestige trajectory.
-- **Assume mission and revenue motives coexist** in international recruitment; act on the revenue one when assessing claims, on the mission one when assessing the education.
+1. Identify the person or body controlling the scarce opportunity and obtain evidence for this degree and term.
+2. Compare net prices, liquidity and incremental value separately. Show the threshold at which pending aid changes the decision.
+3. Treat institutional incentives as hypotheses. A credible alternative and an observable difference belong beside each.
+4. If access, cost or outcomes remain unknown, state which comparison remains possible and what commitment would be premature.

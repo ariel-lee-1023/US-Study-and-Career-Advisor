@@ -1,10 +1,14 @@
+# Validation record · 26 December 2026
+
+Use the [current structural report](module-validation-2026-12-26.json), [December additions](education-review-2026-12-26.md) and [review of the earlier modules](earlier-source-review-2026-12-26.md) together. The checker includes the two routed additions directly from the working tree. In a checkout it excludes unrelated private and untracked material. The existing 17-case advisor plan remains unrun. Separate Group exercises do not change its status. The record below describes an earlier release and its historical checks only.
+
 # Validation record — 2026-10-02
 
 This is a fold-in to an established task-module skill, not a new per-book library.
 
 ## Structural and editorial checks
 
-The destination-specific `check_module_layout.py` checks the canonical root, single relative discovery alias, renamed slug, 12 routed runtime modules, local Markdown links, README order, source/module counts, module headers, core and module ceilings, attribution placement, acceptance-plan structure and absence of published raw source artifacts. See `module-validation.json` for the actual result and runtime hashes. In a Git checkout it checks the publication index and intended runtime files; unrelated untracked private output remains outside publication. Stage intended changes before running it.
+The destination-specific `check_module_layout.py` checks the canonical root, single relative discovery alias, renamed slug, 12 routed runtime modules, local Markdown links, README order, source/module counts, module headers, core and module ceilings, attribution placement, acceptance-plan structure and absence of published raw source artifacts. See `module-validation.json` for the actual result and runtime hashes. In a Git checkout it checks the publication index and intended runtime files; unrelated untracked private output remains outside publication. The December checker can also verify local additions before staging.
 
 The core body is approximately 4,330 tokens against a 4,500-token ceiling. Each new module is below the locally chosen 8,000-token loading ceiling. These are size checks, not evidence of behavioral quality. Editorial review preserved the original study/application/writing scope, truthful candidate evidence, disclosure agency, language preference and source-boundary rules; the five previously existing domain modules other than toolbox/calibration remain byte-for-byte unchanged. The two reasoning modules only gain links to the production context.
 

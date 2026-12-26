@@ -1,0 +1,101 @@
+{
+  "scope": "Targeted checks. English sources and English advisor modules. Markdown line counts include apparatus. SHA-256 of original file bytes.",
+  "sources": [
+    {
+      "advisor_id": 3,
+      "markdown": "Superforecasting The Art and Science of Prediction (Philip E. Tetlock, Dan Gardner).md",
+      "sha256": "3de3be9ea73c7306d65dbafa485508fef21a29eeba0cfddf193aa2f9b4783387",
+      "lines": 3623,
+      "companion": "Superforecasting The Art and Science of Prediction (Philip E. Tetlock, Dan Gardner).epub",
+      "companion_sha256": "15af4e0b92d59266e465637093a638edb185f9608eeae51180267de6b70e812e"
+    },
+    {
+      "advisor_id": 13,
+      "markdown": "The-Oxford-handbook-of-recruitment-Yu-Kang-Yang-Trevor-Cable-etc.md",
+      "sha256": "f91709fe7f29880e26dfadc15a2b42158479dfdd8a6400a2ec35e182ce6ab8ea",
+      "lines": 47221,
+      "companion": "The Oxford handbook of recruitment (Yu, Kang Yang Trevor Cable etc.).pdf",
+      "companion_sha256": "653f44843000c204efaae5ff277887d3e1c4798063a931408fca3dd7f3e52290"
+    },
+    {
+      "advisor_id": 14,
+      "markdown": "Oxford-Handbook-of-Personnel-Assessment-and-Selection-Schmitt-Neal-Eds.md",
+      "sha256": "72ef89c36f9bd26ed621339da9a6a1e57f54aa6812581fcea0b93a55a0c427fe",
+      "lines": 22421,
+      "companion": "Oxford Handbook of Personnel Assessment and Selection (Schmitt, Neal (Eds.)).pdf",
+      "companion_sha256": "74931bf98321c57451c38fd3fb532c4389273192daf17d52cb6493c97d8a5403"
+    },
+    {
+      "advisor_id": 15,
+      "markdown": "Perspectives-on-organizational-fit-Ostroff-Cheri-Lee-Judge-etc.md",
+      "sha256": "7dec15f13f5af31ab8c2202006479e5ed28904a803496e1b742edbbdc53a886e",
+      "lines": 6998,
+      "companion": "Perspectives on organizational fit (Ostroff, Cheri Lee Judge etc.).pdf",
+      "companion_sha256": "cae26c960934684327ffcf73f4206f6d1af933582e08d31de14476f419a79e16"
+    },
+    {
+      "advisor_id": 16,
+      "markdown": "Pedigree-How-Elite-Students-Get-Elite-Jobs-Lauren-A-Rivera.md",
+      "sha256": "74f1677ebd339587ac84a9ceb039bd8b3c97959cf0aae3f2ff8cd33b21cb3af5",
+      "lines": 4313,
+      "companion": "Pedigree How Elite Students Get Elite Jobs (Lauren A. Rivera).pdf",
+      "companion_sha256": "9acd41a01cb9f2cea7b1d54e4056169823a0b39810a4967fd5740949f62d2c63"
+    },
+    {
+      "advisor_id": 17,
+      "markdown": "Working-Identity-Unconventional-Strategies-for-Reinventing-Your-Career-Herminia-.md",
+      "sha256": "6a18cf62b35422394b34d66aa57b7574dfa9fe4d3a1df7faccf3d4c9a5e00ced",
+      "lines": 2969,
+      "companion": "Working Identity Unconventional Strategies for Reinventing Your Career (Herminia Ibarra).pdf",
+      "companion_sha256": "3f1a190bbf66508b9fa9effb0dfb1c16e4a8163f2016433a7680dc8a9ff29dc6"
+    },
+    {
+      "advisor_id": 18,
+      "markdown": "The-2-Hour-Job-Search-Using-Technology-to-Get-the-Right-Job-Faster-Steve-Dalton.md",
+      "sha256": "0d986cb362cb52a19a9cfe405768e0cbf4cbf9ba5183ca2110f7924bd218ce16",
+      "lines": 2830,
+      "companion": "The 2-Hour Job Search Using Technology to Get the Right Job Faster (Steve Dalton).pdf",
+      "companion_sha256": "6df7de53ca96bf1631ba3877e02cb716555630519abb55e3bb8b4d6a88a1633b"
+    },
+    {
+      "advisor_id": 19,
+      "markdown": "Scaling-People-Claire-Hughes-Johnson.md",
+      "sha256": "7ff7d0847ffbe5d6e55d6b248bea8793ecf0b6b77b9e10f8d008b129bb03423f",
+      "lines": 5301,
+      "companion": "Scaling People (Claire Hughes Johnson).pdf",
+      "companion_sha256": "8d4af3d391ecaf3b7e62abed9719b2fa9c5414d48e9d6cb438735661af5e2325"
+    },
+    {
+      "advisor_id": 20,
+      "markdown": "Evidence-Based-Recruiting-How-to-Build-a-Company-of-Star-Performers-Through-Syst.md",
+      "sha256": "9ef3f767e9e146716b69653c5d5bb576e6fe2e7ca0b322ccbbffa9e229b82993",
+      "lines": 3827,
+      "companion": "Evidence-Based Recruiting How to Build a Company of Star Performers Through Systematic and Repeatable Hiring Practices (Atta Tarki).pdf",
+      "companion_sha256": "ab047d88c0f91867c6a0438e472f7d4913cc8bfacb5fc8425763e5dbc3833dfa"
+    },
+    {
+      "advisor_id": 21,
+      "markdown": "Intelligence-Analysis-A-Target-Centric-Approach-Robert-M-Clark.md",
+      "sha256": "708f6deeb3be3e4bd05a255325938bafa678f34b9109c0e46ba0fb4babee8ef4",
+      "lines": 8082,
+      "companion": "Intelligence Analysis A Target-Centric Approach (Robert M. Clark).pdf",
+      "companion_sha256": "ad4d7b17eb104db68d7ce0f5d94abe30a777f97d9b095d7cc6d5384673c8153a"
+    },
+    {
+      "advisor_id": 22,
+      "markdown": "Analyzing-Intelligence-Origins-Obstacles-and-Innovations-Roger-Z-George-James-B-.md",
+      "sha256": "cdf32bf45ffae58c235407f737b4115d7a80fb43e860f69ddaacd0a89898398a",
+      "lines": 5651,
+      "companion": "Analyzing Intelligence Origins, Obstacles, and Innovations (Roger Z. George, James B. Bruce)).pdf",
+      "companion_sha256": "9281e7ce43c542ff2e7abfc93dfc802bca73b8ae053460667ac9eb8f8c577f56"
+    },
+    {
+      "advisor_id": 23,
+      "markdown": "Communicating-with-Intelligence-Writing-and-Briefing-for-National-Security-M-Pat.md",
+      "sha256": "7d0d16d6807eba1860d302450e0d3a57ad68b3cac255627fd9e1f44b2abca664",
+      "lines": 5469,
+      "companion": "Communicating with Intelligence  Writing and Briefing for National Security (M. Patrick Hendrix, James S. Major).pdf",
+      "companion_sha256": "af7d197cb7a4be710d23867e484ac5fac3b14870e85abe77b0e871eb0a00fd76"
+    }
+  ]
+}

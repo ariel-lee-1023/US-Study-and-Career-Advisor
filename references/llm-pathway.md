@@ -1,128 +1,94 @@
-# references/llm-pathway.md
+# From prior legal education to a usable qualification
 
-**Source:** George E. Edwards, *LL.M. Roadmap: An International Student's Guide to U.S. Law School Programs* (Aspen, 2011).
-**Trigger:** load on **LL.M./J.D. pathway mechanics, bar eligibility, or visa logic**. General school-selection and internship questions run on the core. Application essays also trigger `personal-statements.md`, followed by `humanizer.md` for sentence-level revision.
-**What this file is:** the structure of the pathway and the decision points along it. No temperament language.
+**Sources:** George E. Edwards, *LL.M. Roadmap: An International Student’s Guide to U.S. Law School Programs* (Aspen, 2011), as represented in the existing advisor. The source informs the sequence of questions and the selection categories. The checks and comparisons below are advisor applications. Verify the original before quoting the book or assigning a numbered taxonomy to it.
 
-> **Vintage warning — read before using anything below.** This source is from 2011. Its *structure* is durable: the sequence of decisions, the categories of program, the components of an application, the shape of the visa and bar systems, and the incentives operating on schools. Its *specifics* are not: deadlines, tuition, test requirements, score thresholds, visa procedures, work-authorization durations, and above all **bar eligibility rules** change, and several have changed materially since publication. Edwards himself flags bar rules as subject to change and directs readers to the state bar. Treat every number, deadline, and rule below as **structure to check against a current official source**, never as a statement of the present rule. Say so to the user each time one is used.
+**Trigger:** A law degree, foreign legal education, licensure, program choice, funding, immigration status or permission to work could rule a route in or out.
 
----
+**What this file is:** A way to identify dependencies and establish what a school, authority, employer or applicant can actually deliver.
 
-## 1. The pathway in sequence
+> **Vintage warning.** Treat historical examples as prompts for investigation. For a present decision check effective dates, governing authority, individual record and any pending determination. Leave a consequential condition open when current confirmation is unavailable. This file provides no determination of admission, licensure, status or work authorization.
 
-Decide *why* → decide *what kind* → decide *where* → get admitted → get funded → get a visa → complete the degree → convert it into work or licensure. Each stage constrains the next, and the constraints run backward: bar eligibility can determine which state, which determines which school, which determines the application. **Reason from the endpoint the user actually wants, not from the application deadline in front of them.**
+## 1. Define the endpoint and work backward
 
-The most common structural error is treating the LL.M. as the goal. It is an instrument, and which instrument depends on the endpoint: returning home with a credential, practicing in the U.S., academia, or a transitional year.
+Identify the intended work, location, horizon and what counts as success. Ask where the person wants the qualification recognized. Compare staying in the current role, direct entry, targeted experience, a different credential and deferral only where those options remain open. Respect settled exclusions.
 
-## 2. Program taxonomy
+Keep each necessary condition in a separate row. Record the evidence, decision maker, deadline, cost of waiting, substitute and status. Distinguish a binding refusal from an unresolved question. Do not let a high score on prestige compensate for an unmet requirement. The sequence of research can run backward from the endpoint while the sequence of deadlines runs forward from today.
 
-Edwards distinguishes **seven types of LL.M. program**, and separately **general vs. specialized** degrees.
+| Endpoint | Resolve first | What still needs evidence |
+| --- | --- | --- |
+| Return to an existing practice | Which regulator or employer would recognize which training? | Whether the work, responsibility or compensation actually changes |
+| Enter a particular US practice | Which jurisdiction, role and scope of work are intended? | Prior education review, qualifying route, admission, permission to work and an employer willing to hire |
+| Change specialty or move into a related field | Which work product or responsibility is currently beyond reach? | Training, evaluated output, market access and how a hiring manager would assess it |
+| Prepare for academic research | What writing, preparation and supervision does the proposed next step require? | Access to a reader, time to revise and actual policies for the degree and funding |
 
-- **General LL.M.** — broad exposure to U.S. law; maximum flexibility; usually the right default when the endpoint is uncertain or when bar eligibility is the point.
-- **Specialized LL.M.** — roughly a hundred specializations exist. Higher signal value where the specialization matches a demonstrated track record; a liability where it narrows options the user has not committed to.
-- **Research/thesis-based tracks** — some schools require a thesis, some permit it as an option, some prohibit it. This is a hard filter if the endpoint is an S.J.D. or academia, and it must be checked *before* applying, not after arriving.
+## 2. Compare program designs
 
-**Decision rule:** specialize only where the record already supports the specialization and the endpoint requires it. A specialized degree without a matching record reads as shopping, not commitment.
+General and specialized describe breadth. A thesis, clinic, directed research or coursework option describes the work. Check these dimensions independently. Examine required credits, prerequisites, mode, language, evaluation, writing supervision, restricted offerings, schedule and access across schools.
 
-## 3. Ranking, reputation, and the 218 criteria
+A broad degree may have little room left after prerequisites. A specialized program may still allow all required courses and produce a useful work sample. A newcomer to the specialty can show preparation and a credible transition plan. Test the student’s proposed timetable and its fallback against both the degree rules and each external objective. For research, ask whether a substantial paper, seminar or supervised project could serve the same purpose as a formal thesis. Check the receiving program’s requirements.
 
-Edwards' central corrective: roughly 6,000 students enter U.S. LL.M. programs each year across more than 100 programs; the small number of famous ones cannot absorb them, and the best school **for this applicant** is not the highest-ranked school. He organizes selection into **26 lettered groups of criteria (A–Z)**, approximately 218 individual criteria. The groups, compressed into decision clusters:
+## 3. Give the selection criteria a purpose
 
-- **Program design** — type of LL.M.; general or specialized; coursework and credit requirements; thesis or substantial writing; grading scheme; school and program size.
-- **People** — faculty; the J.D./LL.M./S.J.D. student body; LL.M.–J.D. integration; alumni; administration and staff.
-- **Practice exposure** — internships and clinics; law journals and reviews; student organizations; other degrees and certificates offered.
-- **Outcome infrastructure** — career development; on-campus, summer, and post-degree work options; bar exam preparation; academic support.
-- **Institutional character** — the school's philosophy and nature; ranking and reputation; library; campus facilities; location.
-- **Money** — expenses and scholarships.
-- **The applicant** — a self-assessment group, deliberately placed last: the criteria only mean something against stated goals.
+The earlier reference grouped an extensive selection checklist into program design, people, practice, outcomes, institutional context, money and the applicant. Use the following evidence to decide which differences matter.
 
-Two rules Edwards states explicitly and that should survive into any advice given:
-1. **No U.S. school possesses all of these.** Absence of a criterion is not disqualifying; the question is which criteria matter *to this applicant*.
-2. **The applicant chooses the weighting.** This is the natural point to run a Decision Matrix (`toolbox.md`) — weight before scoring, then test which single criterion is driving the ranking.
+- **Learning.** Obtain a syllabus, the last assignment and an account of what feedback and revision are possible. Check who teaches in the relevant term. Clarify the effect of a curve, separate grading or a pass option.
+- **Integration.** Ask whether students can enroll alongside J.D. candidates, get the same assignments, receive individual critiques, join journals and compete for the same placements. Collect actual enrollment by degree and access rules for the client’s year. Sharing a room leaves interaction and advocacy open.
+- **Practice.** Identify the organization, the work, the supervisor and any additional clearance. Distinguish permission to apply from selection and from permission to perform the work.
+- **Outcomes.** Identify the degree and graduation year, number enrolled and graduated, reporting coverage, employment dates, locations, role types and prior experience. Separate returning to an existing employer from winning a new position. Record the unknown group. Verify access to specific recruiting events.
+- **Context.** Follow one promised resource through the budget and authority chain in [Institutions](institutions.md). For a mentoring or rankings claim use [Excellent Sheep](excellent-sheep.md) and [Wu Jun](choosing-a-university.md). Require graduate-specific evidence before transferring an undergraduate comparison.
+- **Constraints and priorities.** Determine affordability, timing and nonnegotiable requirements first. Ask the student to choose among actual trade-offs. Use the [decision matrix](toolbox.md) only for compensable differences. Vary uncertain inputs and remove any duplicated prestige or access signal.
 
-**LL.M.–J.D. integration** deserves separate attention: whether LL.M. students take classes alongside J.D. students, or in a segregated track, materially changes the experience, the network, and the recommendation letters available afterward. It is rarely advertised and usually has to be asked about directly.
+## 4. Check the seller’s evidence
 
-## 4. What the school is optimizing for
+Tuition dependence can support investment in a program or create pressure to expand it without corresponding support. Compare enrollment growth with staffed advising, available course places and employer participation. Check which unit receives and spends the money. Identify who pays an agent or consultant and whether payment depends on enrollment. Verify the claim independently.
 
-Edwards is unusually direct about this, and it is the part of the book that pairs with the core's reading of a self-interested gatekeeper. Law schools are institutions with revenues and expenses. Some LL.M. programs exist to educate; some function as revenue centres; he warns explicitly about programs treated as **"cash cows"** and about schools reputed to be **diploma mills**. See `institutions.md` for why the budget structure produces this incentive.
+A refusal or missing statistic leaves a gap. Possible causes include privacy, small cohorts, inconsistent definitions and selective disclosure. Ask for a pooled range with compatible years, the data dictionary or a less identifying measure. If the institution cannot provide it, explain what the applicant would be betting on. Avoid inferring motive from silence.
 
-Related: some schools recruit international students through **educational agents**, and some students engage **admission consultants**. Both are paid intermediaries. Apply the deception-aware source review in `toolbox.md`: ask who pays them, whether their compensation depends on enrollment, and whether an unfavourable fact could ever reach the applicant through that channel.
+## 5. Separate admission from later conditions
 
-**Diagnostic questions to put to a program:** How many LL.M. students enrolled last year, and from where? What happened to them afterward — with numbers, not anecdotes? Is admission genuinely selective, or does the program admit essentially everyone meeting a minimum? Who teaches the LL.M. courses? Is the program's revenue retained by the law school? A program that will not answer the first two is answering them.
+Build the checklist from the current instructions for this specific degree and cycle. Distinguish the deadline to submit from the deadline for the file to be complete. Check prior degree, transcripts, certified translations, authentication, evaluation service, rank if issued, tests, waiver conditions, required experience, recommendations, essays, CV, fee, interview and any separate funding or financial documentation. Track sending and receipt separately. Never insert an estimated class rank as an institutional fact.
 
-## 5. Admission
+A waiver request pending at the test deadline is a scheduling risk. Ask when the ruling is likely, which scores would still be accepted and when a fallback becomes unavailable. Keep correspondence accurate and professional. Do not infer that each contact enters an admissions file or that a quick response forecasts admission.
 
-Schools admit students they believe will succeed, and they are looking for intellect, ability, commitment, and motivation. Components are broadly similar across schools, but standards and competitiveness are not.
+## 6. Match evidence to the application
 
-**Formal components:** transcripts, diplomas, certificates, honors, class rank where it exists; record of work experience and extracurriculars; recommendation letters; personal statement and essays; CV; English proficiency scores; proof of financial resources; authenticated credentials; application fee; and possibly an interview. **No LSAT, GRE, or GMAT is typically required** — a structural difference from other U.S. graduate admissions.
+Read each prompt and instructions on outside assistance. Identify the claim unsupported by the rest of the file. A change of field needs an account of preparation and a feasible next task. A research proposal needs a tractable question, materials and a way to investigate it. An existing record may establish preparation without explaining motivation. Use [Personal statements](personal-statements.md) for essay choices and [Legal writing](legal-writing.md) for an analytical sample.
 
-**Informal components** — Edwards treats these as genuinely part of the application: the courtesy of every communication with the school, the tidiness of the submission, demonstrated ability to follow directions, responsiveness to follow-up, and general attitude as perceived by anyone at the school the applicant contacts. **Every interaction with the admissions office is part of the file.**
+## 7. Recommendations and language
 
-For a specialized LL.M., demonstrated interest in the specialization is itself a component; for a research-based LL.M., demonstrated interest in research and scholarly writing.
+Verify required recommender categories before choosing among eligible observers. Favor someone able to describe a specific task, the student’s contribution and improvement, within applicable confidentiality and submission rules. Distinguish admission language requirements from the demands of a drafting course, clinic or position. Verify accepted tests, component minima, timing, validity, waivers and separate requirements of other offices.
 
-## 6. Personal statements, essays, CVs, interviews
+## 8. Verify the immigration route separately
 
-The committee already knows from the objective file that the applicant is capable. What the objective file cannot show is motivation, insight, and fit — and since in-person interviews are rare for international LL.M. applicants, **the personal statement functions as the substitute for the interview**.
+Ask about the student’s existing situation and proposed program before discussing a category. Treat funding as one input. A scholarship or private payment by itself supplies insufficient evidence to assign a category. Identify the program, any exchange arrangement and sponsor, proposed dates, source of funds, accompanying family and relevant documents.
 
-Two consequences:
-- The statement must do work the transcript cannot. Restating credentials wastes the only channel available.
-- Requirements differ by school and following them exactly is itself evidence (see informal components).
+For an F-1 inquiry check the school’s designated official and any Form I-20. For a J-1 inquiry check the responsible exchange sponsor, category and any Form DS-2019. Verify with the competent authority which process applies. Distinguish program documentation, visa issuance, admission to the country, the arrival record such as Form I-94, maintenance of status and permission for a particular activity. Verify any residence, transfer, travel or dependent issue individually. Seek an official determination or qualified counsel where the record is ambiguous.
 
-Drafting itself runs on the core's editing discipline and, for the U.S. rhetorical transition, on `legal-writing.md`.
+## 9. Check the activity before relying on its income
 
-## 7. Recommendation letters and English proficiency
+For each contemplated position record duties, pay or other benefits, location including remote work, employer, hours, dates, enrollment, relationship to study and any previous use of an authorization. Investigate the applicable route, including campus work, curricular practical training, optional practical training or exchange academic training where relevant. Establish who must approve what, required filings, acceptable evidence, scope and valid start and end dates. Check again when the employer, duties, hours, location or dates change.
 
-Recommendation letters and English proficiency each get their own chapter, which is a signal about weight. For letters, the recurring failure is a recommender who cannot speak to anything specific — a senior name with no observed work behind it is weaker than a junior name with detail. For proficiency, requirements and accepted tests vary by school and change; this is a verify-first item in every case.
+Course credit, unpaid status, a professor’s approval, an employer’s offer and a pending filing each answer different questions. Avoid treating any one as sufficient permission. Keep the personal authorization inquiry separate from the employer’s compliance responsibilities, willingness to sponsor and actual decision to hire.
 
-## 8. Visas — the structural logic
+## 10. Compare the whole commitment
 
-The governing distinction is **who is paying**:
-- **F-1** — self-funded (by the student, family, or another private person). Document: **I-20**.
-- **J-1** — sponsored (by the U.S. government, the home government, or an agency working with the U.S.). Document: **DS-2019**.
+Use [Institutions §2](institutions.md) for net price, award conditions and cash timing. Include credentials, applications, travel, insurance, deposits, relocation, qualification costs, foregone earnings and possible delay. Separate required financial documentation from actual affordability. For borrowing, verify availability, co-signer, currency, rate, fees, repayment schedule and the consequences of a delayed or lower-paid job. Compare a return-home or alternative-work scenario when relevant. Subtract grant assistance once. Show debt and cash separately.
 
-Also relevant: the **I-94** arrival record, and the visa interview at the U.S. embassy or consulate in the home country.
+## 11. Trace professional eligibility
 
-The category is not a formality. **It propagates forward into work authorization, post-degree options, dependents' status, and in the J-1 case potentially a home-residency requirement.** Funding decisions are therefore visa decisions, and should be made with that visible.
+Start from the particular jurisdiction, role, regulator and application date. Obtain the controlling rule and identify who evaluates foreign education. Separate the review of prior legal study, any additional educational requirement, exam access, other admission requirements, admission itself and the scope of permitted work. Check any limited route separately. A school can document its offerings. Seek the regulator’s decision on whether they satisfy the applicant’s requirements.
 
-## 9. Work authorization during and after study
+Make one row per requirement and map it to the candidate’s evidence, assessment status, proposed course, credits, format, timing and alternative. Check for overlap restrictions, prerequisite chains, enrollment priority, assessment and documentation deadlines. Reconcile catalog promises with the actual schedule. Keep immigration questions separate.
 
-Edwards sets out five employment options under student visas. The structure to carry:
-- **On-campus employment** — available to both F-1 and J-1, capped at part-time hours while school is in session with more permitted during holidays, and limited to jobs tied to the institution's educational mission. Eligibility begins shortly before the program start date on the I-20/DS-2019 and ends with student status.
-- **Off-campus and training authorizations** — including curricular and optional practical training, and J-1 academic training. These are separately authorized, have application procedures and deadlines, and are not automatic.
+**Example.** A student’s proposed plan relies on one spring seminar. The catalog lists it, the program permits it and the teacher welcomes visitors. Those facts still leave the seat allocation and the evaluator’s treatment open. Obtain the enrollment rule and the evaluator’s written assessment, and test a substitute before the last refundable date. If neither route can be confirmed, evaluate the degree without the disputed professional benefit.
 
-**Penalties for violating employment rules are severe**, and the violation is the student's, not the employer's. Every specific hour-cap, duration, and eligibility date here must be checked against the campus international office and current government guidance — this is the single most consequential category of stale fact in this module.
+## 12. Compare the next step on its own terms
 
-## 10. Cost, funding, and loans
-
-Costs run beyond tuition to fees, living expenses, application costs, and credential authentication. Scholarships and tuition discounts exist and are not always advertised; **the published price is not the price everyone pays** (see net price in `institutions.md`).
-
-Edwards devotes a chapter to **avoiding U.S.-based student loans** — the structural point being that international students generally face limited access to U.S. loan markets, often requiring a U.S. co-signer, at terms that assume a U.S. earnings trajectory the student may not have. Debt taken on against an uncertain post-LL.M. work outcome is the highest-variance decision in the pathway.
-
-## 11. Bar eligibility and practising in the U.S.
-
-The hardest constraint, and the one most often discovered too late:
-
-- **An LL.M. confers no right to practise law in the U.S.** Neither does being a licensed lawyer abroad.
-- Practice requires admission to a **specific state's bar**. Each state — including territories and D.C. that regulate practice locally — sets its own eligibility rules and decides who may sit for its exam. **No one has an automatic right to sit.**
-- A subset of states permit foreign-educated lawyers to sit, sometimes conditioned on specified LL.M. coursework. Edwards focuses on New York as the principal such route.
-- **The rules change**, and Edwards says so directly: consult the bar of each state of interest for current requirements.
-
-**Decision rule:** if U.S. licensure is the endpoint, identify the target state *first*, obtain its current eligibility rule from the state's bar authority, and only then select programs and coursework. Choosing a school and then discovering the coursework does not satisfy the state is a common and expensive failure. Never state a bar rule from this module as current.
-
-## 12. Beyond the LL.M.
-
-- **S.J.D./J.S.D.** — the research doctorate; normally requires a strong LL.M. record, a viable research proposal, and a faculty supervisor. Admission is supervisor-driven far more than program-driven.
-- **J.D.** — a separate and much longer route, sometimes with advanced standing.
-- **Non-degree and certificate options** — including visiting scholar arrangements, which serve different purposes and carry different visa consequences.
-
----
+For an S.J.D. or J.S.D., check the receiving program’s degree prerequisites, prior writing, proposal, faculty commitment, committee decision and support. Route research design to the relevant academic specialist. For a J.D., verify any advanced standing and the remaining time and cost where that option is live. A certificate or visiting arrangement may solve a narrower problem. Check its recognition and access before paying for it.
 
 ## Decision rules
 
-- **Start from the endpoint.** Bar state → coursework → school → application, not the reverse.
-- **Rank by fit against stated criteria, not by reputation.** The best school for this applicant is a different question from the best school.
-- **Read the program's incentives** before believing its claims; ask for enrollment and outcome numbers.
-- **Funding source determines visa category**, which determines work rights. Decide them together.
-- **Treat every specific in this module as provisional.** Deadlines, tests, hour caps, and bar rules must be verified against the school, the campus international office, the consulate, or the state bar before being relied on.
-- **Every interaction with a school is part of the application.**
-- **Debt is the highest-variance decision in the pathway** and deserves the full toolbox treatment, not a rule of thumb.
+- Report the earliest binding obstacle and the last point at which the choice can change.
+- Verify the candidate’s actual route. Keep unresolved requirements out of the confirmed benefits column.
+- Compare the degree with its best feasible alternative on access, work, evidence of learning and costs.
+- Give the next question to the person with authority to answer it. If the deadline comes first, state the consequence of proceeding without that answer.

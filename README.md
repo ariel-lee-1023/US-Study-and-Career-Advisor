@@ -1,5 +1,4 @@
 # US Study-to-Career Advisor for Law Students
-*Ariel Intelligence & Consulting Group · U.S. Education and Employment Division*
 
 I help law students decide what to do with the few summers they have before graduation. Imagine you’re finishing your first year. You have two offers, both paid, both in litigation. You want to learn to write a motion. You lay the two job descriptions side by side and underline the same three words in each.
 
@@ -60,6 +59,8 @@ The chart shows how the division organizes this AI advising skill. The scholars 
 ### Education Desk
 
 **John R. Thelin** follows a university decision back to the office that controls it. A professor might welcome you into a clinic. Who allocates the seats, and when will the school tell you whether you have one? **George E. Edwards** follows a credential through the requirements that apply to an individual student, especially one educated abroad. We check today’s rules with the authority that administers them.
+
+**William Deresiewicz** asks whether the rewards of elite selection leave room to change your mind. **Wu Jun** follows the money and the teaching through individual colleges and departments. For a graduate student drawn to a well-known undergraduate tutorial, we would find out who can actually enroll and who reads the second draft.
 
 ### Employment Desk
 
@@ -190,10 +191,10 @@ The skill runs from Markdown. Research tools, document access, independent revie
 ```mermaid
 flowchart LR
     accTitle: The advisor’s working and maintenance files
-    accDescr: The discovery link points to the repository root. The skill consults twelve modules as needed. Project instructions and maintenance records are stored separately.
+    accDescr: The discovery link points to the repository root. The skill consults fourteen modules as needed. Project instructions and maintenance records are stored separately.
     alias["Discovery link"] -.-> root["Repository root"]
     root --> core["SKILL.md"]
-    core -->|As needed| refs["references/<br/>12 integrated modules"]
+    core -->|As needed| refs["references/<br/>14 integrated modules"]
     root --> project["AGENTS.md"]
     root --> records["fidelity-ledger/<br/>Sources and checks"]
     root --> terms["LICENSE and NOTICE.md"]
@@ -212,18 +213,18 @@ flowchart LR
 |---|---|
 | Director of Analysis | [Analytic production](references/analytic-production.md) |
 | Methods Group | [Testing explanations](references/toolbox.md) · [Forecasting and calibration](references/calibration.md) |
-| Education Desk | [Study and qualification pathways](references/llm-pathway.md) · [University decisions and funding](references/institutions.md) |
+| Education Desk | [Study and qualification pathways](references/llm-pathway.md) · [University decisions and funding](references/institutions.md) · [Excellent Sheep](references/excellent-sheep.md) · [Wu Jun on choosing a university](references/choosing-a-university.md) |
 | Employment Desk | [Roles and organizations](references/roles-and-organizations.md) · [Recruitment and selection](references/recruitment-and-selection.md) · [Fit and gatekeeping](references/fit-and-gatekeeping.md) · [Career transition and search](references/career-transition-and-search.md) |
 | Writing Desk | [Legal writing](references/legal-writing.md) · [Personal statements](references/personal-statements.md) · [Editing for voice](references/humanizer.md) |
 
 ## Sources and their responsibilities
 
-Our library has **23 source entries**. The last column shows the question or method each contributes. The division takes responsibility for applying these works to a student’s circumstances.
+Our library has **25 source entries**. The last column shows the question or method each contributes. The division takes responsibility for applying these works to a student’s circumstances.
 
 | Author / provider | Full source title | Edition or supplied context | Responsibility |
 |---|---|---|---|
 | Richards J. Heuer Jr. | Psychology of Intelligence Analysis | 1999 | Assumptions, competing hypotheses and source evaluation |
-| Richards J. Heuer Jr. & Randolph H. Pherson | Structured Analytic Techniques for Intelligence Analysis | Supplied 2nd ed., 2011 | Procedures for consequential judgments |
+| Richards J. Heuer Jr. & Randolph H. Pherson | Structured Analytic Techniques for Intelligence Analysis | 2011 cited in Clark, edition unconfirmed | Procedures for consequential judgments |
 | Philip E. Tetlock & Dan Gardner | Superforecasting: The Art and Science of Prediction | 2015 | Calibration and updating |
 | George E. Edwards | LL.M. Roadmap: An International Student’s Guide to U.S. Law School Programs | 2011 | Pathway mechanics with current-rule verification |
 | Jill J. Ramsfield | Culture to Culture: A Guide to U.S. Legal Writing | 2005 | Legal-writing conventions |
@@ -232,7 +233,7 @@ Our library has **23 source entries**. The last column shows the question or met
 | The Princeton Review | Law School Essays That Made a Difference | 6th ed., 2014 | Essay patterns and examples |
 | Mark Alan Stewart | Perfect Personal Statements: Law, Business, Medicine, Graduate School | 2nd ed., 2002 | Statement craft |
 | Warren Zhang & Hemant Mohapatra, eds. | Successful Personal Statements to Get You into a Top University | Undergraduate compilation, edition unspecified | Structural patterns only |
-| Top Law Schools | Guide to Personal Statements | Web source, current-as-fetched | Application-writing guidance |
+| Top Law Schools | Guide to Personal Statements | Undated web source, historical only | Application-writing guidance |
 | Siqi Chen | Humanizer | 2.11.2, 2025 | Fact-preserving prose cleanup |
 | Kang Yang Trevor Yu & Daniel M. Cable, eds. | The Oxford Handbook of Recruitment | Supplied copyright 2014 | Recruitment process, applicant choice, channels and reactions |
 | Neal Schmitt, ed. | The Oxford Handbook of Personnel Assessment and Selection | 2012 | Job analysis, predictive inference, instruments, criteria and fairness |
@@ -245,6 +246,8 @@ Our library has **23 source entries**. The last column shows the question or met
 | Robert M. Clark | Intelligence Analysis: A Target-Centric Approach | 5th ed., copyright 2017, source catalog dated 2016 | Issue definition, target models, evidence, gaps and scenarios |
 | Roger Z. George & James B. Bruce, eds. | Analyzing Intelligence: Origins, Obstacles, and Innovations | 2008 | Institutional failure, analytic independence and collection–analysis relationships |
 | M. Patrick Hendrix & James S. Major | Communicating with Intelligence: Writing and Briefing for National Security | 3rd ed., 2023 | Key judgments, uncertainty, audience relevance, editing and briefing |
+| William Deresiewicz | Excellent Sheep: The Miseducation of the American Elite and the Way to a Meaningful Life | 2014 | Credential incentives, mentoring and independence |
+| Wu Jun (吴军) | 大学之路：陪女儿在美国选大学 | 2015, both volumes, English synthesis | Governance, resource access, grading and campus comparisons |
 
 The authors sometimes disagree. Tarki questions interviewer vetoes that appear in Hughes Johnson’s account of hiring. Rivera studied particular elite employers in a particular period. Ibarra gives students room to discover a direction through experience, while Dalton helps them pursue a target they can already name. We preserve those distinctions when we advise.
 
@@ -252,7 +255,9 @@ Following Clark, we revise our account of an institution as evidence arrives. He
 
 ## Coverage and validation
 
-Our [provenance record](fidelity-ledger/provenance.md) and [coverage audit](fidelity-ledger/coverage-audit.md) identify the sources, selected passages and limits of the reading. The research files draw on targeted reading. Where a text conversion scrambled columns in the recruitment handbook, the original PDF supplied the check. Source books and extracted texts stay outside the distribution.
+Our [provenance record](fidelity-ledger/provenance.md) and [coverage audit](fidelity-ledger/coverage-audit.md) identify the sources, selected passages and limits of the reading. Earlier modules draw on targeted reading. The [December review](fidelity-ledger/education-review-2026-12-26.md) covers the full supplied Markdown editions of the two additional books. Their undergraduate accounts cannot establish current graduate access or hiring outcomes. Where a text conversion scrambled columns in the recruitment handbook, the original PDF supplied the check. Source books and extracted texts stay outside the distribution.
+
+The [review of earlier sources](fidelity-ledger/earlier-source-review-2026-12-26.md) covers the twelve existing modules. Twelve earlier books were available for targeted checks. Nine earlier books were unavailable. Their individual passages remain unverified.
 
 The [repository checker](fidelity-ledger/check_module_layout.py) tests discovery, reference selection, links, size limits and the separation of working files from maintenance records. The [validation record](fidelity-ledger/validation.md) also explains why a generic check that expects one file per book flags this topic-based layout. Follow the [extension protocol](fidelity-ledger/provenance.md#6-extension-protocol) when adding material.
 

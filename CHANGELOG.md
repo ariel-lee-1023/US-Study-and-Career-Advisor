@@ -16,6 +16,12 @@ Because this is a skill rather than a library, the version numbers are read as:
 
 ---
 
+## [2026-12-26] — Educational incentives, access and advisor review
+
+- Added two Education Desk references and linked them to mentoring, rankings, grading and institutional comparisons. Kept current LL.M. eligibility and employment evidence distinct.
+- Reviewed all twelve existing modules. Separated price after aid from financing, corrected selection and career methods, bounded writing advice by genre and source access, and distinguished hypothesis testing from choosing a feasible option.
+- Corrected the conditional five-step probability example in calibration. Updated the source map and local module checks. Preserved the prior acceptance suite.
+
 ## [2026-11-18] — Decision synthesis in the advisor core
 
 - Revised the core around claim-specific evidence, feasible alternatives, candidate priorities and the observations that would change a recommendation. Substantive questions now receive an in-depth answer by default. The twelve existing reference modules supply the methods.

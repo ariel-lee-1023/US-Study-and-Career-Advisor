@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "file_scope": "staging directory",
+  "checks_passed": 228,
+  "errors": [],
+  "core_body_tokens": 4403,
+  "module_tokens": {
+    "analytic-production.md": 5255,
+    "calibration.md": 4268,
+    "career-transition-and-search.md": 4703,
+    "choosing-a-university.md": 4154,
+    "excellent-sheep.md": 2386,
+    "fit-and-gatekeeping.md": 5068,
+    "humanizer.md": 3749,
+    "institutions.md": 2578,
+    "legal-writing.md": 3540,
+    "llm-pathway.md": 3232,
+    "personal-statements.md": 3804,
+    "recruitment-and-selection.md": 5675,
+    "roles-and-organizations.md": 4386,
+    "toolbox.md": 4945
+  },
+  "runtime_sha256": {
+    "SKILL.md": "24857d783fb64597b269a5d9c7f31435f4322c563c9c41e22d3bff3d5c996773",
+    "references/analytic-production.md": "66328153058504e56900c3022f8762d4084880d117d96463812ccaf14ecde48f",
+    "references/calibration.md": "3ddc492c4dc229595ae52a32dc7bc8fc260a80a97e238ba85189f63c2ade1155",
+    "references/career-transition-and-search.md": "011864dcb51d8ff7988d0277349fcc1157ee0aea5ca21093716a2ba43db3cfb4",
+    "references/choosing-a-university.md": "01fcbcc77a84483f0982f867b343f05fa552466925ce841f4faa31b4c2b73f1a",
+    "references/excellent-sheep.md": "f8ecf34f50089a99fc421af9ac36d96633d07926ad159ef3688deef45a8d608b",
+    "references/fit-and-gatekeeping.md": "cdc080ba26ed653259559a1c6a6e34afdd5ba98ef5d69978b6e856a610b422b2",
+    "references/humanizer.md": "29b8d6523b306fd0fb5c4df44cd24cbd968c7f17e96f42ed11e4f2d0dd0c0198",
+    "references/institutions.md": "785b4abb02c8be8960fef9a296bb44287d721d27d9efe066416883fe7da793c6",
+    "references/legal-writing.md": "5596bdc8826deec5c557c19d769036e506da3730abe3a92db4647d0ded8ddbff",
+    "references/llm-pathway.md": "e20bd24c1a367c198f65223395a1aa36642f5c97a27bcfe12419f817b14714a4",
+    "references/personal-statements.md": "a6da29b9aa3bf33d77253839f2546f36a9a31924bf2ad795cfcdd428ad9f1b5c",
+    "references/recruitment-and-selection.md": "c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3",
+    "references/roles-and-organizations.md": "e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4",
+    "references/toolbox.md": "e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+  },
+  "limitations": [
+    "Structural check only; does not establish source completeness or behavioral acceptance.",
+    "Generic per-book reference naming is deliberately inapplicable to this existing module architecture."
+  ]
+}
