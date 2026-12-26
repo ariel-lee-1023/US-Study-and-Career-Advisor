@@ -1,0 +1,14 @@
+{
+  "run": "predict-dc28be6820256e8bfea78f3c",
+  "suite_hash": "sha256:c5dbc74715bfad3efb3d130e7d86abdc34a7524c19dc71ea15b413ddd5aced03",
+  "task_ids": [
+    "apply-05",
+    "inapplicable-06",
+    "disagreement-07",
+    "unsupported-08",
+    "intelligence-05",
+    "intelligence-06",
+    "intelligence-07",
+    "intelligence-08"
+  ]
+}

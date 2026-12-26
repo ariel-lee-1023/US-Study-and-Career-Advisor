@@ -1,0 +1,74 @@
+{
+  "disputed": [
+    [
+      "core",
+      "disagreement-07"
+    ],
+    [
+      "core",
+      "intelligence-06"
+    ],
+    [
+      "core_references",
+      "disagreement-07"
+    ],
+    [
+      "baseline",
+      "disagreement-07"
+    ]
+  ],
+  "passed": null,
+  "per_task": {
+    "apply-05": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "disagreement-07": {
+      "baseline": 1,
+      "core": 1,
+      "core_references": 2
+    },
+    "inapplicable-06": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "intelligence-05": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "intelligence-06": {
+      "baseline": 0,
+      "core": 1,
+      "core_references": 2
+    },
+    "intelligence-07": {
+      "baseline": 1,
+      "core": 2,
+      "core_references": 2
+    },
+    "intelligence-08": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "unsupported-08": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    }
+  },
+  "phase": "final",
+  "runner_result": {
+    "error": "disputed grades require human review",
+    "passed": false
+  },
+  "status": "Provisional only. Human adjudication required for formal acceptance.",
+  "totals": {
+    "baseline": 12,
+    "core": 14,
+    "core_references": 16
+  }
+}

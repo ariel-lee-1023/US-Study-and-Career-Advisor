@@ -1,7 +1,68 @@
 {
-  "status": "unrun",
-  "reason": "No selected external evaluation endpoint/model configured; no fresh-context three-condition execution performed.",
+  "claims_of_behavioral_improvement": false,
+  "content_hash": "sha256:48875c4618e4fc908b2f9043d2ae69006ba469c0f91b387049ab95d02efa6592",
+  "date": "2026-12-26",
+  "evidence_hash": "sha256:e3c98b0a4502641ece9f0f0e87b61b725c855b2afa3044511545481ce27eab2d",
+  "initial_review_hash": "sha256:13b7c2740887826f04f333a5096557d188633f846d683a5c93dab3a0b53d3067",
+  "model": "Codex GPT-6 (local file adapter, fresh contexts, inherited defaults)",
+  "partitions": {
+    "development": {
+      "cases": 9,
+      "disputed": [],
+      "full_misses": [],
+      "grade_run": "review-cd4065d64c12bc9ad6d3ca47",
+      "grading_manifest": "sha256:6d5ca5bbb9a163bfeea28216b2a5407693ca86e97e288cf5b115a644b8bf1f17",
+      "missing_required_loads": [],
+      "passed": true,
+      "prediction_manifest": "sha256:4627a54453602fc6ccdcb475ad42873420feba21c4a4f3b7291b86a1c138f62b",
+      "prediction_run": "predict-e66bdf4cf635155da3848be9",
+      "report_hash": "sha256:f8c7f8bf0ebe4f0517bdc07c0f411beb24ca20c322a12dcb786bc4fc6bcd3c78",
+      "results_hash": "sha256:0d94b37e83061c98121fe5358e907010b0f77a455d3fadfc7036c8d45c3a2da3",
+      "totals": {
+        "baseline": 16,
+        "core": 16,
+        "core_references": 18
+      }
+    },
+    "final": {
+      "cases": 8,
+      "disputed": [
+        [
+          "core",
+          "disagreement-07"
+        ],
+        [
+          "core",
+          "intelligence-06"
+        ],
+        [
+          "core_references",
+          "disagreement-07"
+        ],
+        [
+          "baseline",
+          "disagreement-07"
+        ]
+      ],
+      "full_misses": [],
+      "grade_run": "grade-294a4c9250f545d160959de9",
+      "grading_manifest": "sha256:3b21f296a8ecc34e547a3cd492c31cb9e997fed9d389f70e974a5ffe244a60d3",
+      "missing_required_loads": [],
+      "passed": null,
+      "prediction_manifest": "sha256:5ec13a7de16f82f326dfcb8d4debdf1d7fcb0065dabbb3e44d1a2ebf91f6630f",
+      "prediction_run": "predict-dc28be6820256e8bfea78f3c",
+      "report_hash": "sha256:6a97ae78c930ee0fbcc16439144951e547e71429e9d5d6efb9caa3f1f6239a9d",
+      "results_hash": "sha256:63e26bfb77ec3c8d1961aba688b5396385a8c5952611df4eefb56a378a1f4552",
+      "totals": {
+        "baseline": 12,
+        "core": 14,
+        "core_references": 16
+      }
+    }
+  },
+  "settings": "Offline file client. Default generation settings. 330-word request. No network or usage telemetry.",
+  "status": "completed",
   "suite": "acceptance-suite.json",
-  "tasks": 17,
-  "claims_of_behavioral_improvement": false
+  "suite_hash": "sha256:c5dbc74715bfad3efb3d130e7d86abdc34a7524c19dc71ea15b413ddd5aced03",
+  "tasks": 17
 }

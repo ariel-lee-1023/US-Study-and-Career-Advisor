@@ -2,7 +2,7 @@
 
 The [supplemental manifest](source-manifest-2026-12-26.json) uses the advisor’s own numbering, 24 and 25. B20 and B21 below are the corresponding collection IDs for this expansion. Thelin already supplies governance and incentives. Edwards supplies the qualification questions. Keep these and the evidence tests for access and hiring. Added criteria for comparing the actual practice of mentoring and the competing explanations of grading. These are advising inferences.
 
-Both complete Markdown files were read, including apparatus. The [earlier source review](earlier-source-review-2026-12-26.md) includes the chain rule correction in Calibration §3. The earlier 17-case suite and its status remain unchanged. The [current module check](module-validation-2026-12-26.json) covers structure only. Earlier validation records describe previous versions.
+Both complete Markdown files were read, including apparatus. The [earlier source review](earlier-source-review-2026-12-26.md) includes the chain rule correction in Calibration §3. The [later trial](acceptance-review.md) ran all 17 original cases unchanged. The [pre-test module check](module-validation-2026-12-26.json) covers structure only. Earlier validation records describe previous versions.
 
 ### B20 · William Deresiewicz, Excellent Sheep
 

@@ -118,6 +118,8 @@ The supplied Markdown has OCR artifacts, occasional missing ligatures and, espec
 
 No current job-market, salary, visa, employer-policy or research-ranking facts were imported from books. No browsing-based current factual claims were required for authoring this methodological layer. Functional role examples and the integrated career assessment are original synthesis. Historical company examples are bounded. All new sources are English; the existing explicit English default is preserved.
 
-## Behavioral status
+## Behavioral status at source review
+
+This section records the original review. The [later acceptance run](acceptance-review.md) covers the 17 cases.
 
 Seventeen scenarios are frozen across development/final groups, including the original admissions-writing regression case and eight supplemental intelligence-production scenarios. They are test specifications only. No fresh-context model runs, blind grades, independent behavioral acceptance or measured gains over baseline were obtained. Editorial checks do not substitute for these tests.

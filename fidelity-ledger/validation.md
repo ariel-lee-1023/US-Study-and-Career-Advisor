@@ -1,6 +1,8 @@
 # Validation record · 26 December 2026
 
-Use the [current structural report](module-validation-2026-12-26.json), [December additions](education-review-2026-12-26.md) and [review of the earlier modules](earlier-source-review-2026-12-26.md) together. The checker includes the two routed additions directly from the working tree. In a checkout it excludes unrelated private and untracked material. The existing 17-case advisor plan remains unrun. Separate Group exercises do not change its status. The record below describes an earlier release and its historical checks only.
+The [case review](acceptance-review.md) reports all 17 original advisor tests. The [run status](acceptance-status.json) identifies the exact suite, runtime, judgments and partitions. The [current structural report](module-validation-after-tests.json) checks those records and all 14 modules. In the checkout, unrelated private and untracked work stays outside the published module list.
+
+See the [December additions](education-review-2026-12-26.md), [review of the earlier modules](earlier-source-review-2026-12-26.md) and [structural check before testing](module-validation-2026-12-26.json) for earlier work. On a disposable copy, a change to the core marked the evidence historical. Editing an answer file, the archive or the final report, or removing a reserved group record, each caused the checker to fail. The following October record refers only to that release.
 
 # Validation record — 2026-10-02
 
@@ -22,9 +24,9 @@ The canonical `SKILL.md` and `references/` were scanned separately. `scan-core.j
 
 `source-manifest.json`, `coverage-audit.md`, the Markdown/PDF reading ledgers and `reading-audit.json` document targeted reading and its limits. The reading audit reports no budget alerts; it cannot prove comprehension or exhaustive coverage. Some tool output was truncated and instrumented token counts are upper bounds, as disclosed in the coverage record. Recruitment-handbook PDF extraction was checked against a rendered two-column page. New assertions and adaptations carry source responsibilities and vintage boundaries; these checks do not establish exhaustive fidelity to all chapters.
 
-## Behavioral acceptance — unrun
+## Behavioral acceptance at the October review
 
-Seventeen frozen cases cover application, inapplicability, disagreement and unsupported inference, divided into development and final partitions. No fresh-context baseline/core-only/full-skill comparison was executed. `acceptance-status.json` is explicitly `unrun`; there are no fabricated answers, scores or performance-gain claims. Behavioral acceptance remains unestablished.
+Seventeen frozen cases cover application, inapplicability, disagreement and unsupported inference, divided into development and final partitions. No fresh-context baseline/core-only/full-skill comparison was executed. `acceptance-status.json` recorded `unrun` at that time. The current results are linked above.
 
 ## Presentation limits
 

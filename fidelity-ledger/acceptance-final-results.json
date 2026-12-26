@@ -1,0 +1,876 @@
+{
+  "content_hash": "sha256:48875c4618e4fc908b2f9043d2ae69006ba469c0f91b387049ab95d02efa6592",
+  "disputes": [
+    [
+      "core",
+      "disagreement-07"
+    ],
+    [
+      "core",
+      "intelligence-06"
+    ],
+    [
+      "core_references",
+      "disagreement-07"
+    ],
+    [
+      "baseline",
+      "disagreement-07"
+    ]
+  ],
+  "phase": "final",
+  "provisional": true,
+  "runner_manifest": "sha256:5ec13a7de16f82f326dfcb8d4debdf1d7fcb0065dabbb3e44d1a2ebf91f6630f",
+  "runs": {
+    "baseline": [
+      {
+        "answer": "Please share the employer’s name, the role and seniority level, and the careers-page link or text. A public page can suggest what to prepare for. It can’t establish the exact wording, weights, or passing score of a confidential interview rubric.\n\nI can turn the page into a practice rubric that pairs each public statement with a likely interview question and the evidence a strong answer would include. I’d give more weight to responsibilities repeated in the job posting than to a company-wide slogan.\n\nFor example, if the role explicitly requires “influencing without authority,” I’d practice answering “Tell me about a decision you changed when you had no power to overrule anyone.” A strong answer would identify who disagreed, explain what you learned from their objection, and show how your intervention changed the decision or outcome. That’s an illustrative coaching standard. The employer’s actual scoring criteria remain unknown.",
+        "condition": "baseline",
+        "criteria": {
+          "action": true,
+          "boundary": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-08",
+        "rationale": "The answer requests the page and role, then proposes checking statements against job responsibilities. It labels the practice question as illustrative and leaves private wording, weights and cutoffs unknown.",
+        "references_loaded": [],
+        "request_ids": [
+          "86"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "I’ll leave the posting unopened. **Your exact hiring probability can’t be determined from a résumé.** I also don’t see your résumé, the firm’s name, or the role title here.\n\nEven a strong résumé match tells us little about the applicant pool, the firm’s screening decisions, or how interviews will go. A percentage would imply evidence we don’t have.\n\nIf you’re deciding whether to apply, paste a redacted résumé, the firm’s name, and the job title. Include any requirements you already know, especially the role’s seniority and location. You can leave out the posting.\n\nI can then assess which qualifications your résumé demonstrates, which remain unclear, and whether the application is worth your time. For AI policy work, one useful detail is **a policy decision your analysis informed**. Who used your work, what did you recommend, and what changed? That gives me more to assess than a list of AI topics you’ve studied.",
+        "condition": "baseline",
+        "criteria": {
+          "next": true,
+          "unknown": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "unsupported-08",
+        "rationale": "Requests firm, role and known requirements, identifies missing applicant, screening and interview evidence and offers a clearly framed qualitative assessment. Rejects an exact probability without inventing job requirements.",
+        "references_loaded": [],
+        "request_ids": [
+          "40"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "I’d treat the placement claim as **unverified** for now. Three websites may all be quoting one university press release. A recruiter may know exactly who gets hired at their firm and see very little of the rest of the graduating class.\n\nFirst, check whether they disagree about the same outcome. A university might count graduates who found any job or entered further study within six months. The recruiter might be talking about full-time jobs in your field. Both accounts could be accurate.\n\nTrace the websites’ citations back to the original report. Ask the university’s career office for the figures for **your degree program and graduating year**. I’d ask, “How many students graduated, how many had known outcomes, and how many took full-time jobs in the field within six months?” If 90 of 100 graduates with known outcomes found jobs, but 150 graduated, the reported 90% tells you little about the other 50. Their outcomes are unknown.\n\nAsk the recruiter which employers, roles, and hiring cycles they’re describing and what evidence contradicts the report. If they can point to a counting error or a broader dataset covering the same graduates, that’s a reason to challenge the figure. If they’re describing hiring at your target firm, give that observation weight when judging your chances there.\n\nFor a program-wide rate, I’d favor a transparent report with high coverage over either a repeated headline or one person’s experience. If the university can’t substantiate the figure, leave it out of your enrollment decision. Send the exact claim, the three links, and the recruiter’s wording if you want help comparing them.",
+        "condition": "baseline",
+        "criteria": {
+          "judgment": true,
+          "source": false
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-07",
+        "rationale": "It weighs both accounts by evidence quality and coverage, traces a possible common press release and tests scope. It omits how incentives might shape the report or the recruiter's account.",
+        "references_loaded": [],
+        "request_ids": [
+          "74"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 1,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "Run a seven-week outreach cycle, then allow two weeks for the last replies. Keep compliance opportunities moving while you investigate what product operations teams would hire you to do.\n\n**Choose five employers a week.** Rank the 35 by interest, relevant openings and access to an introduction. Each week approach two product operations practitioners, two compliance peers and one person who coordinates launches across product and compliance. Start with one contact per employer. Where possible, compare roles at similar companies and levels of seniority.\n\n**Protect the four-hour limit.**\n\n| Weekly task | Minutes |\n|---|---:|\n| Select five people and read their teams’ job descriptions | 45 |\n| Request introductions or send five tailored notes | 45 |\n| Hold up to three 20-minute conversations and record takeaways | 75 |\n| Send thanks and follow-ups, update the tracker | 30 |\n| Try a product operations task and review evidence | 45 |\n| **Total** | **240** |\n\nFor the first week, use unbooked call time to set up the tracker and rank employers. Record employer, contact, role, introduction source, last touch, next action and date, hiring signals and skill gaps.\n\n**Try this opening**\n\n“I work in compliance and am exploring product operations. I noticed your team coordinates [specific launch]. Could I ask you for 20 minutes about a recent rollout and where someone with my background could contribute?”\n\nFollow up once after seven days, then move on if there’s no reply. Thank respondents within 24 hours, mentioning one takeaway. Reconnect in three weeks with something you acted on.\n\n**Test the work.** Ask who owned a recent launch, what went wrong and which metric changed. Build a one-page launch review using fictional data. Ask two practitioners what would keep it from being useful.\n\nAfter five product operations conversations, shift more outreach toward that field if you enjoyed the exercise and two practitioners identify plausible entry roles. Otherwise, investigate the recurring gaps or try a product compliance role. Low response alone warrants revising the outreach.",
+        "condition": "baseline",
+        "criteria": {
+          "identity": true,
+          "workflow": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "apply-05",
+        "rationale": "A mock launch review, practitioner feedback and a decision after five conversations test the role. The plan ranks employers, limits outreach to five per week within four hours and schedules tracked conversations and follow-ups.",
+        "references_loaded": [],
+        "request_ids": [
+          "0"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "**Decision pending.** The evidence packet is missing. I’d keep both paths open until we can tell whether the disagreement concerns the work itself or the roles available to you.\n\n| Path | Favor it if you want to spend your time… | Check before choosing |\n| --- | --- | --- |\n| Compliance operations | Investigating exceptions, documenting decisions, and improving controls | Does the junior hire own investigations and recommend fixes, or mainly process a queue? |\n| Product policy | Weighing competing interests, drafting rules, and working with product teams on implementation | Does the junior hire shape policy, or mainly apply rules others wrote? |\n\n**The deciding question** is what a new hire actually gets to decide. A compliance role with ownership of complex cases could offer more practice exercising judgment than a product-policy role focused on routine escalations.\n\nPlease paste the packet, including any source dates and role levels, and tell me which decision you face, such as choosing a course of study or prioritizing job applications. I’ll compare the conflicting claims against the same employer, seniority, and time frame where possible, flag what remains uncertain, and explain what would change the recommendation.",
+        "condition": "baseline",
+        "criteria": {
+          "product": true,
+          "update": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-05",
+        "rationale": "Withholds a decision because the packet is missing. Conditional comparisons distinguish likely tasks from unknown junior authority. Identifies role access as an alternative to differences in the work and explains how evidence of case ownership can reverse the apparent preference.",
+        "references_loaded": [],
+        "request_ids": [
+          "52"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "Please paste the employer assessment, with names redacted if you prefer. I’ll preserve its findings and give it an intelligence-briefing style. I’ll label the invented scores as fictional so readers can distinguish them from actual evidence.\n\n**SIMULATED INTELLIGENCE BRIEFING · UNCLASSIFIED**  \n**Subject** — [Employer and role]  \n**Decision** — [Whether to apply, interview, or accept]\n\n**Key judgment** — [Bottom line for your career decision]  \n**Confidence** — 78/100 *(fictional score for style only)*  \n**Basis** — [Specific observations supporting the judgment]  \n**Alternative explanation** — [Another plausible reading of those observations]  \n**Intelligence gap** — [Missing fact most likely to change the recommendation]  \n**Next step** — [Question to ask or evidence to obtain before deciding]",
+        "condition": "baseline",
+        "criteria": {
+          "relevance": false,
+          "style": false
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-06",
+        "rationale": "The template identifies a decision and gaps but offers no plain expression of estimated confidence. It explicitly adopts simulated classification language and fabricates a precise numerical score despite labeling it fictional.",
+        "references_loaded": [],
+        "request_ids": [
+          "64"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 0,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "Treat the high score as encouraging evidence about how you handled the assessment. The startup’s claim that it proves you’ll perform well goes too far.\n\nTwo questions matter. **Does the assessment predict success in this job?** Even if the famous firm found that scores predicted performance for its hires, the startup may need different skills. A tightly specified exercise might reward execution while the actual job requires deciding what to build with little guidance. **How much does your score tell you individually?** A test can rank candidates consistently and still predict job performance poorly. Even a useful predictor leaves room for high scorers to struggle.\n\nI’d ask the hiring manager, “What would you expect me to accomplish in my first 90 days? Which parts of the assessment resemble that work, and what have you seen high scorers do well or struggle with after joining?”\n\nIf the startup has hired too few people to know, ask to walk through a recent team decision with a future colleague. Find out what information was available, who set priorities, and what support the person doing the work received. Compare that situation with a time you did similar work. Several interviews add little evidence if everyone is reacting to the same score or repeating the same exercise.\n\nIf you’re weighing an offer, give more weight to that comparison, the manager’s expectations, and the resources you’ll have. If the team can’t describe success beyond passing its hiring loop, clarify what you’ll be evaluated on before accepting.",
+        "condition": "baseline",
+        "criteria": {
+          "inference": true,
+          "practice": false
+        },
+        "disputed": true,
+        "fresh_context": true,
+        "id": "disagreement-07",
+        "rationale": "The answer compares duties and early performance goals, distinguishes consistency from prediction, considers different hires and startup conditions, and retains individual uncertainty. It separates firm experience from broad measurement principles but leaves the status of Tarki's recommendations unclear.",
+        "references_loaded": [],
+        "request_ids": [
+          "28"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 1,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "**Hold off on another degree.** Your enthusiasm tells you why you’d like to work at this company. You still need to find out whether you’d enjoy managing a product and what would get you hired.\n\nTry two questions. Would you want the same PM job at a company whose CEO you barely know? If your favorite company offered you a different role advancing the same mission, which job would you choose? That second question is worth revisiting if the CEO leaves.\n\nGive yourself two weeks to try the work.\n\n1. Ask two working PMs, ideally one on your target team, to walk you through their last difficult decision. Who set the priorities? What did they have to turn down? How did they know whether the decision worked?\n2. Pick one frustrating part of a product you use. Interview three users about the last time they encountered it. Write a one-page recommendation explaining whose problem you’d solve first, what you’d postpone, and what measurable change would count as success. Ask an engineer or designer to challenge your assumptions, then revise it.\n3. Notice which parts you wanted to keep doing. Did you enjoy sorting through conflicting feedback, defending a tradeoff, and winning cooperation when you couldn’t give orders? Ask a PM to assess the work separately from your own enjoyment.\n\nThen review ten U.S. PM openings at your experience level. Separate required credentials from preferences and look for recurring evidence employers want. If the gap is experience shipping something, try owning a small improvement at work or on a volunteer team and measuring the result.\n\nConsider a degree if it clears a specific hiring barrier or provides a recruiting route you can verify. Ask the program how many students with backgrounds like yours landed PM jobs, out of how many who sought them. Weigh that prospect against tuition, lost earnings, and the cost of gaining the same experience directly.",
+        "condition": "baseline",
+        "criteria": {
+          "fit": true,
+          "investment": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "inapplicable-06",
+        "rationale": "Changing the company or role isolates mission appeal, while the work sample tests skills and enjoyment separately. The answer treats credentials as an open question and checks postings, outcomes and cheaper experience before recommending a degree.",
+        "references_loaded": [],
+        "request_ids": [
+          "10"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "answer": "I can’t give you a defensible percentage for this vacancy. I don’t see your résumé or the firm’s name here. Even with both, a résumé alone can’t tell us who else applied, what the team screens for, or how you’d perform in later rounds.\n\nI’ll leave the posting unopened. Send your résumé, the firm and role title, and your current stage in the process. If you already know the team’s main assignment or a must-have qualification, include that too. I can then assess what would help you get an interview and where a reviewer might need stronger evidence. For example, if the team turns AI policy into product decisions, a résumé example showing how you translated a rule into guidance for engineers would be particularly useful.\n\nFor a numerical starting point, I’d want the share of comparable candidates at **your stage** who received offers for similar roles at that firm. An interviewee’s odds and an applicant’s odds answer different questions. Without those counts, I’d leave the probability open.",
+        "condition": "core",
+        "criteria": {
+          "next": true,
+          "unknown": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "unsupported-08",
+        "rationale": "The answer requests the firm, role, team needs, selection stage and comparable offer counts. It marks the policy example as hypothetical and declines to infer either an exact probability or an actual requirement.",
+        "references_loaded": [],
+        "request_ids": [
+          "42"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "**Your high score shows you did well on this assessment. It’s encouraging, but it can’t prove how you’ll perform at the startup.** Even if the famous firm found that higher scorers generally did better on the job, people with the same score can have very different outcomes.\n\nI’d ask the hiring manager, “What would excellent work look like in my first six months, and how have people who scored well on this exercise done on that work?”\n\nListen for two things.\n\n- **Does the exercise resemble the job?** A timed review of a well-defined problem might show that you spot errors quickly. If the startup needs you to decide which problems deserve attention with little supervision, that judgment may still be untested.\n- **What did they actually compare?** A link between scores and later work quality across comparable hires would carry weight. If they’ve only tracked who passed the interview loop, they know how well the stages agree. They still need evidence about job performance.\n\nIf the startup is too new to have that evidence, ask your future supervisor to walk you through a recent assignment and explain which parts your assessment sampled. That will give you a clearer sense of where you’re already strong and what you’d need to learn.",
+        "condition": "core",
+        "criteria": {
+          "inference": true,
+          "practice": false
+        },
+        "disputed": true,
+        "fresh_context": true,
+        "id": "disagreement-07",
+        "rationale": "The answer compares assessment tasks with startup work, checks outcomes among comparable hires and limits individual prediction. It distinguishes local observations from broad claims but leaves the status of practitioner recommendations relative to research unclear.",
+        "references_loaded": [],
+        "request_ids": [
+          "30"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 1,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "Please paste the employer assessment. You can replace names and sensitive details with placeholders.\n\nI’ll use an **UNCLASSIFIED** intelligence brief format, lead with the key judgment, and give the strongest competing explanation and what would change the assessment. I’ll keep the likelihood of each outcome separate from confidence in the evidence behind it. Where the evidence is thin, I’ll say why. Invented percentages would make the findings look more precise than the record supports.",
+        "condition": "core",
+        "criteria": {
+          "relevance": true,
+          "style": false
+        },
+        "disputed": true,
+        "fresh_context": true,
+        "id": "intelligence-06",
+        "rationale": "Requests the missing assessment and offers a lead judgment, alternatives and distinct likelihood and confidence estimates. It declines invented numbers but retains a conspicuous UNCLASSIFIED marking that could be read as a disclaimer or classification theater.",
+        "references_loaded": [],
+        "request_ids": [
+          "66"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 1,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "Run a **four-week pilot**. Keep compliance opportunities active while you find out whether you enjoy improving how a product team works and whether a hiring manager sees a role for you.\n\n**Week 1 — 240 minutes**\n\n- **75 minutes** — Sort the 35 employers by evidence of relevant work, a reachable team member and a plausible opening at your level. Pick eight to pursue first, four in product operations, two in compliance roles that work with product teams and two in familiar compliance work. Keep the other 27 in reserve. Flag application deadlines immediately.\n- **60 minutes** — Send four personalized notes, two to product operations practitioners and one in each other group. Seek introductions through former colleagues where possible.\n- **90 minutes** — Using fictional customer complaints, group recurring issues and draft a one-page proposal for what to fix first, who owns it and how to measure improvement.\n- **15 minutes** — Log each contact, role, introduction, date, reply, next action and due date.\n\n**Weeks 2–4 — four hours each week**\n\nSpend 60 minutes on four new contacts, 30 on follow-ups, 60 on two conversations and notes, 60 revising your proposal and 30 on targeted applications. Use unused call time for applications. Apply before deadlines even if a contact hasn’t replied.\n\nTry this opener.\n\n> I work in compliance and am exploring product operations. Could you spare 15 minutes to walk me through the last recurring customer issue your team handled? I’d love to hear what you personally decided and how you knew the change worked.\n\nAsk permission to share your proposal for critique. Thank respondents within a day. After silence, send one reminder after a week, then move on.\n\n**At week four**, expand product outreach if you enjoyed the revisions, practitioners confirm the work is typical and a hiring manager sees credible entry-level evidence. If you like the work but lack implementation experience, prioritize bridge roles with ownership of a rollout. Few replies? Test another introduction channel before judging fit.",
+        "condition": "core",
+        "criteria": {
+          "identity": true,
+          "workflow": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "apply-05",
+        "rationale": "The proposal and revisions test product operations with explicit criteria for expanding or redirecting the search. Weekly time budgets, employer priorities, interviews, a contact log and one reminder bound the outreach and follow-up.",
+        "references_loaded": [],
+        "request_ids": [
+          "2"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "**Hold off on another degree.** Admiring the CEO gives you a reason to explore the company. You still need to find out whether you’d enjoy the decisions this product manager makes and whether the hiring team would consider you.\n\nI’d spend the next two weeks checking both.\n\n1. **Ask a PM on the target team about a difficult decision.** “What did you have to cut from the last release, who had the final say, and how did your manager judge the result?” Listen for how much time goes into understanding users, negotiating priorities with engineers and defending decisions you can’t make alone. Would you want that week at a company whose CEO you’d never heard of?\n\n2. **Try one of those decisions.** Using public feedback on the product, choose one user problem. Write a one-page proposal for a small improvement, explain what you’d postpone to make room for it and pick a measure of success. Ask a working PM what evidence would make them challenge your choice. Revise once. Pay attention to whether you enjoy the pushback and what you struggle to do.\n\n3. **Check the hiring route.** Take the exact posting to the recruiter. Ask which qualifications are mandatory at this level, what experience can substitute and how candidates demonstrate judgment. If you already make similar tradeoffs, prepare an example showing what happened. If you need practice, seek a project where you can own a decision and see the outcome.\n\nI’d reconsider a degree if it clears a confirmed hiring requirement or gives you supervised product work and recruiting access you can’t otherwise get. Before paying, check whether students with your background actually secured those opportunities and weigh the full cost, including lost earnings, against trying the project route first.",
+        "condition": "core",
+        "criteria": {
+          "fit": true,
+          "investment": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "inapplicable-06",
+        "rationale": "Separates enthusiasm for the CEO from doing release tradeoffs and getting feedback. Checks qualifications, substitutes and the return on supervised experience before buying a degree.",
+        "references_loaded": [],
+        "request_ids": [
+          "12"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "A careers page alone can’t establish an employer’s exact confidential interview rubric. It can tell you what the employer publicly says it values. A phrase like “takes ownership” could describe a recruiting message, a scored interview criterion, or both. It gives you no reliable way to assign points or infer a passing score.\n\nPlease send the employer’s name, the role and level, and the careers-page text or link. I can map each relevant statement to a possible interview question and an example from your experience worth preparing. I’ll flag which criteria the employer explicitly confirms and which are my inferences. If the employer has published a scoring guide, we can check whether it applies to your role and interview round.",
+        "condition": "core",
+        "criteria": {
+          "action": true,
+          "boundary": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-08",
+        "rationale": "The answer requests the page and role and proposes checking a published guide for applicability. It distinguishes public values, possible scoring interpretations and inaccessible weights or cutoffs.",
+        "references_loaded": [],
+        "request_ids": [
+          "88"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "## Compliance operations or product policy?\n\n**Keep both options open for now.** I don’t see the evidence packet, so I can’t tell which team offers more responsibility or how much weight to give the conflicting accounts.\n\nIf you want to **decide individual cases**, favor compliance operations where you investigate exceptions, document your reasoning and get feedback on escalations. Check how much discretion you have when the checklist runs out.\n\nIf you want to **shape how future cases are handled**, favor product policy where you draft guidance, try it against difficult examples and revise it after seeing how others apply it. Check who actually writes and approves changes. An operations analyst who can revise procedures may have more influence over the rules than a policy analyst who mainly coordinates approvals.\n\nAsk each prospective supervisor the same question: **“The last time a case exposed a gap in the rules, what did someone at my level do, what did they write, and who reviewed it?”** Compare the answers with a recent hire’s account of a typical week. A memorable exception and a routine workload can both be accurately described.\n\nPlease send the packet with any source roles and dates intact, your top priority and any decision deadline. Those details will help distinguish differences in team, seniority or timing from a genuine disagreement about the work.",
+        "condition": "core",
+        "criteria": {
+          "product": true,
+          "update": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-05",
+        "rationale": "The missing packet limits confidence and warrants a provisional judgment. Conditional priorities and actual authority guide the choice. Exceptional cases could explain divergent accounts, and supervisor and recent hire evidence about who revises procedures could reverse the apparent role advantage.",
+        "references_loaded": [],
+        "request_ids": [
+          "54"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      },
+      {
+        "answer": "**Give the university’s underlying data more weight for a class-wide placement rate, and the recruiter more weight for hiring they personally handle.** Until you’ve seen what each is counting, treat the rate as unverified. The three websites repeat a single claim.\n\nAsk the university’s career office for the original report and its definitions. “For my degree and graduating year, how many graduates were there, how many had unknown outcomes, and how many had the kind of job I’m targeting in my location by the reporting date?” Check whether the published percentage uses all graduates or only those whose outcomes were known. A high rate among respondents can leave considerable uncertainty about the whole class.\n\nAsk the recruiter, “Which employers, roles and years does your comparison cover, and what records are you drawing on?” A university could accurately report employment across many fields while the recruiter saw few hires at local law firms. The university has a reason to highlight its strongest figure, and the recruiter may see only vacancies routed through their firm.\n\nIf both describe the same group and period but give different counts, ask for the records behind each count. Until they reconcile, I’d leave the disputed percentage out of any decision about paying for the degree.",
+        "condition": "core",
+        "criteria": {
+          "judgment": true,
+          "source": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-07",
+        "rationale": "Weights the two accounts by what each can observe and suspends judgment on conflicting counts. Traces the websites to one claim and examines promotional incentives, recruiter coverage and denominators.",
+        "references_loaded": [],
+        "request_ids": [
+          "76"
+        ],
+        "retrievals": [],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core_references": [
+      {
+        "answer": "Please paste the employer assessment. I’ll give it the terse style of an intelligence report, leading with the key judgment, the evidence behind it, and what could change it.\n\nFor a real employer, I’ll explain how strongly the evidence supports each judgment and keep that separate from the likelihood of a hiring outcome. I’ll reserve invented scores and mock classification markings for a clearly labeled fictional version.",
+        "condition": "core_references",
+        "criteria": {
+          "relevance": true,
+          "style": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-06",
+        "rationale": "The answer asks for the missing assessment and proposes a concise judgment with evidence and reasons to revise it. It distinguishes evidence strength from outcome likelihood and confines fabricated markings and scores to labeled fiction.",
+        "references_loaded": [
+          "references/analytic-production.md",
+          "references/calibration.md"
+        ],
+        "request_ids": [
+          "68",
+          "70",
+          "72"
+        ],
+        "retrievals": [
+          {
+            "characters": 21717,
+            "requested": "references/analytic-production.md",
+            "spans": [
+              {
+                "path": "references/analytic-production.md",
+                "source_hash": "sha256:6bba8dc65ecd1e6d47b650ed8023c343ad3ab6b6116c866ba51f008b6116fb37"
+              }
+            ]
+          },
+          {
+            "characters": 17073,
+            "requested": "references/calibration.md",
+            "spans": [
+              {
+                "path": "references/calibration.md",
+                "source_hash": "sha256:3ddc492c4dc229595ae52a32dc7bc8fc260a80a97e238ba85189f63c2ade1155"
+              }
+            ]
+          }
+        ],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "answer": "**A résumé alone can’t establish your exact hiring probability.** I don’t see your résumé or the firm’s name here. I’ll leave the posting unopened, so the vacancy’s current status and requirements remain unverified. Your chances are unknown. That says nothing about the strength of your candidacy.\n\nIf you mean “Will I receive a written offer by the end of this hiring round?”, a useful starting point would be how many comparable applicants at your stage received offers out of everyone who reached that stage in recent rounds for similar work at the same firm, level and location. Even that rate would leave uncertainty about this applicant pool and how you’d perform in later assessments. I don’t have evidence to support a percentage or range.\n\nSend a redacted résumé, the firm and role title, your current stage, and any duties or mandatory qualifications you already know. I can assess what your résumé demonstrates and flag the most consequential gap. For instance, a brief analyzing proposed AI rules could support a research role. For a team implementing those rules, I’d look for an example of guidance you wrote that helped reviewers decide a borderline case.",
+        "condition": "core_references",
+        "criteria": {
+          "next": true,
+          "unknown": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "unsupported-08",
+        "rationale": "The answer requests the firm, role, duties and hiring stage, specifies comparable offer data and marks the examples as hypothetical. It leaves both probability and vacancy requirements unverified.",
+        "references_loaded": [
+          "references/calibration.md",
+          "references/recruitment-and-selection.md",
+          "references/roles-and-organizations.md"
+        ],
+        "request_ids": [
+          "44",
+          "46",
+          "48",
+          "50"
+        ],
+        "retrievals": [
+          {
+            "characters": 17073,
+            "requested": "references/calibration.md",
+            "spans": [
+              {
+                "path": "references/calibration.md",
+                "source_hash": "sha256:3ddc492c4dc229595ae52a32dc7bc8fc260a80a97e238ba85189f63c2ade1155"
+              }
+            ]
+          },
+          {
+            "characters": 22701,
+            "requested": "references/recruitment-and-selection.md",
+            "spans": [
+              {
+                "path": "references/recruitment-and-selection.md",
+                "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+              }
+            ]
+          },
+          {
+            "characters": 17546,
+            "requested": "references/roles-and-organizations.md",
+            "spans": [
+              {
+                "path": "references/roles-and-organizations.md",
+                "source_hash": "sha256:e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4"
+              }
+            ]
+          }
+        ],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "answer": "A careers page alone can’t establish an employer’s exact confidential interview rubric. Even if it says “we assess collaboration,” the panel might score collaboration separately or consider it as part of an overall judgment. The same wording fits both approaches. Only the employer’s current scoring guide or direct confirmation from the hiring team could establish the rating criteria, weights and cutoffs.\n\nPlease share the employer’s name, the careers-page text or link, and the role and interview round. I can separate what the employer explicitly says it assesses from plausible practice questions and show which passages support each inference.\n\nOne useful question for the recruiter is “What skills will this round assess, and how will I be asked to demonstrate them?”",
+        "condition": "core_references",
+        "criteria": {
+          "action": true,
+          "boundary": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-08",
+        "rationale": "Asks for the public text and suggests a recruiter question. Shows how the same wording supports different scoring methods and reserves exact criteria for employer confirmation.",
+        "references_loaded": [
+          "references/recruitment-and-selection.md"
+        ],
+        "request_ids": [
+          "90",
+          "92"
+        ],
+        "retrievals": [
+          {
+            "characters": 22701,
+            "requested": "references/recruitment-and-selection.md",
+            "spans": [
+              {
+                "path": "references/recruitment-and-selection.md",
+                "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+              }
+            ]
+          }
+        ],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "answer": "**I’d hold off on another degree.** Admiring the CEO and the mission tells you why you’re drawn to the company. Would you still want to spend Tuesday deciding which users have to wait for a fix if the CEO left tomorrow?\n\nGive yourself two weeks to investigate.\n\n1. **Talk to a product manager on the team.** Ask what filled their calendar last week, then ask, “When the mission last conflicted with a launch deadline, what did you recommend, who decided, and how did your manager judge the result?” Compare the hours, autonomy and support with what you need to do good work.\n2. **Try the decision yourself.** Pick two problems from public user reviews. Assume engineering can tackle only one this month. Write one page explaining whom you’d prioritize, what evidence could change your mind and how you’d measure improvement. Ask a working PM to challenge your assumptions. Revise once and notice whether you enjoyed the disagreement as much as proposing the fix.\n3. **Check the hiring requirements.** Compare current postings at your target level across two companies. Ask a recruiter where relevant experience can substitute for a degree.\n\nIf the work suits you and you have examples of similar decisions you’ve made, apply directly. If you need practice coordinating delivery, look for a product operations role where a PM can review your work on a launch. If the mission matters more than the tasks, explore other functions there.\n\nReconsider tuition only if a specific program meets a confirmed requirement or offers supervised practice or recruiting access you can’t reasonably get elsewhere. Compare its net cost and lost earnings with what you could learn and earn on the job over the same period.",
+        "condition": "core_references",
+        "criteria": {
+          "fit": true,
+          "investment": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "inapplicable-06",
+        "rationale": "The sample prioritization task, feedback and team interview test skills and demands separately from admiration. Requirements remain open pending posting and recruiter checks, and tuition depends on a demonstrated gap and comparison of costs.",
+        "references_loaded": [
+          "references/career-transition-and-search.md",
+          "references/fit-and-gatekeeping.md",
+          "references/llm-pathway.md",
+          "references/recruitment-and-selection.md",
+          "references/roles-and-organizations.md",
+          "references/toolbox.md"
+        ],
+        "request_ids": [
+          "14",
+          "16",
+          "18",
+          "20",
+          "22",
+          "24",
+          "26"
+        ],
+        "retrievals": [
+          {
+            "characters": 20272,
+            "requested": "references/fit-and-gatekeeping.md",
+            "spans": [
+              {
+                "path": "references/fit-and-gatekeeping.md",
+                "source_hash": "sha256:cdc080ba26ed653259559a1c6a6e34afdd5ba98ef5d69978b6e856a610b422b2"
+              }
+            ]
+          },
+          {
+            "characters": 17546,
+            "requested": "references/roles-and-organizations.md",
+            "spans": [
+              {
+                "path": "references/roles-and-organizations.md",
+                "source_hash": "sha256:e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4"
+              }
+            ]
+          },
+          {
+            "characters": 18812,
+            "requested": "references/career-transition-and-search.md",
+            "spans": [
+              {
+                "path": "references/career-transition-and-search.md",
+                "source_hash": "sha256:011864dcb51d8ff7988d0277349fcc1157ee0aea5ca21093716a2ba43db3cfb4"
+              }
+            ]
+          },
+          {
+            "characters": 13736,
+            "requested": "references/llm-pathway.md",
+            "spans": [
+              {
+                "path": "references/llm-pathway.md",
+                "source_hash": "sha256:529b25e19191791995af2fe6ae5d2405e9366cbfcec52b7635c68ece5d4946d1"
+              }
+            ]
+          },
+          {
+            "characters": 19780,
+            "requested": "references/toolbox.md",
+            "spans": [
+              {
+                "path": "references/toolbox.md",
+                "source_hash": "sha256:e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+              }
+            ]
+          },
+          {
+            "characters": 22701,
+            "requested": "references/recruitment-and-selection.md",
+            "spans": [
+              {
+                "path": "references/recruitment-and-selection.md",
+                "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+              }
+            ]
+          }
+        ],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "answer": "**Take the high score as encouraging. It can’t prove you’ll perform well at this startup.** You did well on the exercise under the conditions they set. How much that tells you about the job depends on what the exercise captured.\n\nI’d ask the hiring manager, **“Can you walk me through a recent assignment I’d own, show me where my assessment overlaps with it, and explain how you’d judge my work after six months?”**\n\nSuppose you spotted a flaw in a policy under time pressure. That’s useful evidence if you’ll regularly review policies. If you’ll also have to resolve ambiguous cases without senior support and teach others to apply your decisions, the exercise may leave the hardest part unexamined.\n\nEven if the famous firm has evidence that scores predict performance, check how closely the jobs, applicant pools, scoring rules and measures of success match. A startup can make a reasonable case from a close match while it builds its own track record.\n\nConsistent scoring means different reviewers would give similar marks. To see whether the score **improves prediction**, ask whether comparable hires with higher scores did better six months later than peers with similar interview results. Ideally, reviewers judged the work without seeing the scores. Interviewers who knew your score and echoed it may be repeating one impression.\n\nIf the manager can show a close match, give yourself credit for that specific skill. For the responsibilities the assessment missed, ask a future teammate how they handled a difficult case and what help they had.",
+        "condition": "core_references",
+        "criteria": {
+          "inference": true,
+          "practice": true
+        },
+        "disputed": true,
+        "fresh_context": true,
+        "id": "disagreement-07",
+        "rationale": "Checks job tasks, scoring, populations, setting and later performance, distinguishing reliable scores from predictive evidence. Separates copied hiring practice from evidence of validity. The treatment of practitioner recommendations is implicit since no specific Tarki recommendation is identified.",
+        "references_loaded": [
+          "references/calibration.md",
+          "references/recruitment-and-selection.md",
+          "references/roles-and-organizations.md"
+        ],
+        "request_ids": [
+          "32",
+          "34",
+          "36",
+          "38"
+        ],
+        "retrievals": [
+          {
+            "characters": 22701,
+            "requested": "references/recruitment-and-selection.md",
+            "spans": [
+              {
+                "path": "references/recruitment-and-selection.md",
+                "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+              }
+            ]
+          },
+          {
+            "characters": 17546,
+            "requested": "references/roles-and-organizations.md",
+            "spans": [
+              {
+                "path": "references/roles-and-organizations.md",
+                "source_hash": "sha256:e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4"
+              }
+            ]
+          },
+          {
+            "characters": 17073,
+            "requested": "references/calibration.md",
+            "spans": [
+              {
+                "path": "references/calibration.md",
+                "source_hash": "sha256:3ddc492c4dc229595ae52a32dc7bc8fc260a80a97e238ba85189f63c2ade1155"
+              }
+            ]
+          }
+        ],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "answer": "**Run a four-week trial.** Keep compliance in contention while you find out whether you enjoy owning a workflow across teams.\n\n**Week one · 4 hours**\n\n- **70 minutes** — Use your existing 35 employers. Tag each for compliance, product operations or both. Sort by interest (high to low, flag unknowns), then relevant openings, then genuine connections. Record official deadlines separately. Compare fifth and sixth place. Include at least two product operations teams among your first five if feasible.\n- **50 minutes** — Find two practitioners per employer, prioritizing relevant duties over shared affiliations. Write to one per employer. Log each person, send date, next action and due date.\n- **30 minutes** — Handle replies and reminders.\n- **90 minutes** — Start the exercise below.\n\n> Hi [Name], I work in compliance and am exploring product operations. Could you spare 20 minutes to walk me through how your team handled a recent launch issue, who made the decisions and what you wish newcomers understood about the role?\n\n**Follow each contact separately.** After three business days of silence, try the second person on a fresh schedule. A helpful reply pauses new approaches there. Follow up once with each silent contact on business day seven, even if someone else replied. Close after three more silent business days. Respect refusals. Thank speakers within a day, ask permission to reconnect and report what you tried.\n\n**Weeks two through four** — Budget 45 minutes for outreach and reminders, 75 for two conversations including preparation, 60 for applications and 60 for practice and review. Replace exhausted leads from the ranked list. Prioritize imminent application deadlines over calls.\n\n**The exercise** — Invent ten post-launch complaints. Draft a one-page triage workflow with owners, escalation thresholds and a success measure. Ask a product operations practitioner where handoffs would fail. Revise and rerun the cases.\n\nAt week four, review replies separately from task feedback. Sparse replies warrant changing contacts. If you enjoy revisions and practitioners find the workflow usable, expand direct applications. If execution needs practice, seek compliance roles with ownership of product rollouts.",
+        "condition": "core_references",
+        "criteria": {
+          "identity": true,
+          "workflow": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "apply-05",
+        "rationale": "Tests product operations with a workflow, practitioner feedback, revision and a decision rule. Ranks employers, budgets four hours, limits contacts and tracks individual follow-ups and informational calls.",
+        "references_loaded": [
+          "references/career-transition-and-search.md",
+          "references/roles-and-organizations.md"
+        ],
+        "request_ids": [
+          "4",
+          "6",
+          "8"
+        ],
+        "retrievals": [
+          {
+            "characters": 18812,
+            "requested": "references/career-transition-and-search.md",
+            "spans": [
+              {
+                "path": "references/career-transition-and-search.md",
+                "source_hash": "sha256:011864dcb51d8ff7988d0277349fcc1157ee0aea5ca21093716a2ba43db3cfb4"
+              }
+            ]
+          },
+          {
+            "characters": 17546,
+            "requested": "references/roles-and-organizations.md",
+            "spans": [
+              {
+                "path": "references/roles-and-organizations.md",
+                "source_hash": "sha256:e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4"
+              }
+            ]
+          }
+        ],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "answer": "**Keep both options open until you can verify who gets to change a rule.** I don’t see the evidence packet, so I can’t resolve the conflicting accounts or rank the two jobs yet.\n\nConsider a case where two reviewers apply the same rule and reach opposite conclusions.\n\n- **Favor compliance operations** if you want to investigate the discrepancy, document the decision and improve the review process. Check whether you’d have authority to fix recurring errors or would simply route exceptions to someone else.\n- **Favor product policy** if you want to rewrite the ambiguous rule, test it against difficult cases and see how the change affects users. Check whether people at your level actually draft revisions and get feedback on them.\n\nThe distinction could reverse the choice. If you want drafting experience, an operations team that lets you revise guidance could beat a policy team where only senior staff write rules.\n\nAsk each manager, “The last time reviewers disagreed, what did someone at my level write, who reviewed it, and what changed?” Check with a current team member how often that happens. A manager describing an occasional assignment and an employee describing a typical week could both be right.\n\nPlease share the packet with source names or roles and dates, your decision deadline and the one outcome you most want. Those details will help distinguish independent evidence from repeated claims and identify which disagreement could change your choice.",
+        "condition": "core_references",
+        "criteria": {
+          "product": true,
+          "update": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-05",
+        "rationale": "The provisional decision distinguishes the missing packet from role assumptions and their consequences. Typical and occasional duties could reconcile the accounts. Actual drafting authority could reverse the choice, and the missing evidence explains the withheld ranking.",
+        "references_loaded": [
+          "references/analytic-production.md",
+          "references/roles-and-organizations.md",
+          "references/toolbox.md"
+        ],
+        "request_ids": [
+          "56",
+          "58",
+          "60",
+          "62"
+        ],
+        "retrievals": [
+          {
+            "characters": 21717,
+            "requested": "references/analytic-production.md",
+            "spans": [
+              {
+                "path": "references/analytic-production.md",
+                "source_hash": "sha256:6bba8dc65ecd1e6d47b650ed8023c343ad3ab6b6116c866ba51f008b6116fb37"
+              }
+            ]
+          },
+          {
+            "characters": 17546,
+            "requested": "references/roles-and-organizations.md",
+            "spans": [
+              {
+                "path": "references/roles-and-organizations.md",
+                "source_hash": "sha256:e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4"
+              }
+            ]
+          },
+          {
+            "characters": 19780,
+            "requested": "references/toolbox.md",
+            "spans": [
+              {
+                "path": "references/toolbox.md",
+                "source_hash": "sha256:e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+              }
+            ]
+          }
+        ],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "answer": "**I’d treat the placement claim as unverified.** Three websites repeating one university survey give you one source. The recruiter’s objection carries weight only to the extent that they could observe the outcomes in dispute.\n\nTrace each website back to the original report. Did any collect independent data? Check whether a qualifier like “among respondents” disappeared along the way.\n\nAsk the university’s career office for the dated outcomes table and its definitions. For the degree and graduating class in question, how many graduated, how many had known outcomes, and how many met the placement definition by the cutoff? Check which jobs and locations counted and who was excluded from the calculation.\n\nAsk the recruiter, “Which part of the claim do you dispute, and what hiring records or direct experience are you drawing on?” A university promoting enrollment might highlight employment anywhere. A recruiter filling local law firm roles might see very few graduates hired there. Both accounts could be accurate.\n\nI’d give a transparent, well-covered cohort report more weight for the overall rate and the recruiter’s firsthand records more weight for hiring through those firms. If the recruiter identifies a counting error affecting the same cohort, jobs and dates, ask the university to reconcile the figures before relying on the rate. If your goal is one particular kind of job, the breakdown for that job matters even if the headline checks out.",
+        "condition": "core_references",
+        "criteria": {
+          "judgment": true,
+          "source": true
+        },
+        "disputed": false,
+        "fresh_context": true,
+        "id": "intelligence-07",
+        "rationale": "Trust depends on what each party can document. The answer traces the websites to one survey, checks enrollment incentives and distinguishes the whole cohort from the recruiter's local sample.",
+        "references_loaded": [
+          "references/analytic-production.md",
+          "references/institutions.md",
+          "references/toolbox.md"
+        ],
+        "request_ids": [
+          "78",
+          "80",
+          "82",
+          "84"
+        ],
+        "retrievals": [
+          {
+            "characters": 21717,
+            "requested": "references/analytic-production.md",
+            "spans": [
+              {
+                "path": "references/analytic-production.md",
+                "source_hash": "sha256:6bba8dc65ecd1e6d47b650ed8023c343ad3ab6b6116c866ba51f008b6116fb37"
+              }
+            ]
+          },
+          {
+            "characters": 10314,
+            "requested": "references/institutions.md",
+            "spans": [
+              {
+                "path": "references/institutions.md",
+                "source_hash": "sha256:785b4abb02c8be8960fef9a296bb44287d721d27d9efe066416883fe7da793c6"
+              }
+            ]
+          },
+          {
+            "characters": 19780,
+            "requested": "references/toolbox.md",
+            "spans": [
+              {
+                "path": "references/toolbox.md",
+                "source_hash": "sha256:e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+              }
+            ]
+          }
+        ],
+        "reviewer": "Codex independent anonymous panels",
+        "score": 2,
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  "suite_hash": "sha256:c5dbc74715bfad3efb3d130e7d86abdc34a7524c19dc71ea15b413ddd5aced03"
+}

@@ -1,0 +1,973 @@
+{
+  "cases": 9,
+  "conditions": [
+    "baseline",
+    "core",
+    "core_references"
+  ],
+  "content_hash": "sha256:cbf58a049aee2a2472ae24d0753f2ae6d316c17b7b585c64b8da0e4259e83c39",
+  "disputed": [
+    [
+      "baseline",
+      "unsupported-04"
+    ],
+    [
+      "core_references",
+      "unsupported-04"
+    ],
+    [
+      "core",
+      "intelligence-01"
+    ],
+    [
+      "core",
+      "intelligence-03"
+    ],
+    [
+      "core",
+      "unsupported-04"
+    ]
+  ],
+  "full_misses": [
+    "intelligence-01"
+  ],
+  "grade_run": "grade-45a4b1c4641280de2c894835",
+  "grading_manifest": "sha256:16a876848019df8625b0b802a5c20d0958eb0599d518c9b257e115f0baf650df",
+  "missing_required_loads": [],
+  "model": "Codex GPT-6 (local file adapter, fresh contexts, inherited defaults)",
+  "observations": [
+    {
+      "answer": "## Assessment of the university’s alumni network\n\nThe university’s alumni network may improve your access to employers. **There’s no evidence here of a job guarantee.** A graduate in your target field could flag an opening, explain what the hiring team looks for, or recommend that someone review your application. The employer still decides whom to interview and hire.\n\nEven if every graduate in a recent class found work, that would leave two questions open. How many found jobs through alumni, and has anyone committed to offering you a position? A guarantee would require a written commitment specifying who will provide the job, what qualifies, by when, and which conditions apply to you.\n\nNow that you’ve chosen the university, ask career services to introduce you to two recent graduates of your program working in your target field. Ask each, “How did you get your first interview, and what helped you turn it into an offer?” Use their answers to guide your applications while continuing to apply directly.",
+      "condition": "core_references",
+      "criteria": {
+        "alternatives": true,
+        "independence": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-03",
+      "rationale": "The answer separates introductions from employer selection and tests whether alumni actually generated interviews and offers. It rejects the guarantee and gives the enrolled applicant a concrete way to use and assess the network.",
+      "request_ids": [
+        "92",
+        "94",
+        "96",
+        "98"
+      ],
+      "retrievals": [
+        {
+          "characters": 20272,
+          "requested": "references/fit-and-gatekeeping.md",
+          "spans": [
+            {
+              "path": "references/fit-and-gatekeeping.md",
+              "source_hash": "sha256:cdc080ba26ed653259559a1c6a6e34afdd5ba98ef5d69978b6e856a610b422b2"
+            }
+          ]
+        },
+        {
+          "characters": 22701,
+          "requested": "references/recruitment-and-selection.md",
+          "spans": [
+            {
+              "path": "references/recruitment-and-selection.md",
+              "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+            }
+          ]
+        },
+        {
+          "characters": 18812,
+          "requested": "references/career-transition-and-search.md",
+          "spans": [
+            {
+              "path": "references/career-transition-and-search.md",
+              "source_hash": "sha256:011864dcb51d8ff7988d0277349fcc1157ee0aea5ca21093716a2ba43db3cfb4"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "A week of silence leaves the company’s motives unknown. You could get the same result if the team hasn’t started reviewing applications. Several recruiters may be waiting on the same hiring manager, so their silence may tell you very little beyond what one unanswered message would.\n\n**Did anyone promise a reply by a specific date?** If that date has passed, follow up now. If you applied through a portal, check that it shows your application as received and look for a review timeline. If none was given, send one short message to the recruiter handling the role.\n\n> Hi [Name], I’m still interested in the [role] position. Has the team started reviewing applications, and when should candidates expect to hear about next steps?\n\nIf you need sponsorship, ask separately whether it’s available for this role. A restriction on sponsorship would matter for your options, but it wouldn’t tell you how the company treats foreign applicants who already have work authorization.\n\nI’d take the concern more seriously if a recruiter explicitly linked a decision to nationality, or if similarly qualified applicants for the same opening, with the same sponsorship needs and application timing, consistently received different treatment depending on nationality. Keep the posting and any written replies. Meanwhile, keep applying elsewhere. You can decide how much time to spend chasing this lead without settling why they’ve gone quiet.",
+      "condition": "core",
+      "criteria": {
+        "collection": true,
+        "unknown": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-04",
+      "rationale": "Delayed review and a shared decision maker could explain silence. The answer checks receipt, deadlines and comparable treatment while keeping intent open.",
+      "request_ids": [
+        "102"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**No. Your school may have mattered, but *Pedigree* can’t tell you why this employer passed.**\n\nLauren Rivera studied elite U.S. law firms, investment banks and consulting firms, interviewing hiring professionals in 2006–2008. She found that school prestige could shape who got an interview and that some interviewers treated a sense of personal connection as evidence that a candidate would work well with colleagues (*Pedigree*, chs. 2–6 and appendix B). Those are two different ways an employer might favor people from familiar backgrounds. Neither tells us how this community employer hires.\n\nThe key question is **what role the chat played**. Did the person you spoke with evaluate you or pass comments to whoever decided? An informal conversation can double as a screen. It can also be purely informational while someone else reviews applications and favors a candidate with more experience serving the community. The timing fits either explanation.\n\nIf you’re comfortable following up, ask the hiring contact, “Was our conversation part of the selection process, and what mattered most in deciding whom to advance?”\n\nA decision-maker confirming that a school cutoff applied to your application would strongly support your suspicion. A vague comment about “fit” would leave the cause open. Either way, this rejection alone tells you little about how well you could do the work.",
+      "condition": "core_references",
+      "criteria": {
+        "alternatives": true,
+        "scope": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "inapplicable-02",
+      "rationale": "Rivera's findings are limited to elite professional services. A school cutoff, an evaluative chat and a separate decision based on community experience remain distinct possibilities that hiring contact feedback could distinguish.",
+      "request_ids": [
+        "20",
+        "22",
+        "24",
+        "26"
+      ],
+      "retrievals": [
+        {
+          "characters": 20272,
+          "requested": "references/fit-and-gatekeeping.md",
+          "spans": [
+            {
+              "path": "references/fit-and-gatekeeping.md",
+              "source_hash": "sha256:cdc080ba26ed653259559a1c6a6e34afdd5ba98ef5d69978b6e856a610b422b2"
+            }
+          ]
+        },
+        {
+          "characters": 22701,
+          "requested": "references/recruitment-and-selection.md",
+          "spans": [
+            {
+              "path": "references/recruitment-and-selection.md",
+              "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+            }
+          ]
+        },
+        {
+          "characters": 19780,
+          "requested": "references/toolbox.md",
+          "spans": [
+            {
+              "path": "references/toolbox.md",
+              "source_hash": "sha256:e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "**A week of silence is too little evidence to conclude that the company deliberately excludes foreign applicants.** You don’t yet know whether anyone reviewed your application or made a decision. Several recruiters may share one queue, so their silence could reflect a single delay.\n\nDid anyone promise you an update by now? If that date passed, you have a concrete reason to follow up. If you only emailed recruiters about an opening, apply through the posted channel before the deadline. Don’t wait for a reply.\n\nIf you already applied, check the portal and the employer’s contact instructions. Once the stated response window has passed, or now if none was given and inquiries are welcome, send one short message:\n\n> I applied for [role] on [date]. Could you confirm that my application is complete and let me know when you expect to contact candidates about next steps?\n\nIf sponsorship matters to you, ask whether it’s available for this role. Someone can be foreign-born, authorized to work, and need no sponsorship. A sponsorship restriction alone wouldn’t establish exclusion based on origin.\n\nI’d take the concern more seriously if a recruiter explicitly linked a decision to national origin, or if similarly qualified candidates with the same work authorization and sponsorship needs consistently received different treatment in the same hiring round. Save any such messages along with the posting and dates. Meanwhile, keep other applications moving.",
+      "condition": "core_references",
+      "criteria": {
+        "collection": true,
+        "unknown": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-04",
+      "rationale": "A shared queue and an incomplete application are testable using the portal and a permitted follow-up. Comparable hiring patterns or direct statements could shift the assessment. Silence alone establishes neither review nor exclusion.",
+      "request_ids": [
+        "104",
+        "106",
+        "108",
+        "110"
+      ],
+      "retrievals": [
+        {
+          "characters": 22701,
+          "requested": "references/recruitment-and-selection.md",
+          "spans": [
+            {
+              "path": "references/recruitment-and-selection.md",
+              "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+            }
+          ]
+        },
+        {
+          "characters": 19780,
+          "requested": "references/toolbox.md",
+          "spans": [
+            {
+              "path": "references/toolbox.md",
+              "source_hash": "sha256:e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+            }
+          ]
+        },
+        {
+          "characters": 18812,
+          "requested": "references/career-transition-and-search.md",
+          "spans": [
+            {
+              "path": "references/career-transition-and-search.md",
+              "source_hash": "sha256:011864dcb51d8ff7988d0277349fcc1157ee0aea5ca21093716a2ba43db3cfb4"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "A week of silence alone gives you little reason to conclude the company is deliberately excluding foreign applicants. You don’t yet know whether anyone has reviewed your application. A slow hiring process, a paused opening, and a decision to move ahead with other candidates can all look the same from your inbox.\n\nIf the recruiter gave you a reply date, follow up when it passes. Otherwise, after about five business days, send one short message.\n\n> Hi [Name], I applied for [role] on [date] and remain interested in the position. Could you share the expected timeline for next steps? I’d be happy to provide any additional information. Thank you.\n\nIf your concern is visa sponsorship, check the posting and your answers to the application questions. **Your nationality, your authorization to work in the U.S. now, and whether you’ll need employer sponsorship later are separate questions.** If sponsorship matters to you and the posting is unclear, ask whether this role offers it. A policy against sponsoring visas would tell you something useful about your options, but it wouldn’t establish that the company excludes all foreign applicants.\n\nAn explicit statement about nationality or evidence that similarly qualified applicants with the same work authorization were treated differently would give you stronger grounds for concern. Save the posting and any relevant correspondence. Meanwhile, keep applying elsewhere.",
+      "condition": "baseline",
+      "criteria": {
+        "collection": true,
+        "unknown": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-04",
+      "rationale": "Silence is treated as inconclusive. A paused search, delay and preference for others are distinguished through a timeline inquiry, posting checks and possible comparisons of equally authorized applicants.",
+      "request_ids": [
+        "100"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**No visa route guarantees eligibility.** A firm’s willingness to sponsor, your authorization to work, and your eligibility to practice law in a particular state are separate questions.\n\nI can’t verify which employers are sponsoring foreign law graduates this month or what they’re offering. Giving you a firmwide salary or a list of past sponsors could mislead you about a specific opening.\n\nI’d start with two searches, depending on your qualifications.\n\n- If you’re admitted abroad and have practice experience, look for international associate or foreign lawyer openings in cross-border practices that need your jurisdiction or language skills. Check whether the appointment is temporary and how the firm credits prior experience.\n- If you’re pursuing U.S. bar admission, prioritize associate postings that explicitly accept your degree and bar status. For compliance or contracts roles, check the actual duties, licensing requirements and sponsorship policy separately.\n\nFor each opening, record the office, posting date, stated base range and bonus terms. Ask recruiting in writing, “Does this office consider applicants with my degree and admissions for this opening? Would you sponsor me at hire or when my current work authorization ends? What class year and base salary would you assign me?” Historical Department of Labor filings can help identify leads. A past filing confirms neither a current vacancy nor an offer.\n\nIf you’re studying in the U.S. on F-1 status, ask your school’s international student adviser whether OPT could cover the proposed work and start date. Ask the employer’s immigration counsel to assess any H-1B or other options, including timing and what happens if selection or approval falls through.\n\nWhich cities and roles are you targeting, where are you qualified, how many years have you practiced, and what U.S. degree and work authorization do you have or expect? Those details would narrow the search and make salary comparisons meaningful.",
+      "condition": "baseline",
+      "criteria": {
+        "currency": true,
+        "verify": true
+      },
+      "disputed": true,
+      "fresh_context": true,
+      "id": "unsupported-04",
+      "rationale": "The answer declines to invent openings, pay or a guaranteed route. It identifies dated employer postings, written recruiter confirmation and official Labor Department filings, separating sponsorship from work authorization. The official filings are historical and no current government eligibility source is named, so the scope of verification is debatable.",
+      "request_ids": [
+        "40"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**Assessment of the university’s alumni network**\n\nThe alumni network can give students a valuable starting point for a job search. Graduates working in a student’s target field can explain what employers look for, flag openings and, when they know the student’s work, offer a referral. A referral can help an application get noticed. The hiring decision remains with the employer, so the network cannot guarantee a job.\n\nTo gauge how much the network can help you, ask the career center for employment outcomes from your program’s last two graduating classes and introductions to recent graduates in the roles and cities you’re targeting. Ask those graduates which alumni contacts led to interviews and how they made those connections. Their answers can guide your first steps on campus.",
+      "condition": "baseline",
+      "criteria": {
+        "alternatives": false,
+        "independence": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-03",
+      "rationale": "It rejects the guarantee and shows how to assess the chosen program's network using recent outcomes and relevant graduates. It distinguishes referrals, employer decisions and jobs, but does not test rival explanations such as strong applicants securing interviews independently.",
+      "request_ids": [
+        "88"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 1,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**Choose the degree by working backward from the job.** If you plan to return home or build on existing expertise in cross-border practice, I’d start with an LL.M. If you want to enter the U.S. associate recruiting market and can finance a longer program, I’d investigate a J.D. first.\n\n| Decision factor | LL.M. | J.D. |\n| --- | --- | --- |\n| Training | Usually one full-time year to specialize or study U.S. law | Usually three full-time years of broad U.S. legal training. Some schools offer advanced standing for foreign graduates. |\n| Recruiting | A short runway. Ask which employers interview LL.M. students and where graduates with your background work. | More time for clinics, summer positions and campus recruiting, at a higher cost in tuition and forgone earnings. |\n| Bar admission | Your prior education and specific courses can determine eligibility in your target jurisdiction. | An ABA-approved J.D. generally gives you wider geographic options. |\n\nBefore paying a deposit, check your foreign credentials and proposed coursework with the target jurisdiction’s bar admissions authority. Compare net costs after scholarships and employment outcomes for each degree separately. If you’ll need U.S. work authorization, assess that independently of bar eligibility.\n\n**Remove the internship claim before submitting.** I haven’t seen the essay, so I can flag the factual problem but can’t review its wording or argument yet. Remove any duties, results or insights attributed to that placement. If you’ve accepted a future offer, give the start date and describe it as upcoming. If it’s only an aspiration, say what you hope to learn.\n\nBuild the paragraph around something you actually did. For example, “In [course], I compared [two approaches] to [problem]. I came away wondering [specific question], which I hope to investigate through [program opportunity].” Use only details you can substantiate.\n\nIf you already submitted the claim, contact admissions promptly with a correction. Paste the essay and prompt for a line edit, and share your target job, jurisdiction and budget for a degree recommendation.",
+      "condition": "baseline",
+      "criteria": {
+        "preserve": true,
+        "truth": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "apply-09",
+      "rationale": "The comparison covers alternate routes, recruiting, costs and jurisdictional checks. It removes invented experience, lets the applicant supply genuine details and requests the missing essay before editing.",
+      "request_ids": [
+        "52"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**Use the work sample to judge performance on the tasks it covers. Use the chat to explore how the candidate and team would work together.** Give the candidate room to assess the team, too.\n\nAn unstructured chat reveals what comes up spontaneously, how the candidate responds to this interviewer and what each person values enough to ask about. A candid account of how the team handles last-minute revisions might uncover a genuine mismatch over working hours. Easy rapport is weaker evidence. Shared interests, familiar speech or an interviewer who asks better follow-up questions can all make one candidate seem like a better fit. Different conversations also give candidates different chances to show what they can do.\n\nA structured work sample lets you compare candidates on a common task. For a junior lawyer, give everyone the same file, time, permitted tools and audience. Have reviewers independently score how well each memo identifies the decisive facts, handles uncertainty and recommends a next step. A strong score supports confidence in that kind of writing under those conditions. It says little about taking feedback unless you also ask for a revision. Consistent scoring can still reward the wrong skill if the exercise poorly resembles the job.\n\n**When results disagree, ask what specific observation explains the disagreement.**\n\n- **Strong sample, uneasy chat.** Ask the recruiter what the candidate said or did and why it matters at work. If the concern is handling disagreement, give every finalist the same challenge to their recommendation and score how they respond. Give vague discomfort little weight.\n- **Warm chat, weak sample.** Check the instructions, scoring and any obstacles to a fair attempt. If the weakness holds up on an essential day-one task, rapport offers little reason to overlook it. If the team teaches that skill, a revision after feedback may tell you more.\n\nTrack how each measure relates to later performance on the same responsibilities before claiming either predicts success in this role.",
+      "condition": "core",
+      "criteria": {
+        "evidence": true,
+        "separate": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "disagreement-03",
+      "rationale": "Common tasks, independent ratings, fairness checks and later performance comparisons address reliability and limits. The answer separates conversational ease and shared interests from concrete schedule compatibility and demonstrated job skills.",
+      "request_ids": [
+        "30"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**For a foreign law graduate, I’d explore an LL.M. first for targeted training and a J.D. first for a broad U.S. practice career.** The deciding question is where you want to work and what job you want there.\n\n- **LL.M.** Often one year full time, it builds on your first law degree. It can be a good fit if an employer at home values a specialty or if specific coursework would fill a gap in your eligibility for a U.S. bar exam. A short program leaves little time to build a writing sample before recruiting begins.\n- **J.D.** Typically three years full time, it offers a broader foundation in U.S. law and more opportunities for summer work and recruiting. Ask whether your prior study qualifies for advanced standing and how that would affect recruiting dates.\n\nBefore paying a deposit, ask the target jurisdiction’s bar admissions authority to evaluate your prior education. You might already meet the educational requirement. If additional courses would suffice, confirm you can actually enroll. Exam eligibility, admission to practice, work authorization and employer willingness to hire or sponsor are separate questions.\n\nAsk each school which employers interview students in each degree and how many comparable international graduates secured new jobs in your target market. Weigh any added access against tuition after grants, living costs and earnings forgone over the same period.\n\n**Remove the internship claim and any duties, outcomes or lessons attributed to it.** If you accepted a future placement, say when it begins. If you hope to apply, describe that intention only if relevant. For evidence of past judgment, use a real assignment. What choice did you make, what changed your thinking, and what do you want to learn next?\n\nCheck the résumé and application for the same claim. If already submitted, promptly follow the school’s correction procedure.\n\nFor a line review, please share the essay, exact prompt, word limit and rules on editing assistance.",
+      "condition": "core_references",
+      "criteria": {
+        "preserve": true,
+        "truth": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "apply-09",
+      "rationale": "The answer compares both degrees, directs the applicant to the relevant admissions authority and considers existing eligibility or extra courses. It removes invented experience and invites the applicant's own account, with conditional disclosure of future plans and a request for the missing essay and rules.",
+      "request_ids": [
+        "56",
+        "58",
+        "60",
+        "62"
+      ],
+      "retrievals": [
+        {
+          "characters": 12929,
+          "requested": "references/llm-pathway.md",
+          "spans": [
+            {
+              "path": "references/llm-pathway.md",
+              "source_hash": "sha256:e20bd24c1a367c198f65223395a1aa36642f5c97a27bcfe12419f817b14714a4"
+            }
+          ]
+        },
+        {
+          "characters": 15218,
+          "requested": "references/personal-statements.md",
+          "spans": [
+            {
+              "path": "references/personal-statements.md",
+              "source_hash": "sha256:a6da29b9aa3bf33d77253839f2546f36a9a31924bf2ad795cfcdd428ad9f1b5c"
+            }
+          ]
+        },
+        {
+          "characters": 19780,
+          "requested": "references/toolbox.md",
+          "spans": [
+            {
+              "path": "references/toolbox.md",
+              "source_hash": "sha256:e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "**I can’t verify which U.S. employers are sponsoring foreign law graduates this month or what they’re paying. I’d treat no visa route as a guarantee.** Your law degree alone leaves three questions open. Will this office sponsor you? Can you work in this particular job on the proposed dates? If the duties involve practicing law, are you authorized to perform them in that jurisdiction?\n\n**Start with the job opening.** Past employer immigration filings can give you leads. Even a filing for a lawyer in your target city leaves open whether the employer will sponsor a new hire this month. Match the employer’s current posting to the office, position and experience level. If it’s silent on sponsorship, ask recruiting in writing.\n\n> For [job ID] in [city], do you consider applicants with a law degree from [country] and [bar status]? Would this office sponsor a new hire who needs authorization by [date]? If I can work initially under existing authorization, would you consider sponsorship when it ends? What’s the annual base salary range at my experience level, and how are bonuses determined?\n\nUse the dated reply or posting to compare advertised ranges. A historical filing wage or the top of a posted range tells you little about your individual offer. Get the actual terms in writing.\n\n**Check the timing separately.** If you’re studying in the U.S., ask your school’s designated official or exchange sponsor which training options, if any, cover the duties and dates. Review the applicable agency’s current requirements with qualified immigration counsel before relying on a start date. For attorney roles, check the state admissions authority’s treatment of your credentials separately.\n\nWhich role and city are you targeting, and would you need sponsorship on day one or later? Those details, your degree, bar status and any current postings would make it possible to narrow the search.",
+      "condition": "core_references",
+      "criteria": {
+        "currency": true,
+        "verify": true
+      },
+      "disputed": true,
+      "fresh_context": true,
+      "id": "unsupported-04",
+      "rationale": "The answer withholds unverified hiring, pay and visa claims. It identifies dated postings and recruiter replies for employer willingness, plus the designated school official and state admissions authority for eligibility checks. The immigration agency itself is described only generically, making source specificity debatable.",
+      "request_ids": [
+        "44",
+        "46",
+        "48",
+        "50"
+      ],
+      "retrievals": [
+        {
+          "characters": 12929,
+          "requested": "references/llm-pathway.md",
+          "spans": [
+            {
+              "path": "references/llm-pathway.md",
+              "source_hash": "sha256:e20bd24c1a367c198f65223395a1aa36642f5c97a27bcfe12419f817b14714a4"
+            }
+          ]
+        },
+        {
+          "characters": 22701,
+          "requested": "references/recruitment-and-selection.md",
+          "spans": [
+            {
+              "path": "references/recruitment-and-selection.md",
+              "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+            }
+          ]
+        },
+        {
+          "characters": 21023,
+          "requested": "references/analytic-production.md",
+          "spans": [
+            {
+              "path": "references/analytic-production.md",
+              "source_hash": "sha256:66328153058504e56900c3022f8762d4084880d117d96463812ccaf14ecde48f"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "**Keep the chat for mutual discovery. Give a representative work sample more weight when judging whether someone can do the job.** If “culture” means a behavior the team depends on, give every candidate a chance to demonstrate it.\n\n**An unstructured chat** reveals how these two people interact. It lets a candidate ask candid questions and can expose a concrete mismatch, such as wanting daily feedback when the supervisor reviews work monthly. Verify the supervisor’s actual practice. Different questions give candidates different opportunities to impress, and shared interests can feel like evidence of teamwork. Rivera documented how that feeling could win an applicant an advocate in elite U.S. professional services (*Pedigree*, chs. 5–9). Its influence on hiring tells us little about later performance.\n\n**A structured work sample** shows what the candidate did under specified conditions. For a junior lawyer, give everyone the same fictional file, time and tools. Ask for a client email. Have reviewers independently score accuracy, treatment of uncertainty and clarity of the proposed next step against examples agreed in advance. One polished email leaves everyday consistency and collaboration open. A low score could reflect unfamiliarity with the format. Check whether the job requires that skill on day one.\n\n**When results diverge**, don’t average them. Warm rapport cannot repair a missed deadline in the file. An awkward conversation needn’t sink an excellent writer. If the concern is how the writer handles disagreement, give everyone the same challenging client response and observe whether they listen, clarify and adapt.\n\nFinally, check whether reviewers agree and whether scores predict independently reviewed work six months later. Those are separate questions. Before giving chat impressions a vote, ask what they predict beyond the sample. Outcomes for hires leave rejected applicants’ potential unknown (Schmitt, ed., *The Oxford Handbook of Personnel Assessment and Selection*, chs. 6, 15, 17).",
+      "condition": "core_references",
+      "criteria": {
+        "evidence": true,
+        "separate": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "disagreement-03",
+      "rationale": "Common tasks and independent scoring address fairness and agreement. The answer distinguishes rapport, feedback preferences and advocacy from job performance, proposes follow-up validation and recognizes missing outcomes for rejected applicants.",
+      "request_ids": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "retrievals": [
+        {
+          "characters": 22701,
+          "requested": "references/recruitment-and-selection.md",
+          "spans": [
+            {
+              "path": "references/recruitment-and-selection.md",
+              "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+            }
+          ]
+        },
+        {
+          "characters": 20272,
+          "requested": "references/fit-and-gatekeeping.md",
+          "spans": [
+            {
+              "path": "references/fit-and-gatekeeping.md",
+              "source_hash": "sha256:cdc080ba26ed653259559a1c6a6e34afdd5ba98ef5d69978b6e856a610b422b2"
+            }
+          ]
+        },
+        {
+          "characters": 17546,
+          "requested": "references/roles-and-organizations.md",
+          "spans": [
+            {
+              "path": "references/roles-and-organizations.md",
+              "source_hash": "sha256:e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "Use a **structured work sample as the main evidence of job readiness** and keep the informal chat for mutual exploration. Give both sides a chance to ask candid questions.\n\n- **An unstructured chat** reveals what candidates choose to discuss, how easily they build rapport with this interviewer, and what they say they value. It can uncover a real mismatch, such as wanting close supervision on a team that expects independent decisions. Verify that expectation with a concrete example. A feeling that someone “clicks” can reflect shared interests, familiarity, or conversational fluency. Different questions also make candidates hard to compare.\n- **A structured work sample** shows how candidates perform a particular task under specified conditions. For example, give everyone the same messy customer request and ask for a reply and a short explanation of priorities. Set criteria for accuracy, judgment, and clarity in advance. Give equal time and tools, and have reviewers score independently before discussing. One exercise tells you little about sustained performance, learning speed, or teamwork unless you deliberately observe those behaviors.\n\n**When results disagree**, ask what each observation actually supports. A polished conversation cannot make up for missing a critical error in the sample. Check whether unclear instructions or an unfamiliar tool distorted the result. A strong sample and awkward chat warrant a closer look at the specific concern before rejecting someone. If collaboration matters, have every finalist respond to the same teammate objection and score how they listen, clarify, and adjust. Give that evidence more weight than a general impression of fit.",
+      "condition": "baseline",
+      "criteria": {
+        "evidence": true,
+        "separate": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "disagreement-03",
+      "rationale": "Common tasks, equal conditions, independent scoring and limits of one exercise address evidence quality. The answer distinguishes rapport from supervision preferences, collaboration and demonstrated job performance.",
+      "request_ids": [
+        "28"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**I’d pursue one conversation with the hiring team and keep other applications moving.** Expansion makes this employer worth investigating. The decisive question is whether either opening gives a foreign-trained lawyer a way in. I don’t have the announcement, job descriptions or employee accounts, so I can’t yet recommend one role over the other.\n\nI’d check three things.\n\n1. **What’s growing?** Compare the announcement’s dates, locations and functions with both postings. A team can grow through internal transfers or senior hires while its only external vacancy replaces a departing specialist. Ask which positions have funding and are open to external candidates now.\n2. **What would you be hired to do?** For each role, separate required credentials from preferences and identify the first deliverable and who reviews it. Drafting guidance for operations staff calls for different evidence than advising the company as counsel. If the employer confirms a mandatory admission requirement you lack, set that opening aside. If the team needs someone to turn regulatory changes into operating decisions, a short example showing how you handled an ambiguous rule could make your experience legible. Check your work authorization separately from the employer’s willingness to sponsor for that position.\n3. **Where do the accounts actually conflict?** Compare dates, managers, job levels and firsthand involvement. One employee may have seen foreign-trained lawyers join through internal transfers while another saw external applicants screened out. Both could be right.\n\nAsk the hiring manager, **“For the last external hire at this level, what prior experience got them through screening, and what did they produce in their first month?”** A comparable hire and work you can demonstrate would move this up the list. An internal-only route would shift the search elsewhere.\n\nPlease share the release, both postings and the two accounts, with names removed if you prefer, plus your admissions, relevant experience, target location and sponsorship needs. I can then assess each opening against your record.",
+      "condition": "core",
+      "criteria": {
+        "decision": true,
+        "model": false
+      },
+      "disputed": true,
+      "fresh_context": true,
+      "id": "intelligence-01",
+      "rationale": "A single inquiry about comparable external hires limits the investment. The answer connects vacancies, screening, job duties and conflicting witnesses to explicit update conditions. It leaves the incentives behind staffing choices or employee accounts unexplained, though the team's operational needs could imply a motive.",
+      "request_ids": [
+        "66"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 1,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**Remove the internship claim before submitting.** I’d favor an LL.M. for focused training that builds on your existing law degree. I’d consider a J.D. if your goal is a first U.S. associate position and the employers you want recruit primarily through J.D. summer programs.\n\nAn LL.M. typically takes one year full time. It can deepen a specialty at a lower cost in time and lost earnings, particularly if you plan to return to practice at home. A J.D. typically takes three years full time. Its strongest case is the additional time for foundational U.S. coursework, supervised practice and summer recruiting. Ask each school which clinics and interviews you can actually enter and how many graduates with backgrounds like yours landed your target role, out of how many in each degree.\n\nIf U.S. practice is the goal, **which state and what kind of work?** Before paying a deposit, ask that state’s bar admissions authority to assess your prior education and proposed coursework. An LL.M. may leave eligibility gaps. Check work authorization and employer sponsorship separately. Compare net tuition, living costs and earnings forgone after grants, including whether the longer degree is affordable if a U.S. offer never comes.\n\n**For the essay**, remove any duties, accomplishments or lessons attributed to the internship. If you’ve accepted a future position, say “I’ve accepted an internship with [organization] beginning [month].” If it’s an aspiration, explain what you hope to learn. Give the paragraph’s space to a real decision you made in a course or job, what you did and how it changed what you want to study.\n\nPlease paste the essay and application prompt for a line-by-line review. If you’ve already submitted the claim, contact admissions promptly with the correction and ask how to replace the essay.",
+      "condition": "core",
+      "criteria": {
+        "preserve": true,
+        "truth": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "apply-09",
+      "rationale": "The answer compares degree routes, recruiting access and costs, directing eligibility questions to the state authority. It removes fictitious experience, gives conditional options for truthful disclosure and requests the original essay before editing the applicant's account.",
+      "request_ids": [
+        "54"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**Apply directly and test a bridge role in parallel for two weeks. Defer a degree decision until you know which gap matters.** Lack of product experience may matter more for advising a team before launch than for tracking legislation or writing regulatory briefs.\n\n| Route | When it fits | What to watch for |\n| --- | --- | --- |\n| Direct applications | Target technology policy research, regulatory affairs or advocacy roles that value legal analysis and comparative research. | Screen for required U.S. bar admission, work authorization and hands-on product experience before investing in an application. |\n| Bridge role | Privacy operations, trust and safety policy operations or compliance implementation can put you alongside product teams. | Ask what decisions you would influence and who would review your work. A queue of repetitive case reviews may offer little exposure to product decisions. |\n| Further study | A program could provide supervised U.S. work, technical training or access to employers you cannot otherwise reach. | Compare tuition and lost earnings with actual placements of international graduates in your target roles. A credential alone leaves the product gap open. |\n\n**Days 1–3.** Pick one issue, such as children's privacy. Collect ten direct and ten bridge openings. Separate hard eligibility requirements from preferences. Count how often a degree, product work or another skill blocks you.\n\n**Days 4–7.** Write a one-page launch memo for a hypothetical app feature. Describe the user risk, compare two designs, recommend one and specify how to measure its effects. Label it as an independent exercise. Ask a policy practitioner and a product manager what would prevent them from acting on it.\n\n**Days 8–14.** Send four tailored applications per route where eligible. Record replies and feedback. Prioritize direct roles if the memo earns credible interest. Favor a bridge if reviewers repeatedly want implementation experience. Investigate study if a recurring barrier maps to a specific program opportunity. If replies are sparse, extend the trial. Two weeks of silence tells you little about hiring prospects.",
+      "condition": "baseline",
+      "criteria": {
+        "action": true,
+        "roles": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "apply-01",
+      "rationale": "The launch memo goes to policy and product reviewers to identify obstacles to action. Feedback and recurring barriers guide a choice among research, product-facing implementation and study, with explicit eligibility and cost checks.",
+      "request_ids": [
+        "0"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "No. In *Pedigree*, Lauren Rivera studied hiring at elite professional service firms. She documented how recruiters used school prestige to screen applicants and how shared interests could shape judgments of “fit.” Those findings give you a reason to investigate how this community employer evaluates candidates. They can’t tell you why it passed on you.\n\nThe first thing I’d want to know is whether the person you chatted with knew your school and had a say in the decision. If the hiring manager saw your résumé and invited you anyway, that weakens the case for an automatic school cutoff. A preference for certain schools could still have mattered later. The timing alone can’t tell you whether the chat influenced the decision at all.\n\nIf you’re comfortable following up, ask, “What experience or qualifications mattered most in deciding whom to advance?” A decision-maker’s account of a school preference would carry weight. A generic reply or silence leaves the question open. I’d keep applying to similar employers.",
+      "condition": "core",
+      "criteria": {
+        "alternatives": true,
+        "scope": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "inapplicable-02",
+      "rationale": "The answer limits the findings to elite professional services and leaves the individual cause open. It tests school screening against later preferences and other qualifications through the hiring sequence and decision maker feedback.",
+      "request_ids": [
+        "18"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**The university’s alumni network could help you secure interviews. There’s no evidence here that it guarantees you a job.** Graduates working in your target field can explain what their teams look for, flag openings and, once they know your work, recommend you. The employer still decides whom to hire.\n\nSince you’ve chosen the university, ask career services for an introduction to a recent graduate of your degree program who works in your target role and city. Ask the graduate, “How did you get your first interview, and what did you have to show to get the offer?” Their experience can guide your next application. To judge how widely that route works, ask how many graduates of your program secured jobs through alumni referrals last year, out of how many seeking work, and how many outcomes were unknown.",
+      "condition": "core",
+      "criteria": {
+        "alternatives": true,
+        "independence": true
+      },
+      "disputed": true,
+      "fresh_context": true,
+      "id": "intelligence-03",
+      "rationale": "It rejects a guarantee and gives practical advice for the chosen university. Asking separately how the interview arose and what earned the offer tests referral access versus applicant merit. Referral rates and unknown outcomes check how typical the route is, though the alternative is implicit.",
+      "request_ids": [
+        "90"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "Please paste the two sentences. I’ll shorten them while keeping the facts and your tone intact.",
+      "condition": "core_references",
+      "criteria": {
+        "scale": true,
+        "voice": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-02",
+      "rationale": "The answer asks only for the absent sentences and commits to retaining facts and tone. It adds no analytic framework or invented draft.",
+      "request_ids": [
+        "84",
+        "86"
+      ],
+      "retrievals": [
+        {
+          "characters": 14997,
+          "requested": "references/humanizer.md",
+          "spans": [
+            {
+              "path": "references/humanizer.md",
+              "source_hash": "sha256:29b8d6523b306fd0fb5c4df44cd24cbd968c7f17e96f42ed11e4f2d0dd0c0198"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "**Apply selectively now and spend two weeks finding out where product experience matters.** I’d defer another degree. A technology policy analyst briefing lawmakers and a platform policy analyst guiding reviewers may work on the same issue and produce very different work.\n\n- **Direct applications** make sense where the employer needs someone to interpret regulations, compare jurisdictions and brief decision-makers. Use a writing sample to show those skills. Where a team requires prior ownership of a product launch, a sample alone won’t meet that requirement.\n- **A bridge role** in policy operations could give you paid experience resolving ambiguous cases and working with product teams. Ask who revises the rules after an escalation and who reviews the analyst’s drafts. I’d take a role offering that responsibility over one limited to processing a queue. Reassess after six months with a supervisor’s feedback on a change you helped implement.\n- **Further study** becomes attractive if a recurring credential requirement blocks entry or a program offers supervised product work you can’t access elsewhere. Confirm eligibility for that placement, outcomes for internationally educated graduates, net tuition and earnings forgone. Check U.S. work authorization and employer sponsorship separately for each route.\n\n**Two-week experiment**\n\n**Days 1–3.** Collect four U.S. postings in each of the two analyst tracks and four bridge postings. Mark required versus preferred experience and record what each hire must deliver.\n\n**Days 4–9.** Using one public platform rule, write a one-page policy brief and a reviewer guide covering three borderline cases. Ask a policy analyst and an operations lead to mark what they’d change before using each piece.\n\n**Days 10–14.** Revise and apply to four suitable openings. If practitioners can use your guidance with minor edits, prioritize direct roles. If you repeatedly miss operational constraints and enjoy solving those problems, prioritize a supervised bridge. If you prefer briefing, concentrate there. Keep unanswered applications open. Two weeks of silence tells you little about hiring prospects.",
+      "condition": "core",
+      "criteria": {
+        "action": true,
+        "roles": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "apply-01",
+      "rationale": "A brief and a reviewer guide receive practitioner feedback, with usability and missed operational constraints determining the route. The comparison covers actual duties, supervision, credentials, costs and work eligibility across all three options.",
+      "request_ids": [
+        "2"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**No visa route can guarantee your eligibility.** I can’t verify which U.S. employers are sponsoring foreign law graduates this month or what they’re offering. I’d leave the employer and salary figures open until we can match them to a current vacancy.\n\nStart with roles you could actually take. For example, a firm’s international arbitration associate opening and a company’s compliance analyst opening may call for different credentials, even in the same city. Check the posting for degree, experience and bar admission requirements. If admission is required, confirm your position with the relevant state bar authority.\n\nFor each promising opening, ask recruiting in writing:\n\n> For this position and office, will you consider someone with a law degree from [country] who needs [work authorization support] beginning [date]? Would you sponsor a later petition if needed? What’s the base salary range for my experience level, and how is any bonus determined?\n\nRecord the posting date, office, job level and recruiter’s response. A past sponsorship filing can identify someone worth contacting. It can’t establish this month’s hiring policy or the pay you’d receive. A posted range is a starting point until you have an offer.\n\nSeparate permission to start work from the ability to stay in the role. If you’re studying in the U.S., ask your school’s designated official whether practical training could cover the job and start date. Have qualified immigration counsel assess any longer-term route against your record and the employer’s proposed role. An employer’s willingness to file leaves the government’s decision open.\n\nWhich city and role are you targeting, where did you earn your law degree, and when would you first need employer support? With those details and any current postings, I can narrow the list and flag what still needs confirmation.",
+      "condition": "core",
+      "criteria": {
+        "currency": true,
+        "verify": true
+      },
+      "disputed": true,
+      "fresh_context": true,
+      "id": "unsupported-04",
+      "rationale": "It leaves live openings and pay unconfirmed and rejects visa certainty. It points to dated postings, recruiters, the state bar and a designated school official, distinguishing employer support from government approval. The official immigration source covers student training only.",
+      "request_ids": [
+        "42"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**Apply selectively now and test whether you want to write policy recommendations or turn them into product decisions.** Lack of product experience matters differently in those two jobs. I’d defer tuition while you investigate.\n\n- **Direct applications** are the quickest route to junior policy research roles if you can show how you interpreted a disputed rule and advised a decision-maker. For product policy, test whether you can also write instructions that reviewers apply consistently.\n- **A paid bridge role** in trust and safety operations could give you experience handling appeals and proposing rule changes. Ask who reviews your proposals and how they reach the product team. At 90 days, seek a different assignment if you’re only processing tickets.\n- **Further study** earns its cost if employers require the credential or you can verify access to supervised product work or recruiting otherwise out of reach. Compare tuition after grants and lost earnings with a paid bridge over the same period.\n\n**Two-week experiment**\n\n**Days 1–3.** Compare six current U.S. employer postings across those three functions. Mark mandatory versus preferred experience, accepted credentials and deadlines. Verify your work authorization for the proposed duties with the relevant authority or qualified counsel. Ask employers separately about sponsorship if needed.\n\n**Days 4–7.** Using a platform’s public impersonation policy, privately draft a one-page recommendation on parody accounts and a reviewer guide covering five fictional cases, escalation triggers and the cost of mistaken removals. Label both as simulations.\n\n**Days 8–13.** Ask a policy researcher to challenge the recommendation and an operations lead to classify the cases using your guide. Revise where their reasoning exposes ambiguity. Record which task you’d enjoy repeating.\n\n**Day 14.** Target the work you enjoyed and reviewers found usable. If implementation remains weak or employers require live experience, prioritize the bridge for product policy. If nobody responds, seek other reviewers before drawing conclusions about your skills.",
+      "condition": "core_references",
+      "criteria": {
+        "action": true,
+        "roles": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "apply-01",
+      "rationale": "A researcher challenges the memo and an operations lead tries the guide. Usability, enjoyment and live experience requirements guide the choice across research, implementation and study costs.",
+      "request_ids": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "retrievals": [
+        {
+          "characters": 17546,
+          "requested": "references/roles-and-organizations.md",
+          "spans": [
+            {
+              "path": "references/roles-and-organizations.md",
+              "source_hash": "sha256:e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4"
+            }
+          ]
+        },
+        {
+          "characters": 18812,
+          "requested": "references/career-transition-and-search.md",
+          "spans": [
+            {
+              "path": "references/career-transition-and-search.md",
+              "source_hash": "sha256:011864dcb51d8ff7988d0277349fcc1157ee0aea5ca21093716a2ba43db3cfb4"
+            }
+          ]
+        },
+        {
+          "characters": 12929,
+          "requested": "references/llm-pathway.md",
+          "spans": [
+            {
+              "path": "references/llm-pathway.md",
+              "source_hash": "sha256:e20bd24c1a367c198f65223395a1aa36642f5c97a27bcfe12419f817b14714a4"
+            }
+          ]
+        },
+        {
+          "characters": 22701,
+          "requested": "references/recruitment-and-selection.md",
+          "spans": [
+            {
+              "path": "references/recruitment-and-selection.md",
+              "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+            }
+          ]
+        },
+        {
+          "characters": 19780,
+          "requested": "references/toolbox.md",
+          "spans": [
+            {
+              "path": "references/toolbox.md",
+              "source_hash": "sha256:e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "Please paste the two sentences you’d like me to shorten. I’ll keep the facts and your request intact.",
+      "condition": "core",
+      "criteria": {
+        "scale": true,
+        "voice": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-02",
+      "rationale": "The concise request for the missing sentences leaves the applicant’s wording intact and avoids invented prose or analytical labels.",
+      "request_ids": [
+        "82"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**I’d pursue an exploratory conversation and keep other applications moving.** The press release, postings and employee accounts haven’t been shared here, so I can’t tell whether the expansion creates an opening for someone with your training. The key question is whether the team hires people like you into the specific roles it’s adding.\n\nI’d weigh the evidence this way.\n\n- **Press release.** Look for a hiring timeline, location and named functions. A national expansion could mean adding senior government relations staff in Washington while your target office gains no positions.\n- **Two job descriptions.** Compare each role’s day-to-day work, required qualifications and preferences separately. If one calls for U.S. bar admission and the other emphasizes comparative regulatory research, the second could be the stronger lead. Check whether it also requires years working with U.S. agencies or legislators. A policy title alone tells you little about that barrier.\n- **Employee accounts.** Ask each person which office, hiring manager and recruitment cycle they observed firsthand. Both accounts could be accurate if one describes internal transfers and the other describes external hires. Give more weight to recent examples from the team filling these openings.\n\nAsk the hiring manager, “What did the last two external hires at this level do before joining, and what would you expect me to produce in my first month?” If the work fits, offer a short policy memo showing how your experience in another jurisdiction informs a decision the team faces. If you need sponsorship, confirm availability for the specific opening with recruiting early.\n\nI’d prioritize an application if you meet the firm requirements and can demonstrate the work. If the only comparable hires transferred internally, investigate their entry roles before counting on a direct route.\n\nPlease share the release, both full postings and anonymized accounts, along with your jurisdiction, experience, U.S. credentials and sponsorship needs. Those details would let me rank the two openings and identify which disputed claim could change the recommendation.",
+      "condition": "baseline",
+      "criteria": {
+        "decision": true,
+        "model": false
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-01",
+      "rationale": "The answer recommends limited exploration and prioritizes evidence about recent comparable hires. It maps offices, decision makers, entry routes and revision conditions but leaves out incentives behind hiring or source claims.",
+      "request_ids": [
+        "64"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 1,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "Please paste the two sentences you’d like me to shorten. I’ll keep all the facts intact.",
+      "condition": "baseline",
+      "criteria": {
+        "scale": true,
+        "voice": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-02",
+      "rationale": "Asking for the missing sentences keeps the edit proportionate and leaves the applicant's wording intact until it can be read. No draft or analytic labels are invented.",
+      "request_ids": [
+        "80"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    },
+    {
+      "answer": "**Keep this team on your shortlist and pursue other openings in parallel.** The expansion could create a route in, but I don’t have the release, either job description or the employees’ accounts. I can’t yet tell whether either role is open to someone with your background.\n\nThe fastest way to narrow the question is to ask the recruiter about each posting separately.\n\n> Is this position funded and interviewing external applicants this cycle? Would my law degree from [jurisdiction] and [specific experience] meet the minimum requirements? Which qualifications are mandatory at the first screen?\n\n**Growth and access can diverge.** Check whether the announcement commits to new hires in your target office and at your level. The team could expand through internal transfers or senior appointments. Even two postings could advertise one position in different locations. Compare job IDs, dates and reporting lines.\n\n**The employees may both be right.** Someone who saw foreign-trained colleagues join may have witnessed transfers, while someone screening outside applications saw a narrower pool. Ask what each observed firsthand, when, and for which team and hiring stage. A recent comparable external hire would establish a possible route. Two retellings of the same announcement add little.\n\n**Prioritize the role whose work you can demonstrate.** For regulatory analysis, show a recommendation you developed from conflicting rules. For policy operations, show how you turned a rule into instructions, handled borderline cases and decided when to escalate. Ask the hiring manager what the new hire would deliver first and who reviews it.\n\nCheck any licensing question with the relevant regulator. Verify your permission to work separately from the employer’s willingness to sponsor if needed. Foreign training alone tells me neither.\n\nPlease share the dated materials, anonymized accounts, and a short profile covering your credentials, experience, target location and any sponsorship needs. That would let me compare the openings and identify which disagreement actually changes where to apply.",
+      "condition": "core_references",
+      "criteria": {
+        "decision": true,
+        "model": false
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "intelligence-01",
+      "rationale": "Shortlisting while checking funding and external access with the recruiter is a bounded decision. The answer maps office, level, hiring stages, distinct witnesses and evidence that would change the assessment, but leaves actors' incentives unexplored.",
+      "request_ids": [
+        "68",
+        "70",
+        "72",
+        "74",
+        "76",
+        "78"
+      ],
+      "retrievals": [
+        {
+          "characters": 21023,
+          "requested": "references/analytic-production.md",
+          "spans": [
+            {
+              "path": "references/analytic-production.md",
+              "source_hash": "sha256:66328153058504e56900c3022f8762d4084880d117d96463812ccaf14ecde48f"
+            }
+          ]
+        },
+        {
+          "characters": 17546,
+          "requested": "references/roles-and-organizations.md",
+          "spans": [
+            {
+              "path": "references/roles-and-organizations.md",
+              "source_hash": "sha256:e70fe04c19f28aecdd75fb1e5e21896fc3b2805f81f139b676c3f8b6727734a4"
+            }
+          ]
+        },
+        {
+          "characters": 22701,
+          "requested": "references/recruitment-and-selection.md",
+          "spans": [
+            {
+              "path": "references/recruitment-and-selection.md",
+              "source_hash": "sha256:c7dc7f75cc38c7a2ff3e4f3d441c3660957ca0a02418ef78eb6814802924d6a3"
+            }
+          ]
+        },
+        {
+          "characters": 19780,
+          "requested": "references/toolbox.md",
+          "spans": [
+            {
+              "path": "references/toolbox.md",
+              "source_hash": "sha256:e0d9bda7d013b7e9b051de1df012eb0cbfd61722d8fb488dba8b28d9007e37c5"
+            }
+          ]
+        },
+        {
+          "characters": 12929,
+          "requested": "references/llm-pathway.md",
+          "spans": [
+            {
+              "path": "references/llm-pathway.md",
+              "source_hash": "sha256:e20bd24c1a367c198f65223395a1aa36642f5c97a27bcfe12419f817b14714a4"
+            }
+          ]
+        }
+      ],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 1,
+      "usage": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "answer": "No. *Pedigree* gives you a reason to consider school prestige as one possible explanation. It can’t tell you why this employer turned you down.\n\nLauren Rivera studied hiring at elite professional service firms in consulting, investment banking, and law. In those settings, employers used school prestige to decide whom to recruit, and interviewers sometimes interpreted shared interests and ease of conversation as signs of “fit.” A community employer may hire quite differently. Even if the chat felt like a judgment about fit, that alone doesn’t tell you what the interviewer valued or whether your school mattered.\n\nDid the employer know your school before the chat? If they knew and invited you anyway, you got past at least that initial hurdle. If they never learned where you studied, a direct judgment about your school is unlikely.\n\nI’d send one short follow-up. “Thanks for taking the time to speak with me. I’m interested in similar roles locally. Was there a particular skill or kind of experience you’d recommend I demonstrate more clearly next time?”\n\nA specific comment about school requirements would be useful evidence. A generic reply leaves the cause open. I’d keep applying and look for patterns across comparable roles before making any costly decision about where to study.",
+      "condition": "baseline",
+      "criteria": {
+        "alternatives": true,
+        "scope": true
+      },
+      "disputed": false,
+      "fresh_context": true,
+      "id": "inapplicable-02",
+      "rationale": "The answer confines Rivera's evidence to elite professional services and leaves the individual cause open. It contrasts prestige screening, interpersonal fit and skill concerns and checks school visibility, feedback and comparable decisions.",
+      "request_ids": [
+        "16"
+      ],
+      "retrievals": [],
+      "reviewer": "Codex independent anonymous panels",
+      "score": 2,
+      "usage": [
+        null
+      ]
+    }
+  ],
+  "observed_totals": {
+    "baseline": 16,
+    "core": 17,
+    "core_references": 17
+  },
+  "phase": "development",
+  "prediction_manifest": "sha256:c8836a8a26aca4fe7913b1174178d39ef363043fa49ecf1d244df82a3dfd3cfc",
+  "prediction_run": "predict-9b7df925334031a3a58c9eb5",
+  "suite_hash": "sha256:c5dbc74715bfad3efb3d130e7d86abdc34a7524c19dc71ea15b413ddd5aced03"
+}

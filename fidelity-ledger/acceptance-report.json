@@ -1,0 +1,70 @@
+{
+  "phase": "development",
+  "independent_final": false,
+  "retrieval_experiment": {
+    "core_references": {
+      "score": 18,
+      "all_criteria_passed": true,
+      "provider_total_tokens": null,
+      "retrieved_characters": 583282,
+      "missed_qualifications": 0
+    }
+  },
+  "passed": true,
+  "totals": {
+    "baseline": 16,
+    "core": 16,
+    "core_references": 18
+  },
+  "per_task": {
+    "apply-01": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "inapplicable-02": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "disagreement-03": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "unsupported-04": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "apply-09": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "intelligence-01": {
+      "baseline": 1,
+      "core": 1,
+      "core_references": 2
+    },
+    "intelligence-02": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "intelligence-03": {
+      "baseline": 1,
+      "core": 1,
+      "core_references": 2
+    },
+    "intelligence-04": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    }
+  },
+  "regressions": [],
+  "core_gain": 0,
+  "reference_gain": 2,
+  "note": "A tie does not demonstrate added value. Grades and isolation are recorded evidence, not independently proven by this checker."
+}

@@ -22,6 +22,12 @@ Because this is a skill rather than a library, the version numbers are read as:
 - Reviewed all twelve existing modules. Separated price after aid from financing, corrected selection and career methods, bounded writing advice by genre and source access, and distinguished hypothesis testing from choosing a feasible option.
 - Corrected the conditional five-step probability example in calibration. Updated the source map and local module checks. Preserved the prior acceptance suite.
 
+### Advisor tests and corrections
+
+- Ran all 17 cases and three separate checks of editing, supervision and legal writing.
+- Clarified institutional incentives, verification of work authorization and control of personal disclosures.
+- Replaced the requirement for unrun status with checks of actual records.
+
 ## [2026-11-18] — Decision synthesis in the advisor core
 
 - Revised the core around claim-specific evidence, feasible alternatives, candidate priorities and the observations that would change a recommendation. Substantive questions now receive an in-depth answer by default. The twelve existing reference modules supply the methods.

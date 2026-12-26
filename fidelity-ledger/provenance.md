@@ -153,8 +153,12 @@ The original analytic voice remains central. Repeated explanations were compress
 
 **Reading and coverage.** See `source-manifest.json`, `coverage-audit.md`, `reading-ledger.json`, and `pdf-reading-ledger.json`. This was targeted mechanism extraction, not full-book coverage. Some early tool outputs were truncated; emitted-span/token accounting is explicitly an upper bound and is not a claim that every emitted word was inspected. Key noisy recruitment passages were reread from the original PDF. Bibliographic years are reported from supplied title/copyright pages, with conflicting catalog dates retained rather than guessed.
 
-**Validation.** See `validation.md`. The generic validator is retained for audit but its per-book naming check is inapplicable to this existing architecture. The destination-specific validator checks the actual published contract. Frozen acceptance cases are unrun: no selected external evaluation endpoint/model was configured, and editorial reasoning is not a fresh-context behavioral experiment. No performance-gain claim is made.
+**Validation.** See `validation.md`. The generic validator is retained for audit but its per-book naming check is inapplicable to this existing architecture. The destination-specific validator checks the actual published contract. At the October review, the frozen acceptance cases were unrun because no selected external evaluation endpoint/model was configured, and editorial reasoning is not a fresh-context behavioral experiment. No performance-gain claim is made.
 
 ## 8. December 2026 Education Desk expansion
 
 [Reading, sources and limits](education-review-2026-12-26.md) cover entries 24–25. The October manifest remains the record of that earlier increment. The comparison of undergraduate experiences with a graduate applicant’s opportunities belongs to the advisor. The calibration correction uses the probability chain rule. All revised modules are written in English by request, including the synthesis of Wu Jun’s Chinese text. The [earlier source review](earlier-source-review-2026-12-26.md) identifies the source evidence available for the other twelve modules. Its focused checks supersede any conflicting account of current procedures in older records.
+
+## 9. Advisor trials and corrections
+
+See the [17-case review](acceptance-review.md). The subsequent English revisions to the core, analytic production and LL.M. pathway clarify advising applications. No new source or edition was added. Treat the earlier checks as historical.

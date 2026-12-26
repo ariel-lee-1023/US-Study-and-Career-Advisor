@@ -263,7 +263,7 @@ The [review of earlier sources](fidelity-ledger/earlier-source-review-2026-12-26
 
 The [repository checker](fidelity-ledger/check_module_layout.py) tests discovery, reference selection, links, size limits and the separation of working files from maintenance records. The [validation record](fidelity-ledger/validation.md) also explains why a generic check that expects one file per book flags this topic-based layout. Follow the [extension protocol](fidelity-ledger/provenance.md#6-extension-protocol) when adding material.
 
-The [November 2026 review](fidelity-ledger/core-synthesis-review-2026-11-18.md) compares earlier versions on a few fictional decisions. The separate [17-case acceptance suite](fidelity-ledger/acceptance-suite.json) remains [unrun](fidelity-ledger/acceptance-status.json). The illustrations above demonstrate how we would handle a question. They supply no measure of advising accuracy or employment outcomes.
+The [November 2026 review](fidelity-ledger/core-synthesis-review-2026-11-18.md) compares earlier versions on a few fictional decisions. The [original 17 cases](fidelity-ledger/acceptance-suite.json) were exercised in three conditions. See the [assignments, results and limits](fidelity-ledger/acceptance-review.md) and [run status](fidelity-ledger/acceptance-status.json) for separate development and reserved scores. The illustrations above demonstrate how we would handle a question. They supply no measure of advising accuracy or employment outcomes.
 
 ## Limits
 
