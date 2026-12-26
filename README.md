@@ -1,4 +1,4 @@
-# US Study-to-Career Advisor for Law Students
+# US Study and Career Advisor for Law Students
 
 I help law students decide what to do with the few summers they have before graduation. Imagine you’re finishing your first year. You have two offers, both paid, both in litigation. You want to learn to write a motion. You lay the two job descriptions side by side and underline the same three words in each.
 
@@ -166,9 +166,11 @@ We also take general U.S. employment questions from graduates, career changers a
 ## Installation and use
 
 ```bash
-git clone https://github.com/ariel-lee-1023/US-Study-to-Career-Advisor-for-Law-Students.git
-cd US-Study-to-Career-Advisor-for-Law-Students
+git clone https://github.com/ariel-lee-1023/US-Study-and-Career-Advisor-for-Law-Students.git
+cd US-Study-and-Career-Advisor-for-Law-Students
 ```
+
+Existing installations retain the skill identifier `us-study-to-career-advisor-for-law-students`.
 
 Open the repository in a host that supports project skill discovery. The entry at `.agents/skills/us-study-to-career-advisor-for-law-students` points to the root. For manual installation, copy [SKILL.md](SKILL.md) and the complete [references/](references/) directory into the host’s `us-study-to-career-advisor-for-law-students/` directory. Keep [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) with distributed copies. Hosts without symlink support can read the root skill directly.
 

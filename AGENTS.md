@@ -1,4 +1,4 @@
-# US Study-to-Career Advisor for Law Students
+# US Study and Career Advisor for Law Students
 
 ## Default advisor skill
 

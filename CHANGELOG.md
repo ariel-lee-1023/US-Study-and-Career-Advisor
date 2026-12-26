@@ -131,5 +131,5 @@ First public release.
   extension protocol.
 - `README.md`, `LICENSE`, `.gitignore`, and this changelog.
 
-[Unreleased]: https://github.com/ariel-lee-1023/US-Study-to-Career-Advisor-for-Law-Students/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/ariel-lee-1023/US-Study-to-Career-Advisor-for-Law-Students/releases/tag/v1.0.0
+[Unreleased]: https://github.com/ariel-lee-1023/US-Study-and-Career-Advisor-for-Law-Students/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ariel-lee-1023/US-Study-and-Career-Advisor-for-Law-Students/releases/tag/v1.0.0
