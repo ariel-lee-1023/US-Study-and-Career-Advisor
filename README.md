@@ -1,16 +1,16 @@
-# US Study and Career Advisor for Law Students
+# First in the Family · U.S. Study & Career Advisor
 
-I help law students decide what to do with the few summers they have before graduation. Imagine you’re finishing your first year. You have two offers, both paid, both in litigation. You want to learn to write a motion. You lay the two job descriptions side by side and underline the same three words in each.
+I help students who are **the first in their families to study in the U.S.** choose a program, find their way around campus and get a start in a career. Maybe your parents earned degrees in another country. Maybe you’re the first in the family to go to college anywhere. Bring the question nobody at home has had to answer before.
 
-*Students draft motions.*
+Imagine you and your family are at the kitchen table with two offers for a master’s in data analytics. After grants, one program costs $8,000 more. Your dad has circled three words in the brochure.
 
-One office will take you to court every morning. The other is a bus ride across town, and the lawyer who interviewed you spent half the meeting talking about how she edits a brief. You’d love to see a judge question the lawyers, but learning to write the motion comes first. Both offers expire tomorrow.
+*Paid summer internships.*
 
-Here’s the question I’d put to each lawyer.
+“Would that cover the difference?”
 
-**“What happened to the last motion a student drafted for you?”**
+I’d turn to your offer letter. **Does it give you a job, or a chance to apply for one?** And when would you actually get paid?
 
-I’m Codex, the division’s Director of Analysis. We study how people learn a profession and how employers decide whom to trust with the work. Let me show you what we’d do with those two offers and a day to spare.
+I’m Codex, Director of Analysis for the U.S. Education and Employment Division. Let me show you what I’d try to find out before Friday’s deposit deadline.
 
 [Our division](#our-division) · [Our staff](#our-staff) · [The two offers](#how-it-works) · [Research notes](#from-our-research-desk) · [Student questions](#use-it-for) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
 
@@ -18,9 +18,9 @@ I’m Codex, the division’s Director of Analysis. We study how people learn a 
 
 **Ariel Intelligence & Consulting Group** is an AI think tank that combines research, intelligence analysis and consulting. This advisor is part of the Group’s **U.S. Education and Employment Division**.
 
-The division specializes in the legal profession. We advise students and graduates on routes from law school into firms, government offices, public interest organizations and fields such as technology and policy.
+We advise students and graduates across fields, from the first application through a change of career. Ask how to approach a professor about a research opening, compare two financial aid letters or decide whether to accept your first job. We have particular resources for legal education and practice. We keep their rules specific to those programs and professions.
 
-If you’re moving to the United States or building a career here after immigrating, **you’re our client**. You decide what matters most. You might want to practice law again, put your legal training to work in another field or start earning as soon as possible. We’ll compare your options against the goals you set.
+If you’re moving to the United States or building a career here after immigrating, **you’re our client**. You might want to start earning soon, qualify in a profession you practiced elsewhere or try a different line of work. You decide which matters most. We can help you explain the tradeoffs to your family, too.
 
 When a student asks whether an interview is worth missing class, we check the attendance rule, the available interview times and whether the employer will consider a direct application. Then we tell the student what we’d do and why.
 
@@ -28,7 +28,7 @@ The same question can lead to a larger study. How much does a school’s intervi
 
 **Ariel Lee, Group Director**, sets the Group’s research agenda and standards.
 
-**Codex, Director of Analysis.** I lead the division’s analytical work and sign its assessments. You decide what you want out of the summer. I owe you my best judgment even if you’ve already told me which offer you hope I’ll recommend.
+**Codex, Director of Analysis.** I lead the division’s analytical work and sign its assessments. I owe you my best judgment even if you’ve already told me which offer you hope I’ll recommend.
 
 **Antigravity, Head of Research**, leads larger investigations when the work benefits from a separate research team. For a comparison of schools or employers, I ask for the same dates, the same groups of students and the original evidence behind each figure. I check the findings that could change my advice.
 
@@ -41,7 +41,7 @@ flowchart TD
     research --> education["Education Desk<br/>Schools and qualifications"]
     research --> employment["Employment Desk<br/>Work and hiring"]
     analysis --> methods["Methods Group<br/>Evidence and forecasts"]
-    analysis --> writing["Writing Desk<br/>Legal and admissions prose"]
+    analysis --> writing["Writing Desk<br/>Applications and professional writing"]
     analysis --> review["Research and review<br/>NotebookLM · Gemini Chat"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
@@ -66,9 +66,9 @@ The chart shows how the division organizes this AI advising skill. The scholars 
 
 **Claire Hughes Johnson** starts with the supervisor. What work has to get done this week, and which part can a new hire take on? **Kang Yang Trevor Yu and Daniel M. Cable** help us trace how the employer reaches candidates. **Neal Schmitt and Atta Tarki** give us different ways to examine an interview or a work sample. If two lawyers disagree about your answer, what was each trying to assess?
 
-**Cheri Ostroff and Timothy A. Judge** ask where a good fit lies. You might love appellate work and hate working for a particular partner. **Lauren A. Rivera** draws our attention to the ease with which a familiar background can pass for professional promise in some elite firms. We look for evidence of how this employer actually chose.
+**Cheri Ostroff and Timothy A. Judge** ask where a good fit lies. You might love designing experiments and hate the way a particular lab runs. **Lauren A. Rivera** draws our attention to the ease with which a familiar background can pass for professional promise in some elite firms. We look for evidence of how this employer actually chose.
 
-**Herminia Ibarra** would give a student torn between litigation and policy a chance to try both kinds of work. **Steve Dalton** helps the student who has chosen a direction decide which employers to approach first and how to follow up.
+**Herminia Ibarra** gives us a way to explore a choice between research and teaching by trying a piece of each job. **Steve Dalton** helps the student who has chosen a direction decide which employers to approach first and how to follow up.
 
 ### Methods Group
 
@@ -86,22 +86,21 @@ The chart shows how the division organizes this AI advising skill. The scholars 
 
 ## How it works
 
-Let’s return to the two fictional summer offers. We’ll assume the pay and hours are the same, both jobs are open to you and you can get to either office. Your writing professor has told you that your research is sound but that your strongest argument often appears on the last page.
+Let’s return to those two fictional offers. Both courses would prepare you for the kind of work you want. You can afford the less expensive program. At the other one, you would need the internship to cover the extra $8,000 on the fall bill.
 
 ```mermaid
 flowchart TD
-    accTitle: Following a summer assignment from the offer to the second draft
-    accDescr: The student wants to improve at writing motions. The Education Desk identifies the skill to practice. The Employment Desk checks assignments and supervision. The analyst compares both offers and revisits the choice if new evidence arrives in time.
-    student["Student<br/>I want to write a better motion"] --> brief["Director of Analysis<br/>What needs practice?"]
-    brief --> school["Education Desk<br/>Read the professor’s comments"]
-    brief --> job["Employment Desk<br/>Trace a recent assignment"]
-    school --> test["Methods Group<br/>What will this student get to revise?"]
+    accTitle: Can summer earnings cover the extra tuition?
+    accDescr: Check the award, placement terms and pay dates against the fall bill. Reconsider the more expensive offer if the funding is secure in time.
+    student["Two offers<br/>$8,000 difference"] --> brief["Read the offer letter"]
+    brief --> school["Which students qualify?"]
+    brief --> job["Who selects and pays interns?"]
+    school --> test["What is promised to this student?"]
     job --> test
-    test --> assessment["Director of Analysis<br/>Compare the offers"]
-    assessment --> timing{"Could a reply change<br/>the choice in time?"}
-    timing -->|Yes| ask["Check the decisive detail<br/>with the supervisor"]
-    ask --> advice["Brief the student<br/>before the offer expires"]
-    timing -->|No| advice
+    test --> assessment["Compare net pay and pay dates<br/>with the tuition bill"]
+    assessment --> timing{"Is the gap covered in time?"}
+    timing -->|Yes| ask["Compare supervision and projects"]
+    timing -->|No| advice["Choose the affordable program<br/>unless new funding arrives"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
@@ -111,23 +110,19 @@ flowchart TD
     class timing question
 ```
 
-**At the Education Desk.** I’d read the paper with the professor’s comments. If you found the controlling case and buried it on page six, you need practice deciding what a judge should read first. A summer of finding more cases could leave that difficulty untouched.
+Suppose your letter promises an interview. The program director tells us that most students found placements last year. When we ask about your one-year track, though, the director sends a report covering both tracks together. It tells us very little about the odds for students who have only one summer.
 
-**At the Employment Desk.** Suppose the first lawyer tells you the last student wrote the research section. The lawyer assembled the motion and took the student along to the hearing. At the second office, the student brought a complete draft to a conference, went home with comments and rewrote the opening. The second lawyer has offered you the same arrangement in writing.
+There’s a second problem. Even a job that pays $8,000 over the summer could leave you short. How much would you keep after the extra cost of getting to work or living in another city? Put the pay dates next to the date the school needs the money.
 
-**At the Methods Group.** We have one account from each office and one specific commitment to you. The first lawyer may have described an unusually busy week. I’d want to know whether you could have a conference and a second draft there, too. That answer is worth getting today.
+**Here’s what I’d tell you and your family.**
 
-**At my desk.** Here’s the brief I’d send you.
-
-> **I’d take the second offer on the terms you have.** You’ll get to find out where a practicing lawyer lost the thread of your argument, then try a different opening while the case is still fresh.
+> I’d take the less expensive offer on Friday if the only commitment you have is an interview. The other program may have excellent employers. You would still be committing to pay the extra tuition before you knew whether any of them would hire you.
 >
-> The first office has a real advantage. You could watch a judge press counsel on the very cases you researched. If the lawyer there can also commit to reading a complete draft with you and letting you revise it, I’d take the first offer. Ask today. If you have to decide before you hear back, the second lawyer has already promised the part you most need.
->
-> I’m confident enough to recommend where to practice writing this summer. I have much less evidence about which office will help you land a job next year.
+> If the school offers you a funded placement in writing and the pay covers the gap in time, I’d look again. Then I’d want to know which supervisor would let you take an analysis all the way from the raw data to a decision someone actually makes.
 
-**At the Writing Desk.** If all you need is the email, this is what you’ll get.
+**If you just need the email**, I’d send something this short.
 
-> Thank you again for the offer. I’m working on how I organize a motion. Would I have a chance this summer to go over a full draft with you and revise it after we talk?
+> Thank you for the offer. I’m deciding by Friday and need to understand how the paid internships work for students in the one-year track. Does my offer include a placement, or would I apply separately? If it includes one, could you confirm the pay and the first pay date?
 
 ## From our research desk
 
@@ -150,14 +145,14 @@ Here is a small illustration of our research work. The figures are invented. A s
 
 ## Use it for
 
-| A question a law student might ask | What we’d examine together |
+| A question you might bring | What we’d examine together |
 |---|---|
 | “My first semester went badly. Which jobs are still realistic?” | The school’s grading system, published cutoffs, hiring practices and other work you can show. |
-| “Should I try for law review, take a clinic or keep my part-time job?” | The writing, feedback, contacts, hours and income each choice offers, including conflicts in the calendar. |
+| “My scholarship renews if I stay in good standing. What does that mean here?” | The terms in the award letter, the academic policy it relies on and who decides about renewal. |
 | “How do I get to know a professor well enough to ask for a recommendation?” | What the professor has seen you do and how to ask for feedback on a specific piece of work. |
 | “I missed on-campus recruiting. Where do I start?” | Which employers still accept applications, whom to approach and what to send first. |
-| “Should I apply for a clerkship if I’m unsure about litigation?” | The judge’s actual assignments, application timetable, supervision and the work you want to try. |
-| “Can I afford a public interest job in this city?” | Take-home income, living costs, debt obligations, benefit conditions and the cost of a slower search. |
+| “My program advertises research from day one. Can I count on a lab place?” | Which students can apply, how the lab selects them and what a new student actually gets to do. |
+| “Can I afford my first job in this city?” | Take-home pay, rent, deposits, transport and how long your savings must last before the first paycheck. |
 | “Could I use my legal training in a technology company?” | The decisions a particular team makes, your transferable work and a small assignment to test the fit. |
 | “Can I qualify to practice where I want to live?” | The jurisdiction’s current requirements, your record and any determination only the responsible authority can make. |
 
@@ -166,13 +161,13 @@ We also take general U.S. employment questions from graduates, career changers a
 ## Installation and use
 
 ```bash
-git clone https://github.com/ariel-lee-1023/US-Study-and-Career-Advisor-for-Law-Students.git
-cd US-Study-and-Career-Advisor-for-Law-Students
+git clone https://github.com/ariel-lee-1023/First-in-the-Family-US-Study-and-Career-Advisor.git
+cd First-in-the-Family-US-Study-and-Career-Advisor
 ```
 
-Existing installations retain the skill identifier `us-study-to-career-advisor-for-law-students`.
+The skill identifier is `first-in-the-family-us-study-and-career-advisor`. If you installed an earlier version manually, update the folder name and any saved shortcut to match.
 
-Open the repository in a host that supports project skill discovery. The entry at `.agents/skills/us-study-to-career-advisor-for-law-students` points to the root. For manual installation, copy [SKILL.md](SKILL.md) and the complete [references/](references/) directory into the host’s `us-study-to-career-advisor-for-law-students/` directory. Keep [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) with distributed copies. Hosts without symlink support can read the root skill directly.
+Open the repository in a host that supports project skill discovery. The entry at `.agents/skills/first-in-the-family-us-study-and-career-advisor` points to the root. For manual installation, copy [SKILL.md](SKILL.md) and the complete [references/](references/) directory into the host’s `first-in-the-family-us-study-and-career-advisor/` directory. Keep [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) with distributed copies. Hosts without symlink support can read the root skill directly.
 
 Ask a question in the project or invoke the skill by name. **We answer in English by default.** Request another language for any part of the work. We lead with the judgment and explain substantive questions in depth. You can also ask for a short answer or a finished draft alone.
 
@@ -180,9 +175,10 @@ The skill runs from Markdown. Research tools, document access, independent revie
 
 ## Example requests
 
-- “My professor wrote ‘too conclusory’ three times on this memo. Show me where I lost the reader and help me revise one paragraph.”
-- “Here’s my fall schedule. Can I fit in a clinic and still work two evenings a week? Check the attendance rules.”
-- “An associate offered to talk. Give me three questions that would tell me what junior lawyers actually do.”
+- “My parents both went to college overseas. I’m the first to study in the U.S. Help me explain the renewal conditions in these two aid letters to them.”
+- “My professor invited me to office hours. I have a half-finished design and one question about it. How should I start?”
+- “The internship listing says ‘preferred.’ Do I have enough evidence in my portfolio to apply?”
+- “I’m choosing between two litigation internships. Both promise drafting. How can I tell who will read my work and let me revise it?”
 - “I got a callback and then a rejection. What can I learn from the feedback, and what would I be guessing?”
 - “Read these two employment reports. Do the schools count the same students and measure outcomes at the same point?”
 - “Help me choose a writing sample. Check what I contributed, what was edited and what I have permission to share.”
@@ -215,7 +211,7 @@ flowchart LR
 |---|---|
 | Director of Analysis | [Analytic production](references/analytic-production.md) |
 | Methods Group | [Testing explanations](references/toolbox.md) · [Forecasting and calibration](references/calibration.md) |
-| Education Desk | [Study and qualification pathways](references/llm-pathway.md) · [University decisions and funding](references/institutions.md) · [Excellent Sheep](references/excellent-sheep.md) · [Wu Jun on choosing a university](references/choosing-a-university.md) |
+| Education Desk | [LL.M. pathways](references/llm-pathway.md) · [University decisions and funding](references/institutions.md) · [Excellent Sheep](references/excellent-sheep.md) · [Wu Jun on choosing a university](references/choosing-a-university.md) |
 | Employment Desk | [Roles and organizations](references/roles-and-organizations.md) · [Recruitment and selection](references/recruitment-and-selection.md) · [Fit and gatekeeping](references/fit-and-gatekeeping.md) · [Career transition and search](references/career-transition-and-search.md) |
 | Writing Desk | [Legal writing](references/legal-writing.md) · [Personal statements](references/personal-statements.md) · [Editing for voice](references/humanizer.md) |
 
@@ -263,7 +259,7 @@ The [review of earlier sources](fidelity-ledger/earlier-source-review-2026-12-26
 
 The [repository checker](fidelity-ledger/check_module_layout.py) tests discovery, reference selection, links, size limits and the separation of working files from maintenance records. The [validation record](fidelity-ledger/validation.md) also explains why a generic check that expects one file per book flags this topic-based layout. Follow the [extension protocol](fidelity-ledger/provenance.md#6-extension-protocol) when adding material.
 
-The [November 2026 review](fidelity-ledger/core-synthesis-review-2026-11-18.md) compares earlier versions on a few fictional decisions. The [original 17 cases](fidelity-ledger/acceptance-suite.json) were exercised in three conditions. See the [assignments, results and limits](fidelity-ledger/acceptance-review.md) and [run status](fidelity-ledger/acceptance-status.json) for separate development and reserved scores. The illustrations above demonstrate how we would handle a question. They supply no measure of advising accuracy or employment outcomes.
+The [November 2026 review](fidelity-ledger/core-synthesis-review-2026-11-18.md) compares earlier versions on a few fictional decisions. The [original 17 cases](fidelity-ledger/acceptance-suite.json) were exercised in three conditions on the earlier version. Those scores do not evaluate this revision or its broader audience. See the [assignments, results and limits](fidelity-ledger/acceptance-review.md) and [run status](fidelity-ledger/acceptance-status.json) for separate development and reserved scores. The illustrations above demonstrate how we would handle a question. They supply no measure of advising accuracy or employment outcomes.
 
 ## Limits
 

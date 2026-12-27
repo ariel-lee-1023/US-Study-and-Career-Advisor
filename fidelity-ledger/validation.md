@@ -1,6 +1,12 @@
+# First in the Family · 27 December 2026
+
+The [structural check](module-validation-2026-12-27.json) covers the renamed skill, discovery link and 14 routed references. Its historical evidence flag reflects the change to the core. The 17 earlier cases do not measure the revised advisor. No new outcomes were scored.
+
+The editorial review checked what happens when a parent has a degree abroad, a school offers an interview for a paid placement, or an LL.M. applicant needs a licensing determination. The first calls for the program’s own definition when completing a form. The second leaves the tuition gap open. Only the last calls for the specialized legal pathway. The generic layout check still expects per-book filenames. The reference scan retains one low-severity bibliographic link in the personal statement material.
+
 # Validation record · 26 December 2026
 
-The [case review](acceptance-review.md) reports all 17 original advisor tests. The [run status](acceptance-status.json) identifies the exact suite, runtime, judgments and partitions. The [current structural report](module-validation-after-tests.json) checks those records and all 14 modules. In the checkout, unrelated private and untracked work stays outside the published module list.
+The [case review](acceptance-review.md) reports all 17 original advisor tests. The [run status](acceptance-status.json) identifies the exact suite, runtime, judgments and partitions. The [December 26 structural report](module-validation-after-tests.json) checks those records and all 14 modules. In the checkout, unrelated private and untracked work stays outside the published module list.
 
 See the [December additions](education-review-2026-12-26.md), [review of the earlier modules](earlier-source-review-2026-12-26.md) and [structural check before testing](module-validation-2026-12-26.json) for earlier work. On a disposable copy, a change to the core marked the evidence historical. Editing an answer file, the archive or the final report, or removing a reserved group record, each caused the checker to fail. The following October record refers only to that release.
 

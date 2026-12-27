@@ -3,11 +3,11 @@
     "no references/reference-*.md files — a library needs at least one book"
   ],
   "warnings": [
-    "CHANGELOG.md — unexpected file at the skill root; the contract is SKILL.md plus a references/ directory",
-    "NOTICE.md — unexpected file at the skill root; the contract is SKILL.md plus a references/ directory",
     "references/analytic-production.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
     "references/calibration.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
     "references/career-transition-and-search.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+    "references/choosing-a-university.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+    "references/excellent-sheep.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
     "references/fit-and-gatekeeping.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
     "references/humanizer.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
     "references/institutions.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
@@ -20,7 +20,7 @@
   ],
   "facts": {
     "skill_root": ".",
-    "discovery_entry": ".agents/skills/us-study-to-career-advisor-for-law-students",
+    "discovery_entry": ".agents/skills/first-in-the-family-us-study-and-career-advisor",
     "layout": "published-repo",
     "license": {
       "spdx_id": "MIT",
@@ -29,9 +29,11 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 4330,
-    "master_budget": 5050,
-    "master_capabilities": 11,
+    "master_body_tokens": 4301,
+    "master_budget": 4000,
+    "master_capabilities": 8,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
     "books": 0
   }
 }

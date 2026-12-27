@@ -16,6 +16,12 @@ Because this is a skill rather than a library, the version numbers are read as:
 
 ---
 
+## [2026-12-27] — First in the Family
+
+- Opened the advisor to students in any field who are the first in their families to study in the United States. The new examples follow a funding decision, a first meeting with a professor and access to a paid internship.
+- Aligned the repository name, skill identifier and discovery link. Installations that use a skill name should select `first-in-the-family-us-study-and-career-advisor`.
+- Kept profession-specific material in its original scope. The recorded 17 cases describe the earlier version.
+
 ## [2026-12-26] — Educational incentives, access and advisor review
 
 - Added two Education Desk references and linked them to mentoring, rankings, grading and institutional comparisons. Kept current LL.M. eligibility and employment evidence distinct.
@@ -137,5 +143,5 @@ First public release.
   extension protocol.
 - `README.md`, `LICENSE`, `.gitignore`, and this changelog.
 
-[Unreleased]: https://github.com/ariel-lee-1023/US-Study-and-Career-Advisor-for-Law-Students/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/ariel-lee-1023/US-Study-and-Career-Advisor-for-Law-Students/releases/tag/v1.0.0
+[Unreleased]: https://github.com/ariel-lee-1023/First-in-the-Family-US-Study-and-Career-Advisor/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ariel-lee-1023/First-in-the-Family-US-Study-and-Career-Advisor/releases/tag/v1.0.0
