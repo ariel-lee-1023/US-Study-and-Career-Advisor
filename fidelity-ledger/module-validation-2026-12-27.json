@@ -4,7 +4,7 @@
   "file_scope": "staging directory",
   "checks_passed": 358,
   "errors": [],
-  "core_body_tokens": 4301,
+  "core_body_tokens": 4295,
   "module_tokens": {
     "analytic-production.md": 5429,
     "calibration.md": 4268,
@@ -22,7 +22,7 @@
     "toolbox.md": 4945
   },
   "runtime_sha256": {
-    "SKILL.md": "553fcbe0d7762d72b7ec92f285c29e4605f498b415269973a12d675390e8bc16",
+    "SKILL.md": "299d68154c790d0fda4cd6d3a82d6fab77a4d24cadac28e0c300319ee5cf7946",
     "references/analytic-production.md": "6bba8dc65ecd1e6d47b650ed8023c343ad3ab6b6116c866ba51f008b6116fb37",
     "references/calibration.md": "3ddc492c4dc229595ae52a32dc7bc8fc260a80a97e238ba85189f63c2ade1155",
     "references/career-transition-and-search.md": "011864dcb51d8ff7988d0277349fcc1157ee0aea5ca21093716a2ba43db3cfb4",

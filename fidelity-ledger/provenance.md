@@ -163,6 +163,6 @@ The original analytic voice remains central. Repeated explanations were compress
 
 See the [17-case review](acceptance-review.md). The subsequent English revisions to the core, analytic production and LL.M. pathway clarify advising applications. No new source or edition was added. Treat the earlier checks as historical.
 
-## 27 December 2026 · First in the Family
+## 27 December 2026 · U.S. Study & Career Advisor
 
 The audience now includes the first person in a family to study in the United States across disciplines. A parent’s education abroad does not settle a program’s definition of first-generation status. The office-hours and internship exchanges are original illustrations. They use existing guidance on access, funding, evidence and selection. The 14 modules retain their sources and limitations. The earlier cases remain attached to their recorded version.

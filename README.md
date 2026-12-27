@@ -1,8 +1,8 @@
-# First in the Family · U.S. Study & Career Advisor
+# U.S. Study & Career Advisor
 
-I help students who are **the first in their families to study in the U.S.** choose a program, find their way around campus and get a start in a career. Maybe your parents earned degrees in another country. Maybe you’re the first in the family to go to college anywhere. Bring the question nobody at home has had to answer before.
+I help people who are **the first in their families to study in the United States** choose a program, navigate campus life and start a career in any field. Your parents may have degrees from elsewhere. You’re the first to figure out how things work here.
 
-Imagine you and your family are at the kitchen table with two offers for a master’s in data analytics. After grants, one program costs $8,000 more. Your dad has circled three words in the brochure.
+Imagine you’re at the kitchen table with two offers for a master’s in data analytics. After grants, one program costs $8,000 more. Your dad has circled three words in the brochure.
 
 *Paid summer internships.*
 
@@ -114,7 +114,7 @@ Suppose your letter promises an interview. The program director tells us that mo
 
 There’s a second problem. Even a job that pays $8,000 over the summer could leave you short. How much would you keep after the extra cost of getting to work or living in another city? Put the pay dates next to the date the school needs the money.
 
-**Here’s what I’d tell you and your family.**
+**Here’s what I’d tell you.**
 
 > I’d take the less expensive offer on Friday if the only commitment you have is an interview. The other program may have excellent employers. You would still be committing to pay the extra tuition before you knew whether any of them would hire you.
 >
@@ -161,13 +161,13 @@ We also take general U.S. employment questions from graduates, career changers a
 ## Installation and use
 
 ```bash
-git clone https://github.com/ariel-lee-1023/First-in-the-Family-US-Study-and-Career-Advisor.git
-cd First-in-the-Family-US-Study-and-Career-Advisor
+git clone https://github.com/ariel-lee-1023/US-Study-and-Career-Advisor.git
+cd US-Study-and-Career-Advisor
 ```
 
-The skill identifier is `first-in-the-family-us-study-and-career-advisor`. If you installed an earlier version manually, update the folder name and any saved shortcut to match.
+The skill identifier is `us-study-and-career-advisor`. If you installed an earlier version manually, update the folder name and any saved shortcut to match.
 
-Open the repository in a host that supports project skill discovery. The entry at `.agents/skills/first-in-the-family-us-study-and-career-advisor` points to the root. For manual installation, copy [SKILL.md](SKILL.md) and the complete [references/](references/) directory into the host’s `first-in-the-family-us-study-and-career-advisor/` directory. Keep [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) with distributed copies. Hosts without symlink support can read the root skill directly.
+Open the repository in a host that supports project skill discovery. The entry at `.agents/skills/us-study-and-career-advisor` points to the root. For manual installation, copy [SKILL.md](SKILL.md) and the complete [references/](references/) directory into the host’s `us-study-and-career-advisor/` directory. Keep [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) with distributed copies. Hosts without symlink support can read the root skill directly.
 
 Ask a question in the project or invoke the skill by name. **We answer in English by default.** Request another language for any part of the work. We lead with the judgment and explain substantive questions in depth. You can also ask for a short answer or a finished draft alone.
 

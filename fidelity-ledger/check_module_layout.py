@@ -40,7 +40,7 @@ core = (root / 'SKILL.md').read_text()
 front = re.match(r'^---\n(.*?)\n---\n', core, re.S)
 check(front is not None, 'front matter exists')
 name = re.search(r'^name: ([a-z0-9-]+)$', front[1], re.M)[1]
-check(name == 'first-in-the-family-us-study-and-career-advisor', 'correct renamed slug')
+check(name == 'us-study-and-career-advisor', 'correct renamed slug')
 alias = root / '.agents/skills' / name
 check(alias.is_symlink() and str(alias.readlink()) == '../..' and alias.resolve() == root, 'one relative discovery alias resolves to canonical root')
 check(len(list((root / '.agents/skills').iterdir())) == 1, 'no duplicate discovery entries')

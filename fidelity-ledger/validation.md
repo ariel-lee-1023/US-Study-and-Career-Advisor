@@ -1,4 +1,4 @@
-# First in the Family · 27 December 2026
+# U.S. Study & Career Advisor · 27 December 2026
 
 The [structural check](module-validation-2026-12-27.json) covers the renamed skill, discovery link and 14 routed references. Its historical evidence flag reflects the change to the core. The 17 earlier cases do not measure the revised advisor. No new outcomes were scored.
 

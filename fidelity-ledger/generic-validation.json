@@ -20,7 +20,7 @@
   ],
   "facts": {
     "skill_root": ".",
-    "discovery_entry": ".agents/skills/first-in-the-family-us-study-and-career-advisor",
+    "discovery_entry": ".agents/skills/us-study-and-career-advisor",
     "layout": "published-repo",
     "license": {
       "spdx_id": "MIT",
@@ -29,7 +29,7 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 4301,
+    "master_body_tokens": 4295,
     "master_budget": 4000,
     "master_capabilities": 8,
     "master_guideline": 4500,
